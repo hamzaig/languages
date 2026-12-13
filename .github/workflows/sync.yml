@@ -1,0 +1,57 @@
+name: Sync language data
+
+# Once a month (and on demand) re-reads every provider's official list
+# and opens a pull request when anything changed. Nothing is published automatically.
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Sync providers
+        id: sync
+        continue-on-error: true
+        env:
+          # Optional. Services whose key is missing are skipped and keep their last data.
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          AWS_REGION: us-east-1
+          SYSTRAN_API_KEY: ${{ secrets.SYSTRAN_API_KEY }}
+          LINGVANEX_API_KEY: ${{ secrets.LINGVANEX_API_KEY }}
+        run: |
+          set -o pipefail
+          npm run sync 2>&1 | tee sync-report.txt
+
+      - name: Flag hand-checked sources older than 6 months
+        run: |
+          node -e '
+            const fs = require("fs");
+            const old = fs.readdirSync("data/static").filter(f => f !== "v1-codes.json").map(f => [f, JSON.parse(fs.readFileSync("data/static/" + f)).verifiedAt])
+              .filter(([, d]) => Date.now() - Date.parse(d) > 182 * 864e5);
+            if (old.length) fs.appendFileSync("sync-report.txt", "\nRe-check by hand (older than 6 months): " + old.map(o => o.join(" ")).join(", ") + "\n");
+          '
+
+      - name: Test
+        run: npm test
+
+      - name: Open pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: data-sync
+          commit-message: "data: monthly provider sync"
+          title: "Monthly language data sync"
+          body-path: sync-report.txt
+          add-paths: data/
+          delete-branch: true

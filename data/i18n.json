@@ -1,0 +1,3515 @@
+{
+ "af": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ak": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "am": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "an": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "ar": {
+  "plural": [
+   "zero",
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": "٫",
+  "group": "٬",
+  "numberingSystem": "arab",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   5,
+   6
+  ],
+  "dateFormat": "d‏/M‏/y"
+ },
+ "as": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "beng",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ast": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "az": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "bal": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "be": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "few",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "bem": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "bg": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y г."
+ },
+ "bho": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "deva",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "bm": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "bn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "beng",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "bo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "br": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "brx": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "bs": {
+  "plural": [
+   "one",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y."
+ },
+ "ca": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ce": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ceb": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "cgg": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "chr": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "ckb": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": "٫",
+  "group": "٬",
+  "numberingSystem": "arab",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   5,
+   6
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "cs": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y"
+ },
+ "cv": {
+  "plural": [
+   "zero",
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y.M.d"
+ },
+ "cy": {
+  "plural": [
+   "zero",
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "zero",
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "da": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "de": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "doi": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "dsb": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "dv": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 5,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "dz": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "tibt",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ee": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "el": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "en": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "eo": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "es": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "et": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "eu": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "fa": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": "٫",
+  "group": "٬",
+  "numberingSystem": "arabext",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   5
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "ff": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "fi": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "fil": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "fo": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "fr": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "fur": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "fy": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ga": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "gd": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "gl": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "gsw": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": "'",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "gu": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "gv": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ha": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "haw": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "he": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   5,
+   6
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "hi": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "hr": {
+  "plural": [
+   "one",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y."
+ },
+ "hsb": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "hu": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y. M. d."
+ },
+ "hy": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ia": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "id": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ie": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ig": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "io": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "is": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "it": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "iu": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "ja": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "jbo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "jv": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ka": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "kab": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   5,
+   6
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "kde": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "kea": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "kk": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "kl": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "km": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "kn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ko": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y. M. d."
+ },
+ "kok": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ks": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": "٫",
+  "group": "٬",
+  "numberingSystem": "arabext",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "ksh": {
+  "plural": [
+   "zero",
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ku": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "kw": {
+  "plural": [
+   "zero",
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ky": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-d-M"
+ },
+ "lb": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "lg": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "lij": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "lkt": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ln": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "lo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "lt": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "lv": {
+  "plural": [
+   "zero",
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y."
+ },
+ "mg": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "mk": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y г."
+ },
+ "ml": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "mn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y.M.d"
+ },
+ "mr": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "deva",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ms": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "mt": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "my": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "mymr",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "nb": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "nd": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ne": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "deva",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "nl": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "nn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "no": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "nqo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": "،",
+  "numberingSystem": "nkoo",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y / d / M"
+ },
+ "nr": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "nso": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ny": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "nyn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "om": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "or": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "two",
+   "few",
+   "many",
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "os": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "pa": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "pap": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "pl": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ps": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": "٫",
+  "group": "٬",
+  "numberingSystem": "arabext",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   4,
+   5
+  ],
+  "dateFormat": "AP y-M-d"
+ },
+ "pt": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "rm": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "ro": {
+  "plural": [
+   "one",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ru": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "sah": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "sat": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "olck",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "sc": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "scn": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "sd": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": "٬",
+  "numberingSystem": "arab",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "se": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "sg": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "si": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "sk": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y"
+ },
+ "sl": {
+  "plural": [
+   "one",
+   "two",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y"
+ },
+ "sma": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "smj": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "smn": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "sms": {
+  "plural": [
+   "one",
+   "two",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "sn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "so": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "sq": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "sr": {
+  "plural": [
+   "one",
+   "few",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d. M. y."
+ },
+ "ss": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "st": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "su": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "sv": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "sw": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "syr": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 6,
+  "weekend": [
+   5,
+   6
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ta": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "te": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "th": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ti": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "tk": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "few",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "tn": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": "'",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "to": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "tpi": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "tr": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ts": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "tzm": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "ug": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-d-M"
+ },
+ "uk": {
+  "plural": [
+   "one",
+   "few",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "few",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d.M.y"
+ },
+ "ur": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "uz": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "ve": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "vec": {
+  "plural": [
+   "one",
+   "many",
+   "other"
+  ],
+  "ordinal": [
+   "many",
+   "other"
+  ],
+  "decimal": ",",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "vi": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "one",
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "vo": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "vun": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "wa": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "wae": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": "'",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
+ "wo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ",",
+  "group": ".",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "xh": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": " ",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "M/d/y"
+ },
+ "yi": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d-M-y"
+ },
+ "yo": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "d/M/y"
+ },
+ "yue": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h12",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "zh": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y/M/d"
+ },
+ "zu": {
+  "plural": [
+   "one",
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 7,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ }
+}

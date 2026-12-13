@@ -1,0 +1,235 @@
+{
+ "id": "speechmatics",
+ "name": "Speechmatics",
+ "provider": "Speechmatics",
+ "category": "stt",
+ "docs": "https://docs.speechmatics.com/introduction/supported-languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "ba",
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "yue",
+   "tag": "yue"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "hr",
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "eo",
+   "tag": "eo"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "ia",
+   "tag": "ia"
+  },
+  {
+   "code": "ga",
+   "tag": "ga"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "mt",
+   "tag": "mt"
+  },
+  {
+   "code": "cmn",
+   "tag": "zh"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "mn",
+   "tag": "mn"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "ug",
+   "tag": "ug"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  }
+ ]
+}

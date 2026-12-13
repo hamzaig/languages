@@ -1,0 +1,32 @@
+// Tag helpers shared by the core and the service modules. Uses only the built-in Intl API.
+
+/**
+ * Canonical BCP 47 form of a language code, or null if it is not a valid tag.
+ * Accepts "_" separators and any case: "en_us" -> "en-US", "iw" -> "he", "zh_hant_tw" -> "zh-Hant-TW".
+ */
+export function normalize(code) {
+  if (typeof code !== "string") return null;
+  const c = code.trim().replace(/_/g, "-");
+  if (!c) return null;
+  try {
+    return Intl.getCanonicalLocales(c)[0];
+  } catch {
+    return null;
+  }
+}
+
+const maxCache = new Map();
+/** Intl.Locale(tag).maximize() as {language, script, region}, cached. */
+export function expand(tag) {
+  let v = maxCache.get(tag);
+  if (!v) {
+    const loc = new Intl.Locale(tag);
+    let max = loc;
+    try {
+      max = loc.maximize();
+    } catch {}
+    v = { language: loc.language, script: max.script, region: loc.region, likelyRegion: max.region };
+    maxCache.set(tag, v);
+  }
+  return v;
+}

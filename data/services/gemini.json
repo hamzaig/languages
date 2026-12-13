@@ -1,0 +1,447 @@
+{
+ "id": "gemini",
+ "name": "Google Gemini",
+ "provider": "Google",
+ "category": "llm",
+ "docs": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af",
+   "tag": "af"
+  },
+  {
+   "code": "sq",
+   "tag": "sq"
+  },
+  {
+   "code": "am",
+   "tag": "am"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "tag": "as"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "ceb",
+   "tag": "ceb"
+  },
+  {
+   "code": "zh",
+   "tag": "zh"
+  },
+  {
+   "code": "co",
+   "tag": "co"
+  },
+  {
+   "code": "hr",
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "dv",
+   "tag": "dv"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "eo",
+   "tag": "eo"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "fil",
+   "tag": "fil"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "fy",
+   "tag": "fy"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "ka",
+   "tag": "ka"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "tag": "gu"
+  },
+  {
+   "code": "ht",
+   "tag": "ht"
+  },
+  {
+   "code": "ha",
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "tag": "haw"
+  },
+  {
+   "code": "iw",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "hmn",
+   "tag": "hmn"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "tag": "is"
+  },
+  {
+   "code": "ig",
+   "tag": "ig"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "ga",
+   "tag": "ga"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "jv",
+   "tag": "jv"
+  },
+  {
+   "code": "kn",
+   "tag": "kn"
+  },
+  {
+   "code": "kk",
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "tag": "km"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "kri",
+   "tag": "kri"
+  },
+  {
+   "code": "ku",
+   "tag": "ku"
+  },
+  {
+   "code": "ky",
+   "tag": "ky"
+  },
+  {
+   "code": "lo",
+   "tag": "lo"
+  },
+  {
+   "code": "la",
+   "tag": "la"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "lb",
+   "tag": "lb"
+  },
+  {
+   "code": "mk",
+   "tag": "mk"
+  },
+  {
+   "code": "mg",
+   "tag": "mg"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "ml",
+   "tag": "ml"
+  },
+  {
+   "code": "mt",
+   "tag": "mt"
+  },
+  {
+   "code": "mi",
+   "tag": "mi"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "mni-Mtei",
+   "tag": "mni-Mtei"
+  },
+  {
+   "code": "mn",
+   "tag": "mn"
+  },
+  {
+   "code": "my",
+   "tag": "my"
+  },
+  {
+   "code": "ne",
+   "tag": "ne"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "ny",
+   "tag": "ny"
+  },
+  {
+   "code": "or",
+   "tag": "or"
+  },
+  {
+   "code": "ps",
+   "tag": "ps"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "pa",
+   "tag": "pa"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "sm",
+   "tag": "sm"
+  },
+  {
+   "code": "gd",
+   "tag": "gd"
+  },
+  {
+   "code": "sr",
+   "tag": "sr"
+  },
+  {
+   "code": "st",
+   "tag": "st"
+  },
+  {
+   "code": "sn",
+   "tag": "sn"
+  },
+  {
+   "code": "sd",
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "so",
+   "tag": "so"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "su",
+   "tag": "su"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "tg",
+   "tag": "tg"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "ug",
+   "tag": "ug"
+  },
+  {
+   "code": "uz",
+   "tag": "uz"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  },
+  {
+   "code": "xh",
+   "tag": "xh"
+  },
+  {
+   "code": "yi",
+   "tag": "yi"
+  },
+  {
+   "code": "yo",
+   "tag": "yo"
+  },
+  {
+   "code": "zu",
+   "tag": "zu"
+  }
+ ]
+}

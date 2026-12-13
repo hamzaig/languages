@@ -1,0 +1,213 @@
+{
+ "id": "apertium",
+ "name": "Apertium",
+ "provider": "Apertium (open source, rule-based)",
+ "category": "translation",
+ "docs": "https://wiki.apertium.org/wiki/List_of_language_pairs",
+ "api": "https://apertium.org/apy/listPairs",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "afr",
+   "tag": "af"
+  },
+  {
+   "code": "nld",
+   "tag": "nl"
+  },
+  {
+   "code": "ara",
+   "tag": "ar"
+  },
+  {
+   "code": "mlt",
+   "tag": "mt"
+  },
+  {
+   "code": "arg",
+   "tag": "an"
+  },
+  {
+   "code": "cat",
+   "varieties": [
+    "cat_iec2017",
+    "cat_valencia",
+    "cat_valencia_iec2017",
+    "cat_valencia_uni",
+    "cat_valencia_uni_iec2017"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "spa",
+   "tag": "es"
+  },
+  {
+   "code": "bel",
+   "tag": "be"
+  },
+  {
+   "code": "rus",
+   "tag": "ru"
+  },
+  {
+   "code": "bre",
+   "tag": "br"
+  },
+  {
+   "code": "fra",
+   "tag": "fr"
+  },
+  {
+   "code": "bul",
+   "tag": "bg"
+  },
+  {
+   "code": "mkd",
+   "tag": "mk"
+  },
+  {
+   "code": "epo",
+   "tag": "eo"
+  },
+  {
+   "code": "oci",
+   "varieties": [
+    "oci_aran",
+    "oci_gascon"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "eng",
+   "varieties": [
+    "eng_US"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "ita",
+   "tag": "it"
+  },
+  {
+   "code": "por",
+   "varieties": [
+    "por_BR"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "ron",
+   "tag": "ro"
+  },
+  {
+   "code": "srd",
+   "tag": "sc"
+  },
+  {
+   "code": "crh",
+   "tag": "crh"
+  },
+  {
+   "code": "tur",
+   "tag": "tr"
+  },
+  {
+   "code": "cym",
+   "tag": "cy"
+  },
+  {
+   "code": "dan",
+   "tag": "da"
+  },
+  {
+   "code": "nno",
+   "varieties": [
+    "nno_e"
+   ],
+   "tag": "nn"
+  },
+  {
+   "code": "nob",
+   "tag": "nb"
+  },
+  {
+   "code": "swe",
+   "tag": "sv"
+  },
+  {
+   "code": "glg",
+   "tag": "gl"
+  },
+  {
+   "code": "hbs",
+   "varieties": [
+    "hbs_BS",
+    "hbs_HR",
+    "hbs_SR"
+   ],
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "eus",
+   "tag": "eu"
+  },
+  {
+   "code": "frp",
+   "tag": "frp"
+  },
+  {
+   "code": "slv",
+   "tag": "sl"
+  },
+  {
+   "code": "hin",
+   "tag": "hi"
+  },
+  {
+   "code": "urd",
+   "tag": "ur"
+  },
+  {
+   "code": "ind",
+   "tag": "id"
+  },
+  {
+   "code": "zlm",
+   "tag": "zlm"
+  },
+  {
+   "code": "isl",
+   "tag": "is"
+  },
+  {
+   "code": "kaz",
+   "tag": "kk"
+  },
+  {
+   "code": "tat",
+   "tag": "tt"
+  },
+  {
+   "code": "pol",
+   "tag": "pl"
+  },
+  {
+   "code": "szl",
+   "tag": "szl"
+  },
+  {
+   "code": "ukr",
+   "tag": "uk"
+  },
+  {
+   "code": "sme",
+   "tag": "se"
+  },
+  {
+   "code": "ast",
+   "tag": "ast"
+  }
+ ]
+}

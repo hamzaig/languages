@@ -1,0 +1,6221 @@
+[
+ {
+  "code": "aa",
+  "name": "Afar",
+  "iso639_1": "aa",
+  "iso639_2b": "aar",
+  "iso639_2t": "aar",
+  "iso639_3": "aar",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "aa-ET",
+  "countries": [
+   "DJ"
+  ]
+ },
+ {
+  "code": "ab",
+  "name": "Abkhazian",
+  "iso639_1": "ab",
+  "iso639_2b": "abk",
+  "iso639_2t": "abk",
+  "iso639_3": "abk",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "ab-GE",
+  "countries": [
+   "GE"
+  ],
+  "regions": [
+   "GE"
+  ]
+ },
+ {
+  "code": "abq",
+  "name": "Abaza",
+  "iso639_3": "abq",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "abq-RU"
+ },
+ {
+  "code": "ace",
+  "name": "Acehnese",
+  "iso639_2b": "ace",
+  "iso639_2t": "ace",
+  "iso639_3": "ace",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ace-ID"
+ },
+ {
+  "code": "ach",
+  "name": "Acoli",
+  "iso639_2b": "ach",
+  "iso639_2t": "ach",
+  "iso639_3": "ach",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ach-UG"
+ },
+ {
+  "code": "ada",
+  "name": "Adangme",
+  "iso639_2b": "ada",
+  "iso639_2t": "ada",
+  "iso639_3": "ada",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ada-GH"
+ },
+ {
+  "code": "ady",
+  "name": "Adyghe",
+  "iso639_2b": "ady",
+  "iso639_2t": "ady",
+  "iso639_3": "ady",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "ady-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "aeb",
+  "name": "Tunisian Arabic",
+  "iso639_3": "aeb",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "aeb-TN",
+  "countries": [
+   "TN"
+  ]
+ },
+ {
+  "code": "af",
+  "name": "Afrikaans",
+  "nativeName": "Afrikaans",
+  "iso639_1": "af",
+  "iso639_2b": "afr",
+  "iso639_2t": "afr",
+  "iso639_3": "afr",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "af-ZA",
+  "countries": [
+   "ZA",
+   "NA"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "ak",
+  "name": "Akan",
+  "nativeName": "Akan",
+  "iso639_1": "ak",
+  "iso639_2b": "aka",
+  "iso639_2t": "aka",
+  "iso639_3": "aka",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ak-GH",
+  "countries": [
+   "GH"
+  ]
+ },
+ {
+  "code": "alz",
+  "name": "Alur",
+  "iso639_3": "alz",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "alz-CD"
+ },
+ {
+  "code": "am",
+  "name": "Amharic",
+  "nativeName": "አማርኛ",
+  "iso639_1": "am",
+  "iso639_2b": "amh",
+  "iso639_2t": "amh",
+  "iso639_3": "amh",
+  "script": "Ethi",
+  "scripts": [
+   "Ethi"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "am-ET",
+  "countries": [
+   "ET"
+  ],
+  "regions": [
+   "ET"
+  ]
+ },
+ {
+  "code": "an",
+  "name": "Aragonese",
+  "iso639_1": "an",
+  "iso639_2b": "arg",
+  "iso639_2t": "arg",
+  "iso639_3": "arg",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "an-ES"
+ },
+ {
+  "code": "ang",
+  "name": "Old English",
+  "iso639_2b": "ang",
+  "iso639_2t": "ang",
+  "iso639_3": "ang",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ang-GB"
+ },
+ {
+  "code": "anp",
+  "name": "Angika",
+  "iso639_2b": "anp",
+  "iso639_2t": "anp",
+  "iso639_3": "anp",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "anp-IN"
+ },
+ {
+  "code": "apw",
+  "name": "Western Apache",
+  "iso639_3": "apw",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "apw-US"
+ },
+ {
+  "code": "ar",
+  "name": "Arabic",
+  "nativeName": "العربية",
+  "iso639_1": "ar",
+  "iso639_2b": "ara",
+  "iso639_2t": "ara",
+  "iso639_3": "ara",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "ar-EG",
+  "countries": [
+   "EG",
+   "SA",
+   "DZ",
+   "SD",
+   "IQ",
+   "YE",
+   "MA",
+   "SY",
+   "JO",
+   "TN",
+   "AE",
+   "LY"
+  ],
+  "regions": [
+   "AE",
+   "BH",
+   "DZ",
+   "EG",
+   "IL",
+   "IQ",
+   "IR",
+   "JO",
+   "KW",
+   "LB",
+   "LY",
+   "MA",
+   "MR",
+   "OM",
+   "PS",
+   "QA",
+   "SA",
+   "SD",
+   "SY",
+   "TD",
+   "TN",
+   "XA",
+   "YE"
+  ]
+ },
+ {
+  "code": "arn",
+  "name": "Mapuche",
+  "iso639_2b": "arn",
+  "iso639_2t": "arn",
+  "iso639_3": "arn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "arn-CL"
+ },
+ {
+  "code": "arq",
+  "name": "Algerian Arabic",
+  "iso639_3": "arq",
+  "script": "Arab",
+  "direction": "rtl",
+  "defaultLocale": "arq-DZ",
+  "countries": [
+   "DZ"
+  ]
+ },
+ {
+  "code": "as",
+  "name": "Assamese",
+  "nativeName": "অসমীয়া",
+  "iso639_1": "as",
+  "iso639_2b": "asm",
+  "iso639_2t": "asm",
+  "iso639_3": "asm",
+  "script": "Beng",
+  "scripts": [
+   "Beng"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "as-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "ast",
+  "name": "Asturian",
+  "nativeName": "asturianu",
+  "iso639_2b": "ast",
+  "iso639_2t": "ast",
+  "iso639_3": "ast",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ast-ES",
+  "countries": [
+   "ES"
+  ],
+  "regions": [
+   "ES"
+  ]
+ },
+ {
+  "code": "awa",
+  "name": "Awadhi",
+  "iso639_2b": "awa",
+  "iso639_2t": "awa",
+  "iso639_3": "awa",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "awa-IN"
+ },
+ {
+  "code": "ay",
+  "name": "Aymara",
+  "iso639_1": "ay",
+  "iso639_2b": "aym",
+  "iso639_2t": "aym",
+  "iso639_3": "aym",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ay-BO",
+  "countries": [
+   "BO"
+  ]
+ },
+ {
+  "code": "az",
+  "name": "Azerbaijani",
+  "nativeName": "azərbaycan",
+  "iso639_1": "az",
+  "iso639_2b": "aze",
+  "iso639_2t": "aze",
+  "iso639_3": "aze",
+  "script": "Latn",
+  "scripts": [
+   "Cyrl",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "az-AZ",
+  "countries": [
+   "AZ",
+   "IQ",
+   "RU",
+   "IR"
+  ],
+  "regions": [
+   "AZ"
+  ]
+ },
+ {
+  "code": "azb",
+  "name": "South Azerbaijani",
+  "iso639_3": "azb",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "azb-IR"
+ },
+ {
+  "code": "ba",
+  "name": "Bashkir",
+  "nativeName": "башҡорт",
+  "iso639_1": "ba",
+  "iso639_2b": "bak",
+  "iso639_2t": "bak",
+  "iso639_3": "bak",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ba-RU",
+  "countries": [
+   "RU"
+  ],
+  "regions": [
+   "RU"
+  ]
+ },
+ {
+  "code": "bal",
+  "name": "Baluchi",
+  "iso639_2b": "bal",
+  "iso639_2t": "bal",
+  "iso639_3": "bal",
+  "script": "Arab",
+  "direction": "rtl",
+  "defaultLocale": "bal-PK"
+ },
+ {
+  "code": "ban",
+  "name": "Balinese",
+  "iso639_2b": "ban",
+  "iso639_2t": "ban",
+  "iso639_3": "ban",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ban-ID"
+ },
+ {
+  "code": "bas",
+  "name": "Basaa",
+  "nativeName": "Ɓàsàa",
+  "iso639_2b": "bas",
+  "iso639_2t": "bas",
+  "iso639_3": "bas",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bas-CM"
+ },
+ {
+  "code": "bbc",
+  "name": "Batak Toba",
+  "iso639_3": "bbc",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bbc-ID"
+ },
+ {
+  "code": "bci",
+  "name": "Baoulé",
+  "iso639_3": "bci",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bci-CI",
+  "countries": [
+   "CI"
+  ]
+ },
+ {
+  "code": "be",
+  "name": "Belarusian",
+  "nativeName": "беларуская",
+  "iso639_1": "be",
+  "iso639_2b": "bel",
+  "iso639_2t": "bel",
+  "iso639_3": "bel",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "be-BY",
+  "countries": [
+   "BY"
+  ],
+  "regions": [
+   "BY"
+  ]
+ },
+ {
+  "code": "bem",
+  "name": "Bemba",
+  "nativeName": "Ichibemba",
+  "iso639_2b": "bem",
+  "iso639_2t": "bem",
+  "iso639_3": "bem",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bem-ZM",
+  "countries": [
+   "ZM"
+  ]
+ },
+ {
+  "code": "bew",
+  "name": "Betawi",
+  "iso639_3": "bew",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bew-ID"
+ },
+ {
+  "code": "bfy",
+  "name": "Bagheli",
+  "iso639_3": "bfy",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bfy-IN"
+ },
+ {
+  "code": "bfz",
+  "name": "Mahasu Pahari",
+  "iso639_3": "bfz",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bfz-IN"
+ },
+ {
+  "code": "bg",
+  "name": "Bulgarian",
+  "nativeName": "български",
+  "iso639_1": "bg",
+  "iso639_2b": "bul",
+  "iso639_2t": "bul",
+  "iso639_3": "bul",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bg-BG",
+  "countries": [
+   "BG",
+   "MD"
+  ],
+  "regions": [
+   "BG"
+  ]
+ },
+ {
+  "code": "bgc",
+  "name": "Haryanvi",
+  "nativeName": "हरियाणवी",
+  "iso639_3": "bgc",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bgc-IN"
+ },
+ {
+  "code": "bh",
+  "name": "Bhojpuri",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bh-IN"
+ },
+ {
+  "code": "bhb",
+  "name": "Bhili",
+  "iso639_3": "bhb",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bhb-IN"
+ },
+ {
+  "code": "bho",
+  "name": "Bhojpuri",
+  "nativeName": "भोजपुरी",
+  "iso639_2b": "bho",
+  "iso639_2t": "bho",
+  "iso639_3": "bho",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bho-IN",
+  "countries": [
+   "NP",
+   "MU"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "bi",
+  "name": "Bislama",
+  "iso639_1": "bi",
+  "iso639_2b": "bis",
+  "iso639_2t": "bis",
+  "iso639_3": "bis",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bi-VU",
+  "countries": [
+   "VU"
+  ]
+ },
+ {
+  "code": "bik",
+  "name": "Bikol",
+  "iso639_2b": "bik",
+  "iso639_2t": "bik",
+  "iso639_3": "bik",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bik-PH"
+ },
+ {
+  "code": "bjn",
+  "name": "Banjar",
+  "iso639_3": "bjn",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bjn-ID"
+ },
+ {
+  "code": "bm",
+  "name": "Bambara",
+  "nativeName": "bamanakan",
+  "iso639_1": "bm",
+  "iso639_2b": "bam",
+  "iso639_2t": "bam",
+  "iso639_3": "bam",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bm-ML",
+  "countries": [
+   "ML"
+  ]
+ },
+ {
+  "code": "bn",
+  "name": "Bangla",
+  "nativeName": "বাংলা",
+  "iso639_1": "bn",
+  "iso639_2b": "ben",
+  "iso639_2t": "ben",
+  "iso639_3": "ben",
+  "script": "Beng",
+  "scripts": [
+   "Beng"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bn-BD",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "regions": [
+   "BD",
+   "IN"
+  ]
+ },
+ {
+  "code": "bns",
+  "name": "Bundeli",
+  "iso639_3": "bns",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bns-IN"
+ },
+ {
+  "code": "bo",
+  "name": "Tibetan",
+  "nativeName": "བོད་སྐད་",
+  "iso639_1": "bo",
+  "iso639_2b": "tib",
+  "iso639_2t": "bod",
+  "iso639_3": "bod",
+  "script": "Tibt",
+  "scripts": [
+   "Tibt"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bo-CN",
+  "countries": [
+   "CN"
+  ]
+ },
+ {
+  "code": "br",
+  "name": "Breton",
+  "nativeName": "brezhoneg",
+  "iso639_1": "br",
+  "iso639_2b": "bre",
+  "iso639_2t": "bre",
+  "iso639_3": "bre",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "br-FR"
+ },
+ {
+  "code": "bra",
+  "name": "Braj",
+  "iso639_2b": "bra",
+  "iso639_2t": "bra",
+  "iso639_3": "bra",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "bra-IN"
+ },
+ {
+  "code": "brx",
+  "name": "Bodo",
+  "nativeName": "बर’",
+  "iso639_3": "brx",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "brx-IN"
+ },
+ {
+  "code": "bs",
+  "name": "Bosnian",
+  "nativeName": "bosanski",
+  "iso639_1": "bs",
+  "iso639_2b": "bos",
+  "iso639_2t": "bos",
+  "iso639_3": "bos",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bs-BA",
+  "countries": [
+   "BA"
+  ],
+  "regions": [
+   "BA"
+  ]
+ },
+ {
+  "code": "bts",
+  "name": "Batak Simalungun",
+  "iso639_3": "bts",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "bts-ID"
+ },
+ {
+  "code": "btx",
+  "name": "Batak Karo",
+  "iso639_3": "btx",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "btx-ID"
+ },
+ {
+  "code": "bua",
+  "name": "Buriat",
+  "nativeName": "буряад",
+  "iso639_2b": "bua",
+  "iso639_2t": "bua",
+  "iso639_3": "bua",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "bua-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "bug",
+  "name": "Buginese",
+  "iso639_2b": "bug",
+  "iso639_2t": "bug",
+  "iso639_3": "bug",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "bug-ID"
+ },
+ {
+  "code": "byn",
+  "name": "Blin",
+  "iso639_2b": "byn",
+  "iso639_2t": "byn",
+  "iso639_3": "byn",
+  "script": "Ethi",
+  "direction": "ltr",
+  "defaultLocale": "byn-ER"
+ },
+ {
+  "code": "ca",
+  "name": "Catalan",
+  "nativeName": "català",
+  "iso639_1": "ca",
+  "iso639_2b": "cat",
+  "iso639_2t": "cat",
+  "iso639_3": "cat",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ca-ES",
+  "countries": [
+   "ES",
+   "AD"
+  ],
+  "regions": [
+   "ES"
+  ]
+ },
+ {
+  "code": "cbk",
+  "name": "Chavacano",
+  "iso639_3": "cbk",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "cbk-PH"
+ },
+ {
+  "code": "ce",
+  "name": "Chechen",
+  "nativeName": "нохчийн",
+  "iso639_1": "ce",
+  "iso639_2b": "che",
+  "iso639_2t": "che",
+  "iso639_3": "che",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "ce-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "ceb",
+  "name": "Cebuano",
+  "nativeName": "Cebuano",
+  "iso639_2b": "ceb",
+  "iso639_2t": "ceb",
+  "iso639_3": "ceb",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ceb-PH",
+  "countries": [
+   "PH"
+  ],
+  "regions": [
+   "PH"
+  ]
+ },
+ {
+  "code": "cgg",
+  "name": "Chiga",
+  "nativeName": "Rukiga",
+  "iso639_3": "cgg",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "cgg-UG",
+  "countries": [
+   "UG"
+  ]
+ },
+ {
+  "code": "ch",
+  "name": "Chamorro",
+  "iso639_1": "ch",
+  "iso639_2b": "cha",
+  "iso639_2t": "cha",
+  "iso639_3": "cha",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ch-GU",
+  "countries": [
+   "GU",
+   "MP"
+  ]
+ },
+ {
+  "code": "chm",
+  "name": "Mari",
+  "iso639_2b": "chm",
+  "iso639_2t": "chm",
+  "iso639_3": "chm",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "chm-RU",
+  "regions": [
+   "RU"
+  ]
+ },
+ {
+  "code": "cho",
+  "name": "Choctaw",
+  "iso639_2b": "cho",
+  "iso639_2t": "cho",
+  "iso639_3": "cho",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "cho-US"
+ },
+ {
+  "code": "chr",
+  "name": "Cherokee",
+  "nativeName": "ᏣᎳᎩ",
+  "iso639_2b": "chr",
+  "iso639_2t": "chr",
+  "iso639_3": "chr",
+  "script": "Cher",
+  "direction": "ltr",
+  "defaultLocale": "chr-US"
+ },
+ {
+  "code": "cjk",
+  "name": "Chokwe",
+  "iso639_3": "cjk",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "cjk-AO"
+ },
+ {
+  "code": "ckb",
+  "name": "Central Kurdish",
+  "nativeName": "کوردیی ناوەندی",
+  "iso639_3": "ckb",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "ckb-IQ",
+  "countries": [
+   "IQ"
+  ],
+  "regions": [
+   "IQ",
+   "IR"
+  ]
+ },
+ {
+  "code": "cnh",
+  "name": "Hakha Chin",
+  "iso639_3": "cnh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "cnh-MM"
+ },
+ {
+  "code": "co",
+  "name": "Corsican",
+  "iso639_1": "co",
+  "iso639_2b": "cos",
+  "iso639_2t": "cos",
+  "iso639_3": "cos",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "co-FR"
+ },
+ {
+  "code": "cr",
+  "name": "Cree",
+  "iso639_1": "cr",
+  "iso639_2b": "cre",
+  "iso639_2t": "cre",
+  "iso639_3": "cre",
+  "script": "Cans",
+  "direction": "ltr",
+  "defaultLocale": "cr-CA"
+ },
+ {
+  "code": "crh",
+  "name": "Crimean Tatar",
+  "iso639_2b": "crh",
+  "iso639_2t": "crh",
+  "iso639_3": "crh",
+  "script": "Cyrl",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "crh-UA"
+ },
+ {
+  "code": "crs",
+  "name": "Seselwa Creole French",
+  "iso639_3": "crs",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "crs-SC",
+  "countries": [
+   "SC"
+  ]
+ },
+ {
+  "code": "cs",
+  "name": "Czech",
+  "nativeName": "čeština",
+  "iso639_1": "cs",
+  "iso639_2b": "cze",
+  "iso639_2t": "ces",
+  "iso639_3": "ces",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "cs-CZ",
+  "countries": [
+   "CZ",
+   "SK"
+  ],
+  "regions": [
+   "CZ"
+  ]
+ },
+ {
+  "code": "csb",
+  "name": "Kashubian",
+  "iso639_2b": "csb",
+  "iso639_2t": "csb",
+  "iso639_3": "csb",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "csb-PL",
+  "countries": [
+   "PL"
+  ]
+ },
+ {
+  "code": "cv",
+  "name": "Chuvash",
+  "nativeName": "чӑваш чӗлхи",
+  "iso639_1": "cv",
+  "iso639_2b": "chv",
+  "iso639_2t": "chv",
+  "iso639_3": "chv",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "cv-RU"
+ },
+ {
+  "code": "cy",
+  "name": "Welsh",
+  "nativeName": "Cymraeg",
+  "iso639_1": "cy",
+  "iso639_2b": "wel",
+  "iso639_2t": "cym",
+  "iso639_3": "cym",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "cy-GB",
+  "countries": [
+   "GB"
+  ],
+  "regions": [
+   "GB"
+  ]
+ },
+ {
+  "code": "da",
+  "name": "Danish",
+  "nativeName": "dansk",
+  "iso639_1": "da",
+  "iso639_2b": "dan",
+  "iso639_2t": "dan",
+  "iso639_3": "dan",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "da-DK",
+  "countries": [
+   "DK",
+   "GL"
+  ],
+  "regions": [
+   "DK"
+  ]
+ },
+ {
+  "code": "dak",
+  "name": "Dakota",
+  "iso639_2b": "dak",
+  "iso639_2t": "dak",
+  "iso639_3": "dak",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dak-US"
+ },
+ {
+  "code": "dav",
+  "name": "Taita",
+  "nativeName": "Kitaita",
+  "iso639_3": "dav",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dav-KE"
+ },
+ {
+  "code": "de",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "iso639_1": "de",
+  "iso639_2b": "ger",
+  "iso639_2t": "deu",
+  "iso639_3": "deu",
+  "script": "Latn",
+  "scripts": [
+   "Latf",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "de-DE",
+  "countries": [
+   "DE",
+   "AT",
+   "PL",
+   "CH",
+   "DK",
+   "BE",
+   "LU",
+   "LI",
+   "NL",
+   "GB",
+   "FR",
+   "HU"
+  ],
+  "regions": [
+   "AT",
+   "CH",
+   "DE"
+  ]
+ },
+ {
+  "code": "dhi",
+  "name": "Dhimal",
+  "iso639_3": "dhi",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "dhi-NP"
+ },
+ {
+  "code": "din",
+  "name": "Dinka",
+  "iso639_2b": "din",
+  "iso639_2t": "din",
+  "iso639_3": "din",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "din-SS"
+ },
+ {
+  "code": "doi",
+  "name": "Dogri",
+  "nativeName": "डोगरी",
+  "iso639_2b": "doi",
+  "iso639_2t": "doi",
+  "iso639_3": "doi",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "doi-IN"
+ },
+ {
+  "code": "dov",
+  "name": "Dombe",
+  "iso639_3": "dov",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dov-ZW"
+ },
+ {
+  "code": "dsb",
+  "name": "Lower Sorbian",
+  "nativeName": "dolnoserbšćina",
+  "iso639_2b": "dsb",
+  "iso639_2t": "dsb",
+  "iso639_3": "dsb",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dsb-DE"
+ },
+ {
+  "code": "dtp",
+  "name": "Central Dusun",
+  "iso639_3": "dtp",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dtp-MY"
+ },
+ {
+  "code": "dua",
+  "name": "Duala",
+  "nativeName": "duálá",
+  "iso639_2b": "dua",
+  "iso639_2t": "dua",
+  "iso639_3": "dua",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "dua-CM"
+ },
+ {
+  "code": "dv",
+  "name": "Divehi",
+  "iso639_1": "dv",
+  "iso639_2b": "div",
+  "iso639_2t": "div",
+  "iso639_3": "div",
+  "script": "Thaa",
+  "direction": "rtl",
+  "defaultLocale": "dv-MV",
+  "countries": [
+   "MV"
+  ]
+ },
+ {
+  "code": "dyu",
+  "name": "Dyula",
+  "iso639_2b": "dyu",
+  "iso639_2t": "dyu",
+  "iso639_3": "dyu",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "dyu-BF",
+  "countries": [
+   "BF"
+  ]
+ },
+ {
+  "code": "dz",
+  "name": "Dzongkha",
+  "nativeName": "རྫོང་ཁ",
+  "iso639_1": "dz",
+  "iso639_2b": "dzo",
+  "iso639_2t": "dzo",
+  "iso639_3": "dzo",
+  "script": "Tibt",
+  "scripts": [
+   "Tibt"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "dz-BT",
+  "countries": [
+   "BT"
+  ]
+ },
+ {
+  "code": "ee",
+  "name": "Ewe",
+  "nativeName": "eʋegbe",
+  "iso639_1": "ee",
+  "iso639_2b": "ewe",
+  "iso639_2t": "ewe",
+  "iso639_3": "ewe",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ee-GH",
+  "countries": [
+   "GH",
+   "TG"
+  ]
+ },
+ {
+  "code": "efi",
+  "name": "Efik",
+  "iso639_2b": "efi",
+  "iso639_2t": "efi",
+  "iso639_3": "efi",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "efi-NG"
+ },
+ {
+  "code": "el",
+  "name": "Greek",
+  "nativeName": "Ελληνικά",
+  "iso639_1": "el",
+  "iso639_2b": "gre",
+  "iso639_2t": "ell",
+  "iso639_3": "ell",
+  "script": "Grek",
+  "scripts": [
+   "Grek"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "el-GR",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "regions": [
+   "GR"
+  ]
+ },
+ {
+  "code": "en",
+  "name": "English",
+  "nativeName": "English",
+  "iso639_1": "en",
+  "iso639_2b": "eng",
+  "iso639_2t": "eng",
+  "iso639_3": "eng",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "en-US",
+  "countries": [
+   "US",
+   "IN",
+   "PK",
+   "NG",
+   "PH",
+   "GB",
+   "TZ",
+   "CA",
+   "SD",
+   "AU",
+   "ZA",
+   "MW"
+  ],
+  "regions": [
+   "AU",
+   "CA",
+   "GB",
+   "GH",
+   "HK",
+   "IE",
+   "IN",
+   "KE",
+   "NG",
+   "NZ",
+   "PH",
+   "PK",
+   "SG",
+   "TZ",
+   "US",
+   "ZA"
+  ]
+ },
+ {
+  "code": "enm",
+  "name": "Middle English",
+  "iso639_2b": "enm",
+  "iso639_2t": "enm",
+  "iso639_3": "enm",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "enm-GB"
+ },
+ {
+  "code": "eo",
+  "name": "Esperanto",
+  "nativeName": "Esperanto",
+  "iso639_1": "eo",
+  "iso639_2b": "epo",
+  "iso639_2t": "epo",
+  "iso639_3": "epo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "eo-001"
+ },
+ {
+  "code": "es",
+  "name": "Spanish",
+  "nativeName": "español",
+  "iso639_1": "es",
+  "iso639_2b": "spa",
+  "iso639_2t": "spa",
+  "iso639_3": "spa",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "es-ES",
+  "countries": [
+   "MX",
+   "AR",
+   "ES",
+   "CO",
+   "US",
+   "VE",
+   "PE",
+   "CL",
+   "EC",
+   "GT",
+   "CU",
+   "HN"
+  ],
+  "regions": [
+   "AR",
+   "BO",
+   "CL",
+   "CO",
+   "CR",
+   "CU",
+   "DO",
+   "EC",
+   "ES",
+   "GQ",
+   "GT",
+   "HN",
+   "MX",
+   "NI",
+   "PA",
+   "PE",
+   "PR",
+   "PY",
+   "SV",
+   "US",
+   "UY",
+   "VE"
+  ]
+ },
+ {
+  "code": "et",
+  "name": "Estonian",
+  "nativeName": "eesti",
+  "iso639_1": "et",
+  "iso639_2b": "est",
+  "iso639_2t": "est",
+  "iso639_3": "est",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "et-EE",
+  "countries": [
+   "EE"
+  ],
+  "regions": [
+   "EE",
+   "ET"
+  ]
+ },
+ {
+  "code": "eu",
+  "name": "Basque",
+  "nativeName": "euskara",
+  "iso639_1": "eu",
+  "iso639_2b": "baq",
+  "iso639_2t": "eus",
+  "iso639_3": "eus",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "eu-ES",
+  "countries": [
+   "ES"
+  ],
+  "regions": [
+   "ES"
+  ]
+ },
+ {
+  "code": "ewo",
+  "name": "Ewondo",
+  "nativeName": "ewondo",
+  "iso639_2b": "ewo",
+  "iso639_2t": "ewo",
+  "iso639_3": "ewo",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ewo-CM"
+ },
+ {
+  "code": "fa",
+  "name": "Persian",
+  "nativeName": "فارسی",
+  "iso639_1": "fa",
+  "iso639_2b": "per",
+  "iso639_2t": "fas",
+  "iso639_3": "fas",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "fa-IR",
+  "countries": [
+   "IR",
+   "AF",
+   "QA"
+  ],
+  "regions": [
+   "AF",
+   "IR"
+  ]
+ },
+ {
+  "code": "fan",
+  "name": "Fang",
+  "iso639_2b": "fan",
+  "iso639_2t": "fan",
+  "iso639_3": "fan",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "fan-GQ",
+  "countries": [
+   "GQ"
+  ]
+ },
+ {
+  "code": "ff",
+  "name": "Fula",
+  "nativeName": "Pulaar",
+  "iso639_1": "ff",
+  "iso639_2b": "ful",
+  "iso639_2t": "ful",
+  "iso639_3": "ful",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ff-SN",
+  "countries": [
+   "SN",
+   "GN",
+   "MR"
+  ],
+  "regions": [
+   "SN"
+  ]
+ },
+ {
+  "code": "fi",
+  "name": "Finnish",
+  "nativeName": "suomi",
+  "iso639_1": "fi",
+  "iso639_2b": "fin",
+  "iso639_2t": "fin",
+  "iso639_3": "fin",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fi-FI",
+  "countries": [
+   "FI",
+   "SE",
+   "EE"
+  ],
+  "regions": [
+   "FI"
+  ]
+ },
+ {
+  "code": "fil",
+  "name": "Filipino",
+  "nativeName": "Filipino",
+  "iso639_2b": "fil",
+  "iso639_2t": "fil",
+  "iso639_3": "fil",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fil-PH",
+  "countries": [
+   "PH"
+  ],
+  "regions": [
+   "PH"
+  ]
+ },
+ {
+  "code": "fj",
+  "name": "Fijian",
+  "iso639_1": "fj",
+  "iso639_2b": "fij",
+  "iso639_2t": "fij",
+  "iso639_3": "fij",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fj-FJ",
+  "countries": [
+   "FJ"
+  ],
+  "regions": [
+   "FJ"
+  ]
+ },
+ {
+  "code": "fo",
+  "name": "Faroese",
+  "nativeName": "føroyskt",
+  "iso639_1": "fo",
+  "iso639_2b": "fao",
+  "iso639_2t": "fao",
+  "iso639_3": "fao",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fo-FO",
+  "countries": [
+   "FO"
+  ]
+ },
+ {
+  "code": "fon",
+  "name": "Fon",
+  "iso639_2b": "fon",
+  "iso639_2t": "fon",
+  "iso639_3": "fon",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fon-BJ",
+  "countries": [
+   "BJ"
+  ]
+ },
+ {
+  "code": "fr",
+  "name": "French",
+  "nativeName": "français",
+  "iso639_1": "fr",
+  "iso639_2b": "fre",
+  "iso639_2t": "fra",
+  "iso639_3": "fra",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fr-FR",
+  "countries": [
+   "FR",
+   "CD",
+   "CM",
+   "DZ",
+   "MA",
+   "IT",
+   "CA",
+   "CI",
+   "BI",
+   "MG",
+   "TN",
+   "BF"
+  ],
+  "regions": [
+   "BE",
+   "CA",
+   "CH",
+   "FR"
+  ]
+ },
+ {
+  "code": "frk",
+  "name": "Frankish",
+  "iso639_3": "frk",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "frk-DE"
+ },
+ {
+  "code": "frm",
+  "name": "Middle French",
+  "iso639_2b": "frm",
+  "iso639_2t": "frm",
+  "iso639_3": "frm",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "frm-FR"
+ },
+ {
+  "code": "fro",
+  "name": "Old French",
+  "iso639_2b": "fro",
+  "iso639_2t": "fro",
+  "iso639_3": "fro",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "fro-FR"
+ },
+ {
+  "code": "frp",
+  "name": "Arpitan",
+  "iso639_3": "frp",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "frp-FR"
+ },
+ {
+  "code": "fur",
+  "name": "Friulian",
+  "nativeName": "furlan",
+  "iso639_2b": "fur",
+  "iso639_2t": "fur",
+  "iso639_3": "fur",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fur-IT"
+ },
+ {
+  "code": "fuv",
+  "name": "Nigerian Fulfulde",
+  "iso639_3": "fuv",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "fuv-NG",
+  "countries": [
+   "NG"
+  ]
+ },
+ {
+  "code": "fvr",
+  "name": "Fur",
+  "iso639_3": "fvr",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "fvr-SD"
+ },
+ {
+  "code": "fy",
+  "name": "Western Frisian",
+  "nativeName": "Frysk",
+  "iso639_1": "fy",
+  "iso639_2b": "fry",
+  "iso639_2t": "fry",
+  "iso639_3": "fry",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "fy-NL",
+  "countries": [
+   "NL"
+  ]
+ },
+ {
+  "code": "ga",
+  "name": "Irish",
+  "nativeName": "Gaeilge",
+  "iso639_1": "ga",
+  "iso639_2b": "gle",
+  "iso639_2t": "gle",
+  "iso639_3": "gle",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ga-IE",
+  "countries": [
+   "IE",
+   "GB"
+  ],
+  "regions": [
+   "IE"
+  ]
+ },
+ {
+  "code": "gaa",
+  "name": "Ga",
+  "nativeName": "Gã",
+  "iso639_2b": "gaa",
+  "iso639_2t": "gaa",
+  "iso639_3": "gaa",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gaa-GH",
+  "countries": [
+   "GH"
+  ]
+ },
+ {
+  "code": "gag",
+  "name": "Gagauz",
+  "iso639_3": "gag",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gag-MD"
+ },
+ {
+  "code": "gay",
+  "name": "Gayo",
+  "iso639_2b": "gay",
+  "iso639_2t": "gay",
+  "iso639_3": "gay",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gay-ID"
+ },
+ {
+  "code": "gcf",
+  "name": "Guadeloupean Creole French",
+  "iso639_3": "gcf",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gcf-GP"
+ },
+ {
+  "code": "gd",
+  "name": "Scottish Gaelic",
+  "nativeName": "Gàidhlig",
+  "iso639_1": "gd",
+  "iso639_2b": "gla",
+  "iso639_2t": "gla",
+  "iso639_3": "gla",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "gd-GB",
+  "countries": [
+   "GB"
+  ]
+ },
+ {
+  "code": "gez",
+  "name": "Geez",
+  "iso639_2b": "gez",
+  "iso639_2t": "gez",
+  "iso639_3": "gez",
+  "script": "Ethi",
+  "direction": "ltr",
+  "defaultLocale": "gez-ET"
+ },
+ {
+  "code": "gil",
+  "name": "Gilbertese",
+  "iso639_2b": "gil",
+  "iso639_2t": "gil",
+  "iso639_3": "gil",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gil-KI",
+  "countries": [
+   "KI"
+  ]
+ },
+ {
+  "code": "gl",
+  "name": "Galician",
+  "nativeName": "galego",
+  "iso639_1": "gl",
+  "iso639_2b": "glg",
+  "iso639_2t": "glg",
+  "iso639_3": "glg",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "gl-ES",
+  "countries": [
+   "ES"
+  ],
+  "regions": [
+   "ES"
+  ]
+ },
+ {
+  "code": "gmh",
+  "name": "Middle High German",
+  "iso639_2b": "gmh",
+  "iso639_2t": "gmh",
+  "iso639_3": "gmh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gmh-DE"
+ },
+ {
+  "code": "gn",
+  "name": "Guarani",
+  "iso639_1": "gn",
+  "iso639_2b": "grn",
+  "iso639_2t": "grn",
+  "iso639_3": "grn",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "gn-PY",
+  "countries": [
+   "PY"
+  ]
+ },
+ {
+  "code": "goh",
+  "name": "Old High German",
+  "iso639_2b": "goh",
+  "iso639_2t": "goh",
+  "iso639_3": "goh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "goh-DE"
+ },
+ {
+  "code": "gon",
+  "name": "Gondi",
+  "iso639_2b": "gon",
+  "iso639_2t": "gon",
+  "iso639_3": "gon",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "gon-IN"
+ },
+ {
+  "code": "gos",
+  "name": "Gronings",
+  "iso639_3": "gos",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gos-NL"
+ },
+ {
+  "code": "got",
+  "name": "Gothic",
+  "iso639_2b": "got",
+  "iso639_2t": "got",
+  "iso639_3": "got",
+  "script": "Goth",
+  "direction": "ltr",
+  "defaultLocale": "got-UA"
+ },
+ {
+  "code": "grc",
+  "name": "Ancient Greek",
+  "iso639_2b": "grc",
+  "iso639_2t": "grc",
+  "iso639_3": "grc",
+  "script": "Grek",
+  "direction": "ltr",
+  "defaultLocale": "grc-GR"
+ },
+ {
+  "code": "gsw",
+  "name": "Swiss German",
+  "nativeName": "Schwiizertüütsch",
+  "iso639_2b": "gsw",
+  "iso639_2t": "gsw",
+  "iso639_3": "gsw",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gsw-CH",
+  "countries": [
+   "CH",
+   "LI"
+  ]
+ },
+ {
+  "code": "gu",
+  "name": "Gujarati",
+  "nativeName": "ગુજરાતી",
+  "iso639_1": "gu",
+  "iso639_2b": "guj",
+  "iso639_2t": "guj",
+  "iso639_3": "guj",
+  "script": "Gujr",
+  "scripts": [
+   "Gujr"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "gu-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "gv",
+  "name": "Manx",
+  "nativeName": "Gaelg",
+  "iso639_1": "gv",
+  "iso639_2b": "glv",
+  "iso639_2t": "glv",
+  "iso639_3": "glv",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "gv-IM",
+  "countries": [
+   "IM"
+  ]
+ },
+ {
+  "code": "gvr",
+  "name": "Gurung",
+  "iso639_3": "gvr",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "gvr-NP"
+ },
+ {
+  "code": "ha",
+  "name": "Hausa",
+  "nativeName": "Hausa",
+  "iso639_1": "ha",
+  "iso639_2b": "hau",
+  "iso639_2t": "hau",
+  "iso639_3": "hau",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ha-NG",
+  "countries": [
+   "NG",
+   "NE"
+  ],
+  "regions": [
+   "NG"
+  ]
+ },
+ {
+  "code": "haw",
+  "name": "Hawaiian",
+  "nativeName": "ʻŌlelo Hawaiʻi",
+  "iso639_2b": "haw",
+  "iso639_2t": "haw",
+  "iso639_3": "haw",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "haw-US",
+  "countries": [
+   "US"
+  ]
+ },
+ {
+  "code": "he",
+  "name": "Hebrew",
+  "nativeName": "עברית",
+  "iso639_1": "he",
+  "iso639_2b": "heb",
+  "iso639_2t": "heb",
+  "iso639_3": "heb",
+  "script": "Hebr",
+  "scripts": [
+   "Hebr"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "he-IL",
+  "countries": [
+   "IL"
+  ],
+  "regions": [
+   "IL"
+  ]
+ },
+ {
+  "code": "hi",
+  "name": "Hindi",
+  "nativeName": "हिन्दी",
+  "iso639_1": "hi",
+  "iso639_2b": "hin",
+  "iso639_2t": "hin",
+  "iso639_3": "hin",
+  "script": "Deva",
+  "scripts": [
+   "Deva",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "hi-IN",
+  "countries": [
+   "IN",
+   "FJ"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "hil",
+  "name": "Hiligaynon",
+  "iso639_2b": "hil",
+  "iso639_2t": "hil",
+  "iso639_3": "hil",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hil-PH",
+  "countries": [
+   "PH"
+  ]
+ },
+ {
+  "code": "hlb",
+  "name": "Halbi",
+  "iso639_3": "hlb",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "hlb-IN"
+ },
+ {
+  "code": "hmn",
+  "name": "Hmong",
+  "iso639_2b": "hmn",
+  "iso639_2t": "hmn",
+  "iso639_3": "hmn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hmn-CN"
+ },
+ {
+  "code": "hne",
+  "name": "Chhattisgarhi",
+  "iso639_3": "hne",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "hne-IN"
+ },
+ {
+  "code": "hni",
+  "name": "Hani",
+  "iso639_3": "hni",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hni-CN"
+ },
+ {
+  "code": "hoc",
+  "name": "Ho",
+  "iso639_3": "hoc",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "hoc-IN"
+ },
+ {
+  "code": "hr",
+  "name": "Croatian",
+  "nativeName": "hrvatski",
+  "iso639_1": "hr",
+  "iso639_2b": "hrv",
+  "iso639_2t": "hrv",
+  "iso639_3": "hrv",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "hr-HR",
+  "countries": [
+   "HR",
+   "BA",
+   "AT",
+   "RS",
+   "SI"
+  ],
+  "regions": [
+   "HR"
+  ]
+ },
+ {
+  "code": "hrx",
+  "name": "Hunsrik",
+  "iso639_3": "hrx",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hrx-BR"
+ },
+ {
+  "code": "hsb",
+  "name": "Upper Sorbian",
+  "nativeName": "hornjoserbšćina",
+  "iso639_2b": "hsb",
+  "iso639_2t": "hsb",
+  "iso639_3": "hsb",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hsb-DE"
+ },
+ {
+  "code": "ht",
+  "name": "Haitian Creole",
+  "iso639_1": "ht",
+  "iso639_2b": "hat",
+  "iso639_2t": "hat",
+  "iso639_3": "hat",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ht-HT",
+  "countries": [
+   "HT"
+  ],
+  "regions": [
+   "HT"
+  ]
+ },
+ {
+  "code": "hu",
+  "name": "Hungarian",
+  "nativeName": "magyar",
+  "iso639_1": "hu",
+  "iso639_2b": "hun",
+  "iso639_2t": "hun",
+  "iso639_3": "hun",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "hu-HU",
+  "countries": [
+   "HU",
+   "RS",
+   "AT",
+   "RO",
+   "SK"
+  ],
+  "regions": [
+   "HU"
+  ]
+ },
+ {
+  "code": "hup",
+  "name": "Hupa",
+  "iso639_2b": "hup",
+  "iso639_2t": "hup",
+  "iso639_3": "hup",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hup-US"
+ },
+ {
+  "code": "hy",
+  "name": "Armenian",
+  "nativeName": "հայերեն",
+  "iso639_1": "hy",
+  "iso639_2b": "arm",
+  "iso639_2t": "hye",
+  "iso639_3": "hye",
+  "script": "Armn",
+  "scripts": [
+   "Armn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "hy-AM",
+  "countries": [
+   "AM",
+   "GE",
+   "LB"
+  ],
+  "regions": [
+   "AM"
+  ]
+ },
+ {
+  "code": "hz",
+  "name": "Herero",
+  "iso639_1": "hz",
+  "iso639_2b": "her",
+  "iso639_2t": "her",
+  "iso639_3": "her",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "hz-NA",
+  "countries": [
+   "NA"
+  ]
+ },
+ {
+  "code": "ia",
+  "name": "Interlingua",
+  "nativeName": "interlingua",
+  "iso639_1": "ia",
+  "iso639_2b": "ina",
+  "iso639_2t": "ina",
+  "iso639_3": "ina",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ia-001"
+ },
+ {
+  "code": "iba",
+  "name": "Iban",
+  "iso639_2b": "iba",
+  "iso639_2t": "iba",
+  "iso639_3": "iba",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "iba-MY"
+ },
+ {
+  "code": "id",
+  "name": "Indonesian",
+  "nativeName": "Indonesia",
+  "iso639_1": "id",
+  "iso639_2b": "ind",
+  "iso639_2t": "ind",
+  "iso639_3": "ind",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "id-ID",
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "ID"
+  ]
+ },
+ {
+  "code": "ie",
+  "name": "Interlingue",
+  "nativeName": "Interlingue",
+  "iso639_1": "ie",
+  "iso639_2b": "ile",
+  "iso639_2t": "ile",
+  "iso639_3": "ile",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ie-EE"
+ },
+ {
+  "code": "ig",
+  "name": "Igbo",
+  "nativeName": "Igbo",
+  "iso639_1": "ig",
+  "iso639_2b": "ibo",
+  "iso639_2t": "ibo",
+  "iso639_3": "ibo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ig-NG",
+  "countries": [
+   "NG"
+  ],
+  "regions": [
+   "NG"
+  ]
+ },
+ {
+  "code": "ikt",
+  "name": "Western Canadian Inuktitut",
+  "iso639_3": "ikt",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ikt-CA"
+ },
+ {
+  "code": "ilo",
+  "name": "Iloko",
+  "iso639_2b": "ilo",
+  "iso639_2t": "ilo",
+  "iso639_3": "ilo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ilo-PH",
+  "countries": [
+   "PH"
+  ]
+ },
+ {
+  "code": "inh",
+  "name": "Ingush",
+  "iso639_2b": "inh",
+  "iso639_2t": "inh",
+  "iso639_3": "inh",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "inh-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "io",
+  "name": "Ido",
+  "iso639_1": "io",
+  "iso639_2b": "ido",
+  "iso639_2t": "ido",
+  "iso639_3": "ido",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "io-001"
+ },
+ {
+  "code": "is",
+  "name": "Icelandic",
+  "nativeName": "íslenska",
+  "iso639_1": "is",
+  "iso639_2b": "ice",
+  "iso639_2t": "isl",
+  "iso639_3": "isl",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "is-IS",
+  "countries": [
+   "IS"
+  ],
+  "regions": [
+   "IS"
+  ]
+ },
+ {
+  "code": "it",
+  "name": "Italian",
+  "nativeName": "italiano",
+  "iso639_1": "it",
+  "iso639_2b": "ita",
+  "iso639_2t": "ita",
+  "iso639_3": "ita",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "it-IT",
+  "countries": [
+   "IT",
+   "CH",
+   "HR",
+   "SM",
+   "VA",
+   "DE",
+   "AT",
+   "MT"
+  ],
+  "regions": [
+   "CH",
+   "IT"
+  ]
+ },
+ {
+  "code": "iu",
+  "name": "Inuktitut",
+  "iso639_1": "iu",
+  "iso639_2b": "iku",
+  "iso639_2t": "iku",
+  "iso639_3": "iku",
+  "script": "Cans",
+  "scripts": [
+   "Cans",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "iu-CA",
+  "countries": [
+   "CA"
+  ],
+  "regions": [
+   "CA"
+  ]
+ },
+ {
+  "code": "ja",
+  "name": "Japanese",
+  "nativeName": "日本語",
+  "iso639_1": "ja",
+  "iso639_2b": "jpn",
+  "iso639_2t": "jpn",
+  "iso639_3": "jpn",
+  "script": "Jpan",
+  "scripts": [
+   "Jpan"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ja-JP",
+  "countries": [
+   "JP"
+  ],
+  "regions": [
+   "JP"
+  ]
+ },
+ {
+  "code": "jam",
+  "name": "Jamaican Creole English",
+  "iso639_3": "jam",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "jam-JM",
+  "countries": [
+   "JM"
+  ]
+ },
+ {
+  "code": "jbo",
+  "name": "Lojban",
+  "iso639_2b": "jbo",
+  "iso639_2t": "jbo",
+  "iso639_3": "jbo",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "jbo-001"
+ },
+ {
+  "code": "jns",
+  "name": "Jaunsari",
+  "iso639_3": "jns",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "jns-IN"
+ },
+ {
+  "code": "jv",
+  "name": "Javanese",
+  "nativeName": "Jawa",
+  "iso639_1": "jv",
+  "iso639_2b": "jav",
+  "iso639_2t": "jav",
+  "iso639_3": "jav",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "jv-ID",
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "ID"
+  ]
+ },
+ {
+  "code": "ka",
+  "name": "Georgian",
+  "nativeName": "ქართული",
+  "iso639_1": "ka",
+  "iso639_2b": "geo",
+  "iso639_2t": "kat",
+  "iso639_3": "kat",
+  "script": "Geor",
+  "scripts": [
+   "Geor"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ka-GE",
+  "countries": [
+   "GE"
+  ],
+  "regions": [
+   "GE"
+  ]
+ },
+ {
+  "code": "kaa",
+  "name": "Kara-Kalpak",
+  "iso639_2b": "kaa",
+  "iso639_2t": "kaa",
+  "iso639_3": "kaa",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kaa-UZ"
+ },
+ {
+  "code": "kab",
+  "name": "Kabyle",
+  "nativeName": "Taqbaylit",
+  "iso639_2b": "kab",
+  "iso639_2t": "kab",
+  "iso639_3": "kab",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kab-DZ",
+  "countries": [
+   "DZ"
+  ],
+  "regions": [
+   "DZ"
+  ]
+ },
+ {
+  "code": "kac",
+  "name": "Kachin",
+  "iso639_2b": "kac",
+  "iso639_2t": "kac",
+  "iso639_3": "kac",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kac-MM"
+ },
+ {
+  "code": "kam",
+  "name": "Kamba",
+  "nativeName": "Kikamba",
+  "iso639_2b": "kam",
+  "iso639_2t": "kam",
+  "iso639_3": "kam",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kam-KE",
+  "countries": [
+   "KE"
+  ],
+  "regions": [
+   "KE"
+  ]
+ },
+ {
+  "code": "kbd",
+  "name": "Kabardian",
+  "iso639_2b": "kbd",
+  "iso639_2t": "kbd",
+  "iso639_3": "kbd",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "kbd-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "kbp",
+  "name": "Kabiyè",
+  "iso639_3": "kbp",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kbp-TG"
+ },
+ {
+  "code": "kde",
+  "name": "Makonde",
+  "nativeName": "Chimakonde",
+  "iso639_3": "kde",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kde-TZ"
+ },
+ {
+  "code": "kdx",
+  "name": "Kam",
+  "iso639_3": "kdx",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kdx-NG"
+ },
+ {
+  "code": "kea",
+  "name": "Kabuverdianu",
+  "nativeName": "kabuverdianu",
+  "iso639_3": "kea",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kea-CV",
+  "countries": [
+   "CV"
+  ],
+  "regions": [
+   "CV"
+  ]
+ },
+ {
+  "code": "kek",
+  "name": "Qʼeqchiʼ",
+  "iso639_3": "kek",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kek-GT",
+  "countries": [
+   "GT",
+   "BZ"
+  ]
+ },
+ {
+  "code": "kfq",
+  "name": "Korku",
+  "iso639_3": "kfq",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "kfq-IN"
+ },
+ {
+  "code": "kg",
+  "name": "Kongo",
+  "iso639_1": "kg",
+  "iso639_2b": "kon",
+  "iso639_2t": "kon",
+  "iso639_3": "kon",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kg-CD",
+  "countries": [
+   "CD"
+  ]
+ },
+ {
+  "code": "kha",
+  "name": "Khasi",
+  "iso639_2b": "kha",
+  "iso639_2t": "kha",
+  "iso639_3": "kha",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kha-IN",
+  "countries": [
+   "IN"
+  ]
+ },
+ {
+  "code": "ki",
+  "name": "Kikuyu",
+  "nativeName": "Gikuyu",
+  "iso639_1": "ki",
+  "iso639_2b": "kik",
+  "iso639_2t": "kik",
+  "iso639_3": "kik",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ki-KE",
+  "countries": [
+   "KE"
+  ]
+ },
+ {
+  "code": "kj",
+  "name": "Kuanyama",
+  "iso639_1": "kj",
+  "iso639_2b": "kua",
+  "iso639_2t": "kua",
+  "iso639_3": "kua",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kj-NA",
+  "countries": [
+   "NA"
+  ]
+ },
+ {
+  "code": "kjh",
+  "name": "Khakas",
+  "iso639_3": "kjh",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "kjh-RU"
+ },
+ {
+  "code": "kk",
+  "name": "Kazakh",
+  "nativeName": "қазақ тілі",
+  "iso639_1": "kk",
+  "iso639_2b": "kaz",
+  "iso639_2t": "kaz",
+  "iso639_3": "kaz",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kk-KZ",
+  "countries": [
+   "KZ",
+   "MN"
+  ],
+  "regions": [
+   "KZ"
+  ]
+ },
+ {
+  "code": "kl",
+  "name": "Kalaallisut",
+  "nativeName": "kalaallisut",
+  "iso639_1": "kl",
+  "iso639_2b": "kal",
+  "iso639_2t": "kal",
+  "iso639_3": "kal",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kl-GL",
+  "countries": [
+   "GL",
+   "DK"
+  ]
+ },
+ {
+  "code": "kln",
+  "name": "Kalenjin",
+  "nativeName": "Kalenjin",
+  "iso639_3": "kln",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kln-KE",
+  "countries": [
+   "KE"
+  ]
+ },
+ {
+  "code": "klr",
+  "name": "Khaling",
+  "iso639_3": "klr",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "klr-NP"
+ },
+ {
+  "code": "km",
+  "name": "Khmer",
+  "nativeName": "ខ្មែរ",
+  "iso639_1": "km",
+  "iso639_2b": "khm",
+  "iso639_2t": "khm",
+  "iso639_3": "khm",
+  "script": "Khmr",
+  "scripts": [
+   "Khmr"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "km-KH",
+  "countries": [
+   "KH"
+  ],
+  "regions": [
+   "KH"
+  ]
+ },
+ {
+  "code": "kmb",
+  "name": "Kimbundu",
+  "iso639_2b": "kmb",
+  "iso639_2t": "kmb",
+  "iso639_3": "kmb",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kmb-AO",
+  "countries": [
+   "AO"
+  ]
+ },
+ {
+  "code": "kmj",
+  "name": "Kumarbhag Paharia",
+  "iso639_3": "kmj",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "kmj-IN"
+ },
+ {
+  "code": "kn",
+  "name": "Kannada",
+  "nativeName": "ಕನ್ನಡ",
+  "iso639_1": "kn",
+  "iso639_2b": "kan",
+  "iso639_2t": "kan",
+  "iso639_3": "kan",
+  "script": "Knda",
+  "scripts": [
+   "Knda"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kn-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "ko",
+  "name": "Korean",
+  "nativeName": "한국어",
+  "iso639_1": "ko",
+  "iso639_2b": "kor",
+  "iso639_2t": "kor",
+  "iso639_3": "kor",
+  "script": "Kore",
+  "scripts": [
+   "Hang"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ko-KR",
+  "countries": [
+   "KR",
+   "KP",
+   "CN"
+  ],
+  "regions": [
+   "KR"
+  ]
+ },
+ {
+  "code": "kok",
+  "name": "Konkani",
+  "nativeName": "कोंकणी",
+  "iso639_2b": "kok",
+  "iso639_2t": "kok",
+  "iso639_3": "kok",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "kok-IN",
+  "countries": [
+   "IN"
+  ]
+ },
+ {
+  "code": "kos",
+  "name": "Kosraean",
+  "iso639_2b": "kos",
+  "iso639_2t": "kos",
+  "iso639_3": "kos",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kos-FM",
+  "countries": [
+   "FM"
+  ]
+ },
+ {
+  "code": "kpy",
+  "name": "Koryak",
+  "iso639_3": "kpy",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "kpy-RU"
+ },
+ {
+  "code": "kr",
+  "name": "Kanuri",
+  "iso639_1": "kr",
+  "iso639_2b": "kau",
+  "iso639_2t": "kau",
+  "iso639_3": "kau",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "kr-NG"
+ },
+ {
+  "code": "krc",
+  "name": "Karachay-Balkar",
+  "iso639_2b": "krc",
+  "iso639_2t": "krc",
+  "iso639_3": "krc",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "krc-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "kri",
+  "name": "Krio",
+  "iso639_3": "kri",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kri-SL",
+  "countries": [
+   "SL"
+  ]
+ },
+ {
+  "code": "kru",
+  "name": "Kurukh",
+  "iso639_2b": "kru",
+  "iso639_2t": "kru",
+  "iso639_3": "kru",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "kru-IN"
+ },
+ {
+  "code": "ks",
+  "name": "Kashmiri",
+  "nativeName": "کٲشُر",
+  "iso639_1": "ks",
+  "iso639_2b": "kas",
+  "iso639_2t": "kas",
+  "iso639_3": "kas",
+  "script": "Arab",
+  "scripts": [
+   "Arab",
+   "Deva"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "ks-IN",
+  "countries": [
+   "IN"
+  ]
+ },
+ {
+  "code": "ksh",
+  "name": "Colognian",
+  "nativeName": "Kölsch",
+  "iso639_3": "ksh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ksh-DE"
+ },
+ {
+  "code": "ktu",
+  "name": "Kituba (Democratic Republic of Congo)",
+  "iso639_3": "ktu",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ktu-CD"
+ },
+ {
+  "code": "ku",
+  "name": "Kurdish",
+  "nativeName": "kurdî (kurmancî)",
+  "iso639_1": "ku",
+  "iso639_2b": "kur",
+  "iso639_2t": "kur",
+  "iso639_3": "kur",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ku-TR",
+  "countries": [
+   "TR",
+   "IQ",
+   "SY"
+  ],
+  "regions": [
+   "TR"
+  ]
+ },
+ {
+  "code": "kum",
+  "name": "Kumyk",
+  "iso639_2b": "kum",
+  "iso639_2t": "kum",
+  "iso639_3": "kum",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "kum-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "kv",
+  "name": "Komi",
+  "iso639_1": "kv",
+  "iso639_2b": "kom",
+  "iso639_2t": "kom",
+  "iso639_3": "kom",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "kv-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "kw",
+  "name": "Cornish",
+  "nativeName": "kernewek",
+  "iso639_1": "kw",
+  "iso639_2b": "cor",
+  "iso639_2t": "cor",
+  "iso639_3": "cor",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "kw-GB"
+ },
+ {
+  "code": "ky",
+  "name": "Kyrgyz",
+  "nativeName": "кыргызча",
+  "iso639_1": "ky",
+  "iso639_2b": "kir",
+  "iso639_2t": "kir",
+  "iso639_3": "kir",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ky-KG",
+  "countries": [
+   "KG"
+  ],
+  "regions": [
+   "KG"
+  ]
+ },
+ {
+  "code": "la",
+  "name": "Latin",
+  "iso639_1": "la",
+  "iso639_2b": "lat",
+  "iso639_2t": "lat",
+  "iso639_3": "lat",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "la-VA",
+  "countries": [
+   "VA"
+  ]
+ },
+ {
+  "code": "lb",
+  "name": "Luxembourgish",
+  "nativeName": "Lëtzebuergesch",
+  "iso639_1": "lb",
+  "iso639_2b": "ltz",
+  "iso639_2t": "ltz",
+  "iso639_3": "ltz",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lb-LU",
+  "countries": [
+   "LU"
+  ],
+  "regions": [
+   "LU"
+  ]
+ },
+ {
+  "code": "lfn",
+  "name": "Lingua Franca Nova",
+  "iso639_3": "lfn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "lfn-001"
+ },
+ {
+  "code": "lg",
+  "name": "Ganda",
+  "nativeName": "Luganda",
+  "iso639_1": "lg",
+  "iso639_2b": "lug",
+  "iso639_2t": "lug",
+  "iso639_3": "lug",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lg-UG",
+  "countries": [
+   "UG"
+  ],
+  "regions": [
+   "IN",
+   "UG"
+  ]
+ },
+ {
+  "code": "li",
+  "name": "Limburgish",
+  "iso639_1": "li",
+  "iso639_2b": "lim",
+  "iso639_2t": "lim",
+  "iso639_3": "lim",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "li-NL",
+  "countries": [
+   "NL"
+  ]
+ },
+ {
+  "code": "lij",
+  "name": "Ligurian",
+  "nativeName": "ligure",
+  "iso639_3": "lij",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lij-IT"
+ },
+ {
+  "code": "lkt",
+  "name": "Lakota",
+  "nativeName": "Lakȟólʼiyapi",
+  "iso639_3": "lkt",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "lkt-US"
+ },
+ {
+  "code": "lmo",
+  "name": "Lombard",
+  "nativeName": "Lombard",
+  "iso639_3": "lmo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lmo-IT",
+  "countries": [
+   "IT"
+  ]
+ },
+ {
+  "code": "ln",
+  "name": "Lingala",
+  "nativeName": "lingála",
+  "iso639_1": "ln",
+  "iso639_2b": "lin",
+  "iso639_2t": "lin",
+  "iso639_3": "lin",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ln-CD",
+  "countries": [
+   "CD"
+  ],
+  "regions": [
+   "CD"
+  ]
+ },
+ {
+  "code": "lo",
+  "name": "Lao",
+  "nativeName": "ລາວ",
+  "iso639_1": "lo",
+  "iso639_2b": "lao",
+  "iso639_2t": "lao",
+  "iso639_3": "lao",
+  "script": "Laoo",
+  "scripts": [
+   "Laoo"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lo-LA",
+  "countries": [
+   "LA"
+  ],
+  "regions": [
+   "LA"
+  ]
+ },
+ {
+  "code": "lol",
+  "name": "Mongo",
+  "iso639_2b": "lol",
+  "iso639_2t": "lol",
+  "iso639_3": "lol",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "lol-CD"
+ },
+ {
+  "code": "loz",
+  "name": "Lozi",
+  "iso639_2b": "loz",
+  "iso639_2t": "loz",
+  "iso639_3": "loz",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "loz-ZM",
+  "countries": [
+   "ZM"
+  ]
+ },
+ {
+  "code": "lt",
+  "name": "Lithuanian",
+  "nativeName": "lietuvių",
+  "iso639_1": "lt",
+  "iso639_2b": "lit",
+  "iso639_2t": "lit",
+  "iso639_3": "lit",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lt-LT",
+  "countries": [
+   "LT",
+   "PL"
+  ],
+  "regions": [
+   "LT"
+  ]
+ },
+ {
+  "code": "ltg",
+  "name": "Latgalian",
+  "iso639_3": "ltg",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ltg-LV",
+  "countries": [
+   "LV"
+  ]
+ },
+ {
+  "code": "lu",
+  "name": "Luba-Katanga",
+  "nativeName": "Tshiluba",
+  "iso639_1": "lu",
+  "iso639_2b": "lub",
+  "iso639_2t": "lub",
+  "iso639_3": "lub",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "lu-CD"
+ },
+ {
+  "code": "lua",
+  "name": "Luba-Lulua",
+  "iso639_2b": "lua",
+  "iso639_2t": "lua",
+  "iso639_3": "lua",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lua-CD",
+  "countries": [
+   "CD"
+  ]
+ },
+ {
+  "code": "luo",
+  "name": "Luo",
+  "nativeName": "Dholuo",
+  "iso639_2b": "luo",
+  "iso639_2t": "luo",
+  "iso639_3": "luo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "luo-KE",
+  "countries": [
+   "KE"
+  ],
+  "regions": [
+   "KE"
+  ]
+ },
+ {
+  "code": "lus",
+  "name": "Mizo",
+  "iso639_2b": "lus",
+  "iso639_2t": "lus",
+  "iso639_3": "lus",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lus-IN"
+ },
+ {
+  "code": "luy",
+  "name": "Luyia",
+  "nativeName": "Luluhia",
+  "iso639_3": "luy",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "luy-KE",
+  "countries": [
+   "KE"
+  ]
+ },
+ {
+  "code": "lv",
+  "name": "Latvian",
+  "nativeName": "latviešu",
+  "iso639_1": "lv",
+  "iso639_2b": "lav",
+  "iso639_2t": "lav",
+  "iso639_3": "lav",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "lv-LV",
+  "countries": [
+   "LV"
+  ],
+  "regions": [
+   "LV"
+  ]
+ },
+ {
+  "code": "lzh",
+  "name": "Literary Chinese",
+  "iso639_3": "lzh",
+  "script": "Hant",
+  "direction": "ltr",
+  "defaultLocale": "lzh-CN"
+ },
+ {
+  "code": "mad",
+  "name": "Madurese",
+  "iso639_2b": "mad",
+  "iso639_2t": "mad",
+  "iso639_3": "mad",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mad-ID",
+  "countries": [
+   "ID"
+  ]
+ },
+ {
+  "code": "mag",
+  "name": "Magahi",
+  "iso639_2b": "mag",
+  "iso639_2t": "mag",
+  "iso639_3": "mag",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mag-IN"
+ },
+ {
+  "code": "mai",
+  "name": "Maithili",
+  "nativeName": "मैथिली",
+  "iso639_2b": "mai",
+  "iso639_2t": "mai",
+  "iso639_3": "mai",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mai-IN",
+  "countries": [
+   "IN",
+   "NP"
+  ]
+ },
+ {
+  "code": "mak",
+  "name": "Makasar",
+  "iso639_2b": "mak",
+  "iso639_2t": "mak",
+  "iso639_3": "mak",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mak-ID"
+ },
+ {
+  "code": "man",
+  "name": "Mandingo",
+  "iso639_2b": "man",
+  "iso639_2t": "man",
+  "iso639_3": "man",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "man-GM",
+  "countries": [
+   "GN",
+   "GM"
+  ]
+ },
+ {
+  "code": "mdf",
+  "name": "Moksha",
+  "iso639_2b": "mdf",
+  "iso639_2t": "mdf",
+  "iso639_3": "mdf",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "mdf-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "men",
+  "name": "Mende",
+  "iso639_2b": "men",
+  "iso639_2t": "men",
+  "iso639_3": "men",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "men-SL",
+  "countries": [
+   "SL"
+  ]
+ },
+ {
+  "code": "mfe",
+  "name": "Morisyen",
+  "nativeName": "kreol morisien",
+  "iso639_3": "mfe",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mfe-MU",
+  "countries": [
+   "MU"
+  ]
+ },
+ {
+  "code": "mg",
+  "name": "Malagasy",
+  "nativeName": "Malagasy",
+  "iso639_1": "mg",
+  "iso639_2b": "mlg",
+  "iso639_2t": "mlg",
+  "iso639_3": "mlg",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mg-MG",
+  "countries": [
+   "MG"
+  ],
+  "regions": [
+   "MG"
+  ]
+ },
+ {
+  "code": "mh",
+  "name": "Marshallese",
+  "iso639_1": "mh",
+  "iso639_2b": "mah",
+  "iso639_2t": "mah",
+  "iso639_3": "mah",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mh-MH",
+  "countries": [
+   "MH"
+  ]
+ },
+ {
+  "code": "mi",
+  "name": "Māori",
+  "nativeName": "Māori",
+  "iso639_1": "mi",
+  "iso639_2b": "mao",
+  "iso639_2t": "mri",
+  "iso639_3": "mri",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mi-NZ",
+  "countries": [
+   "NZ"
+  ],
+  "regions": [
+   "NZ"
+  ]
+ },
+ {
+  "code": "min",
+  "name": "Minangkabau",
+  "iso639_2b": "min",
+  "iso639_2t": "min",
+  "iso639_3": "min",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "min-ID"
+ },
+ {
+  "code": "mk",
+  "name": "Macedonian",
+  "nativeName": "македонски",
+  "iso639_1": "mk",
+  "iso639_2b": "mac",
+  "iso639_2t": "mkd",
+  "iso639_3": "mkd",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mk-MK",
+  "countries": [
+   "MK"
+  ],
+  "regions": [
+   "MK"
+  ]
+ },
+ {
+  "code": "ml",
+  "name": "Malayalam",
+  "nativeName": "മലയാളം",
+  "iso639_1": "ml",
+  "iso639_2b": "mal",
+  "iso639_2t": "mal",
+  "iso639_3": "mal",
+  "script": "Mlym",
+  "scripts": [
+   "Mlym"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ml-IN",
+  "countries": [
+   "IN",
+   "AE"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "mn",
+  "name": "Mongolian",
+  "nativeName": "монгол",
+  "iso639_1": "mn",
+  "iso639_2b": "mon",
+  "iso639_2t": "mon",
+  "iso639_3": "mon",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl",
+   "Mong"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mn-MN",
+  "countries": [
+   "CN",
+   "MN"
+  ],
+  "regions": [
+   "MN"
+  ]
+ },
+ {
+  "code": "mni",
+  "name": "Manipuri",
+  "nativeName": "মৈতৈলোন্",
+  "iso639_2b": "mni",
+  "iso639_2t": "mni",
+  "iso639_3": "mni",
+  "script": "Beng",
+  "scripts": [
+   "Beng",
+   "Mtei"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mni-IN"
+ },
+ {
+  "code": "mns",
+  "name": "Mansi",
+  "iso639_3": "mns",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "mns-RU"
+ },
+ {
+  "code": "moh",
+  "name": "Mohawk",
+  "iso639_2b": "moh",
+  "iso639_2t": "moh",
+  "iso639_3": "moh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "moh-CA"
+ },
+ {
+  "code": "mos",
+  "name": "Mossi",
+  "iso639_2b": "mos",
+  "iso639_2t": "mos",
+  "iso639_3": "mos",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mos-BF",
+  "countries": [
+   "BF"
+  ]
+ },
+ {
+  "code": "mr",
+  "name": "Marathi",
+  "nativeName": "मराठी",
+  "iso639_1": "mr",
+  "iso639_2b": "mar",
+  "iso639_2t": "mar",
+  "iso639_3": "mar",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mr-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "mrj",
+  "name": "Western Mari",
+  "iso639_3": "mrj",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "mrj-RU"
+ },
+ {
+  "code": "ms",
+  "name": "Malay",
+  "nativeName": "Melayu",
+  "iso639_1": "ms",
+  "iso639_2b": "may",
+  "iso639_2t": "msa",
+  "iso639_3": "msa",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ms-MY",
+  "countries": [
+   "MY",
+   "SG",
+   "BN",
+   "CC"
+  ],
+  "regions": [
+   "MY"
+  ]
+ },
+ {
+  "code": "mt",
+  "name": "Maltese",
+  "nativeName": "Malti",
+  "iso639_1": "mt",
+  "iso639_2b": "mlt",
+  "iso639_2t": "mlt",
+  "iso639_3": "mlt",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "mt-MT",
+  "countries": [
+   "MT"
+  ],
+  "regions": [
+   "MT"
+  ]
+ },
+ {
+  "code": "mtp",
+  "name": "Wichí Lhamtés Nocten",
+  "iso639_3": "mtp",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mtp-BO"
+ },
+ {
+  "code": "mus",
+  "name": "Muscogee",
+  "iso639_2b": "mus",
+  "iso639_2t": "mus",
+  "iso639_3": "mus",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "mus-US"
+ },
+ {
+  "code": "mww",
+  "name": "Hmong Daw",
+  "iso639_3": "mww",
+  "script": "Hmnp",
+  "direction": "ltr",
+  "defaultLocale": "mww-US"
+ },
+ {
+  "code": "my",
+  "name": "Burmese",
+  "nativeName": "မြန်မာ",
+  "iso639_1": "my",
+  "iso639_2b": "bur",
+  "iso639_2t": "mya",
+  "iso639_3": "mya",
+  "script": "Mymr",
+  "scripts": [
+   "Mymr"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "my-MM",
+  "countries": [
+   "MM"
+  ],
+  "regions": [
+   "MM"
+  ]
+ },
+ {
+  "code": "myv",
+  "name": "Erzya",
+  "iso639_2b": "myv",
+  "iso639_2t": "myv",
+  "iso639_3": "myv",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "myv-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "na",
+  "name": "Nauru",
+  "iso639_1": "na",
+  "iso639_2b": "nau",
+  "iso639_2t": "nau",
+  "iso639_3": "nau",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "na-NR",
+  "countries": [
+   "NR"
+  ]
+ },
+ {
+  "code": "nap",
+  "name": "Neapolitan",
+  "iso639_2b": "nap",
+  "iso639_2t": "nap",
+  "iso639_3": "nap",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nap-IT"
+ },
+ {
+  "code": "nb",
+  "name": "Norwegian Bokmål",
+  "nativeName": "norsk bokmål",
+  "iso639_1": "nb",
+  "iso639_2b": "nob",
+  "iso639_2t": "nob",
+  "iso639_3": "nob",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "nb-NO",
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "regions": [
+   "NO"
+  ]
+ },
+ {
+  "code": "nch",
+  "name": "Central Huasteca Nahuatl",
+  "iso639_3": "nch",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nch-MX"
+ },
+ {
+  "code": "nd",
+  "name": "North Ndebele",
+  "nativeName": "isiNdebele",
+  "iso639_1": "nd",
+  "iso639_2b": "nde",
+  "iso639_2t": "nde",
+  "iso639_3": "nde",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nd-ZW",
+  "countries": [
+   "ZW"
+  ]
+ },
+ {
+  "code": "nds",
+  "name": "Low German",
+  "nativeName": "Neddersass’sch",
+  "iso639_2b": "nds",
+  "iso639_2t": "nds",
+  "iso639_3": "nds",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nds-DE",
+  "countries": [
+   "DE",
+   "NL"
+  ]
+ },
+ {
+  "code": "ne",
+  "name": "Nepali",
+  "nativeName": "नेपाली",
+  "iso639_1": "ne",
+  "iso639_2b": "nep",
+  "iso639_2t": "nep",
+  "iso639_3": "nep",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ne-NP",
+  "countries": [
+   "NP",
+   "IN",
+   "BT"
+  ],
+  "regions": [
+   "NP"
+  ]
+ },
+ {
+  "code": "new",
+  "name": "Newari",
+  "iso639_2b": "new",
+  "iso639_2t": "new",
+  "iso639_3": "new",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "new-NP"
+ },
+ {
+  "code": "ng",
+  "name": "Ndonga",
+  "iso639_1": "ng",
+  "iso639_2b": "ndo",
+  "iso639_2t": "ndo",
+  "iso639_3": "ndo",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ng-NA",
+  "countries": [
+   "NA"
+  ]
+ },
+ {
+  "code": "ngu",
+  "name": "Guerrero Nahuatl",
+  "iso639_3": "ngu",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ngu-MX"
+ },
+ {
+  "code": "niu",
+  "name": "Niuean",
+  "iso639_2b": "niu",
+  "iso639_2t": "niu",
+  "iso639_3": "niu",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "niu-NU",
+  "countries": [
+   "NU"
+  ]
+ },
+ {
+  "code": "nl",
+  "name": "Dutch",
+  "nativeName": "Nederlands",
+  "iso639_1": "nl",
+  "iso639_2b": "dut",
+  "iso639_2t": "nld",
+  "iso639_3": "nld",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "nl-NL",
+  "countries": [
+   "NL",
+   "BE",
+   "SR",
+   "AW",
+   "CW",
+   "BQ",
+   "SX",
+   "DE"
+  ],
+  "regions": [
+   "BE",
+   "NL"
+  ]
+ },
+ {
+  "code": "nn",
+  "name": "Norwegian Nynorsk",
+  "nativeName": "norsk nynorsk",
+  "iso639_1": "nn",
+  "iso639_2b": "nno",
+  "iso639_2t": "nno",
+  "iso639_3": "nno",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "nn-NO",
+  "countries": [
+   "NO"
+  ]
+ },
+ {
+  "code": "no",
+  "name": "Norwegian",
+  "nativeName": "norsk",
+  "iso639_1": "no",
+  "iso639_2b": "nor",
+  "iso639_2t": "nor",
+  "iso639_3": "nor",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "no-NO",
+  "countries": [
+   "NO",
+   "BV"
+  ],
+  "regions": [
+   "NO"
+  ]
+ },
+ {
+  "code": "nog",
+  "name": "Nogai",
+  "iso639_2b": "nog",
+  "iso639_2t": "nog",
+  "iso639_3": "nog",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "nog-RU"
+ },
+ {
+  "code": "non",
+  "name": "Old Norse",
+  "iso639_2b": "non",
+  "iso639_2t": "non",
+  "iso639_3": "non",
+  "script": "Runr",
+  "direction": "ltr",
+  "defaultLocale": "non-SE"
+ },
+ {
+  "code": "nqo",
+  "name": "N’Ko",
+  "nativeName": "ߒߞߏ",
+  "iso639_2b": "nqo",
+  "iso639_2t": "nqo",
+  "iso639_3": "nqo",
+  "script": "Nkoo",
+  "direction": "rtl",
+  "defaultLocale": "nqo-GN",
+  "countries": [
+   "GN"
+  ]
+ },
+ {
+  "code": "nr",
+  "name": "South Ndebele",
+  "iso639_1": "nr",
+  "iso639_2b": "nbl",
+  "iso639_2t": "nbl",
+  "iso639_3": "nbl",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nr-ZA",
+  "countries": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "nso",
+  "name": "Northern Sotho",
+  "nativeName": "Sesotho sa Leboa",
+  "iso639_2b": "nso",
+  "iso639_2t": "nso",
+  "iso639_3": "nso",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "nso-ZA",
+  "countries": [
+   "ZA"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "nus",
+  "name": "Nuer",
+  "nativeName": "Thok Nath",
+  "iso639_3": "nus",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "nus-SS",
+  "countries": [
+   "SS"
+  ]
+ },
+ {
+  "code": "nv",
+  "name": "Navajo",
+  "iso639_1": "nv",
+  "iso639_2b": "nav",
+  "iso639_2t": "nav",
+  "iso639_3": "nav",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nv-US"
+ },
+ {
+  "code": "ny",
+  "name": "Nyanja",
+  "iso639_1": "ny",
+  "iso639_2b": "nya",
+  "iso639_2t": "nya",
+  "iso639_3": "nya",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ny-MW",
+  "countries": [
+   "MW",
+   "ZM"
+  ],
+  "regions": [
+   "MW"
+  ]
+ },
+ {
+  "code": "nyn",
+  "name": "Nyankole",
+  "nativeName": "Runyankore",
+  "iso639_2b": "nyn",
+  "iso639_2t": "nyn",
+  "iso639_3": "nyn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nyn-UG",
+  "countries": [
+   "UG"
+  ]
+ },
+ {
+  "code": "nzi",
+  "name": "Nzima",
+  "iso639_2b": "nzi",
+  "iso639_2t": "nzi",
+  "iso639_3": "nzi",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "nzi-GH"
+ },
+ {
+  "code": "oc",
+  "name": "Occitan",
+  "nativeName": "occitan",
+  "iso639_1": "oc",
+  "iso639_2b": "oci",
+  "iso639_2t": "oci",
+  "iso639_3": "oci",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "oc-FR",
+  "countries": [
+   "ES"
+  ],
+  "regions": [
+   "FR"
+  ]
+ },
+ {
+  "code": "oj",
+  "name": "Ojibwa",
+  "iso639_1": "oj",
+  "iso639_2b": "oji",
+  "iso639_2t": "oji",
+  "iso639_3": "oji",
+  "script": "Cans",
+  "direction": "ltr",
+  "defaultLocale": "oj-CA"
+ },
+ {
+  "code": "om",
+  "name": "Oromo",
+  "nativeName": "Oromoo",
+  "iso639_1": "om",
+  "iso639_2b": "orm",
+  "iso639_2t": "orm",
+  "iso639_3": "orm",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "om-ET",
+  "countries": [
+   "ET"
+  ],
+  "regions": [
+   "ET"
+  ]
+ },
+ {
+  "code": "or",
+  "name": "Odia",
+  "nativeName": "ଓଡ଼ିଆ",
+  "iso639_1": "or",
+  "iso639_2b": "ori",
+  "iso639_2t": "ori",
+  "iso639_3": "ori",
+  "script": "Orya",
+  "scripts": [
+   "Orya"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "or-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "os",
+  "name": "Ossetic",
+  "nativeName": "ирон",
+  "iso639_1": "os",
+  "iso639_2b": "oss",
+  "iso639_2t": "oss",
+  "iso639_3": "oss",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "os-GE",
+  "countries": [
+   "GE"
+  ]
+ },
+ {
+  "code": "otq",
+  "name": "Querétaro Otomi",
+  "iso639_3": "otq",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "otq-MX"
+ },
+ {
+  "code": "pa",
+  "name": "Punjabi",
+  "nativeName": "ਪੰਜਾਬੀ",
+  "iso639_1": "pa",
+  "iso639_2b": "pan",
+  "iso639_2t": "pan",
+  "iso639_3": "pan",
+  "script": "Guru",
+  "scripts": [
+   "Arab",
+   "Guru"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "pa-IN",
+  "countries": [
+   "IN",
+   "PK"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "pag",
+  "name": "Pangasinan",
+  "iso639_2b": "pag",
+  "iso639_2t": "pag",
+  "iso639_3": "pag",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "pag-PH",
+  "countries": [
+   "PH"
+  ]
+ },
+ {
+  "code": "pam",
+  "name": "Pampanga",
+  "iso639_2b": "pam",
+  "iso639_2t": "pam",
+  "iso639_3": "pam",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "pam-PH"
+ },
+ {
+  "code": "pap",
+  "name": "Papiamento",
+  "iso639_2b": "pap",
+  "iso639_2t": "pap",
+  "iso639_3": "pap",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "pap-CW",
+  "countries": [
+   "CW",
+   "AW",
+   "BQ"
+  ]
+ },
+ {
+  "code": "pbt",
+  "name": "Southern Pashto",
+  "iso639_3": "pbt",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "pbt-AF"
+ },
+ {
+  "code": "pl",
+  "name": "Polish",
+  "nativeName": "polski",
+  "iso639_1": "pl",
+  "iso639_2b": "pol",
+  "iso639_2t": "pol",
+  "iso639_3": "pol",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "pl-PL",
+  "countries": [
+   "PL"
+  ],
+  "regions": [
+   "PL"
+  ]
+ },
+ {
+  "code": "pmn",
+  "name": "Pam",
+  "iso639_3": "pmn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "pmn-CM"
+ },
+ {
+  "code": "pro",
+  "name": "Old Provençal",
+  "iso639_2b": "pro",
+  "iso639_2t": "pro",
+  "iso639_3": "pro",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "pro-FR"
+ },
+ {
+  "code": "ps",
+  "name": "Pashto",
+  "nativeName": "پښتو",
+  "iso639_1": "ps",
+  "iso639_2b": "pus",
+  "iso639_2t": "pus",
+  "iso639_3": "pus",
+  "script": "Arab",
+  "direction": "rtl",
+  "defaultLocale": "ps-AF",
+  "countries": [
+   "AF",
+   "PK"
+  ],
+  "regions": [
+   "AF"
+  ]
+ },
+ {
+  "code": "pt",
+  "name": "Portuguese",
+  "nativeName": "português",
+  "iso639_1": "pt",
+  "iso639_2b": "por",
+  "iso639_2t": "por",
+  "iso639_3": "por",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "pt-BR",
+  "countries": [
+   "BR",
+   "AO",
+   "PT",
+   "MZ",
+   "GW",
+   "TL",
+   "CV",
+   "ST",
+   "MO",
+   "GQ",
+   "LU"
+  ],
+  "regions": [
+   "BR",
+   "PT"
+  ]
+ },
+ {
+  "code": "qu",
+  "name": "Quechua",
+  "nativeName": "Runasimi",
+  "iso639_1": "qu",
+  "iso639_2b": "que",
+  "iso639_2t": "que",
+  "iso639_3": "que",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "qu-PE",
+  "countries": [
+   "PE",
+   "BO",
+   "EC"
+  ]
+ },
+ {
+  "code": "quc",
+  "name": "Kʼicheʼ",
+  "iso639_3": "quc",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "quc-GT",
+  "countries": [
+   "GT"
+  ]
+ },
+ {
+  "code": "quy",
+  "name": "Ayacucho Quechua",
+  "iso639_3": "quy",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "quy-PE"
+ },
+ {
+  "code": "rab",
+  "name": "Camling",
+  "iso639_3": "rab",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "rab-NP"
+ },
+ {
+  "code": "rm",
+  "name": "Romansh",
+  "nativeName": "rumantsch",
+  "iso639_1": "rm",
+  "iso639_2b": "roh",
+  "iso639_2t": "roh",
+  "iso639_3": "roh",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "rm-CH",
+  "countries": [
+   "CH"
+  ]
+ },
+ {
+  "code": "rn",
+  "name": "Rundi",
+  "nativeName": "Ikirundi",
+  "iso639_1": "rn",
+  "iso639_2b": "run",
+  "iso639_2t": "run",
+  "iso639_3": "run",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "rn-BI",
+  "countries": [
+   "BI"
+  ]
+ },
+ {
+  "code": "ro",
+  "name": "Romanian",
+  "nativeName": "română",
+  "iso639_1": "ro",
+  "iso639_2b": "rum",
+  "iso639_2t": "ron",
+  "iso639_3": "ron",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ro-RO",
+  "countries": [
+   "RO",
+   "MD",
+   "RS"
+  ],
+  "regions": [
+   "RO"
+  ]
+ },
+ {
+  "code": "rom",
+  "name": "Romany",
+  "iso639_2b": "rom",
+  "iso639_2t": "rom",
+  "iso639_3": "rom",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "rom-RO"
+ },
+ {
+  "code": "ru",
+  "name": "Russian",
+  "nativeName": "русский",
+  "iso639_1": "ru",
+  "iso639_2b": "rus",
+  "iso639_2t": "rus",
+  "iso639_3": "rus",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl",
+   "Petr"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ru-RU",
+  "countries": [
+   "RU",
+   "UA",
+   "KZ",
+   "BY",
+   "KG",
+   "PL",
+   "UZ",
+   "DE",
+   "LT",
+   "AM",
+   "BG",
+   "TJ"
+  ],
+  "regions": [
+   "RU"
+  ]
+ },
+ {
+  "code": "rue",
+  "name": "Rusyn",
+  "iso639_3": "rue",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "rue-UA"
+ },
+ {
+  "code": "rup",
+  "name": "Aromanian",
+  "iso639_2b": "rup",
+  "iso639_2t": "rup",
+  "iso639_3": "rup",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "rup-RO",
+  "regions": [
+   "BG"
+  ]
+ },
+ {
+  "code": "rw",
+  "name": "Kinyarwanda",
+  "nativeName": "Ikinyarwanda",
+  "iso639_1": "rw",
+  "iso639_2b": "kin",
+  "iso639_2t": "kin",
+  "iso639_3": "kin",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "rw-RW",
+  "countries": [
+   "RW"
+  ],
+  "regions": [
+   "RW"
+  ]
+ },
+ {
+  "code": "ryu",
+  "name": "Central Okinawan",
+  "iso639_3": "ryu",
+  "script": "Kana",
+  "direction": "ltr",
+  "defaultLocale": "ryu-JP"
+ },
+ {
+  "code": "sa",
+  "name": "Sanskrit",
+  "nativeName": "संस्कृत भाषा",
+  "iso639_1": "sa",
+  "iso639_2b": "san",
+  "iso639_2t": "san",
+  "iso639_3": "san",
+  "script": "Deva",
+  "scripts": [
+   "Deva"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sa-IN",
+  "countries": [
+   "IN"
+  ]
+ },
+ {
+  "code": "sah",
+  "name": "Yakut",
+  "nativeName": "саха тыла",
+  "iso639_2b": "sah",
+  "iso639_2t": "sah",
+  "iso639_3": "sah",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "sah-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "sas",
+  "name": "Sasak",
+  "iso639_2b": "sas",
+  "iso639_2t": "sas",
+  "iso639_3": "sas",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "sas-ID"
+ },
+ {
+  "code": "sat",
+  "name": "Santali",
+  "nativeName": "ᱥᱟᱱᱛᱟᱲᱤ",
+  "iso639_2b": "sat",
+  "iso639_2t": "sat",
+  "iso639_3": "sat",
+  "script": "Olck",
+  "scripts": [
+   "Beng"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sat-IN",
+  "countries": [
+   "IN"
+  ]
+ },
+ {
+  "code": "sc",
+  "name": "Sardinian",
+  "nativeName": "sardu",
+  "iso639_1": "sc",
+  "iso639_2b": "srd",
+  "iso639_2t": "srd",
+  "iso639_3": "srd",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sc-IT"
+ },
+ {
+  "code": "sck",
+  "name": "Sadri",
+  "iso639_3": "sck",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "sck-IN"
+ },
+ {
+  "code": "scn",
+  "name": "Sicilian",
+  "nativeName": "sicilianu",
+  "iso639_2b": "scn",
+  "iso639_2t": "scn",
+  "iso639_3": "scn",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "scn-IT"
+ },
+ {
+  "code": "sco",
+  "name": "Scots",
+  "iso639_2b": "sco",
+  "iso639_2t": "sco",
+  "iso639_3": "sco",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "sco-GB"
+ },
+ {
+  "code": "sd",
+  "name": "Sindhi",
+  "nativeName": "سنڌي",
+  "iso639_1": "sd",
+  "iso639_2b": "snd",
+  "iso639_2t": "snd",
+  "iso639_3": "snd",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "sd-PK",
+  "countries": [
+   "IN",
+   "PK"
+  ],
+  "regions": [
+   "IN",
+   "PK"
+  ]
+ },
+ {
+  "code": "se",
+  "name": "Northern Sami",
+  "nativeName": "davvisámegiella",
+  "iso639_1": "se",
+  "iso639_2b": "sme",
+  "iso639_2t": "sme",
+  "iso639_3": "sme",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "se-NO",
+  "countries": [
+   "NO"
+  ]
+ },
+ {
+  "code": "sg",
+  "name": "Sango",
+  "nativeName": "Sängö",
+  "iso639_1": "sg",
+  "iso639_2b": "sag",
+  "iso639_2t": "sag",
+  "iso639_3": "sag",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sg-CF",
+  "countries": [
+   "CF"
+  ]
+ },
+ {
+  "code": "shn",
+  "name": "Shan",
+  "nativeName": "တႆး",
+  "iso639_2b": "shn",
+  "iso639_2t": "shn",
+  "iso639_3": "shn",
+  "script": "Mymr",
+  "scripts": [
+   "Mymr"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "shn-MM",
+  "countries": [
+   "MM"
+  ]
+ },
+ {
+  "code": "si",
+  "name": "Sinhala",
+  "nativeName": "සිංහල",
+  "iso639_1": "si",
+  "iso639_2b": "sin",
+  "iso639_2t": "sin",
+  "iso639_3": "sin",
+  "script": "Sinh",
+  "scripts": [
+   "Sinh"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "si-LK",
+  "countries": [
+   "LK"
+  ],
+  "regions": [
+   "LK"
+  ]
+ },
+ {
+  "code": "sk",
+  "name": "Slovak",
+  "nativeName": "slovenčina",
+  "iso639_1": "sk",
+  "iso639_2b": "slo",
+  "iso639_2t": "slk",
+  "iso639_3": "slk",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sk-SK",
+  "countries": [
+   "SK",
+   "RS",
+   "CZ"
+  ],
+  "regions": [
+   "SK"
+  ]
+ },
+ {
+  "code": "sl",
+  "name": "Slovenian",
+  "nativeName": "slovenščina",
+  "iso639_1": "sl",
+  "iso639_2b": "slv",
+  "iso639_2t": "slv",
+  "iso639_3": "slv",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sl-SI",
+  "countries": [
+   "SI",
+   "AT"
+  ],
+  "regions": [
+   "SI"
+  ]
+ },
+ {
+  "code": "sm",
+  "name": "Samoan",
+  "iso639_1": "sm",
+  "iso639_2b": "smo",
+  "iso639_2t": "smo",
+  "iso639_3": "smo",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sm-WS",
+  "countries": [
+   "WS",
+   "AS",
+   "TK"
+  ]
+ },
+ {
+  "code": "sma",
+  "name": "Southern Sami",
+  "iso639_2b": "sma",
+  "iso639_2t": "sma",
+  "iso639_3": "sma",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "sma-SE"
+ },
+ {
+  "code": "smj",
+  "name": "Lule Sami",
+  "iso639_2b": "smj",
+  "iso639_2t": "smj",
+  "iso639_3": "smj",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "smj-SE"
+ },
+ {
+  "code": "smn",
+  "name": "Inari Sami",
+  "nativeName": "anarâškielâ",
+  "iso639_2b": "smn",
+  "iso639_2t": "smn",
+  "iso639_3": "smn",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "smn-FI"
+ },
+ {
+  "code": "sms",
+  "name": "Skolt Sami",
+  "iso639_2b": "sms",
+  "iso639_2t": "sms",
+  "iso639_3": "sms",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "sms-FI",
+  "countries": [
+   "FI"
+  ]
+ },
+ {
+  "code": "sn",
+  "name": "Shona",
+  "nativeName": "chiShona",
+  "iso639_1": "sn",
+  "iso639_2b": "sna",
+  "iso639_2t": "sna",
+  "iso639_3": "sna",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sn-ZW",
+  "countries": [
+   "ZW"
+  ],
+  "regions": [
+   "ZW"
+  ]
+ },
+ {
+  "code": "so",
+  "name": "Somali",
+  "nativeName": "Soomaali",
+  "iso639_1": "so",
+  "iso639_2b": "som",
+  "iso639_2t": "som",
+  "iso639_3": "som",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "so-SO",
+  "countries": [
+   "SO",
+   "ET",
+   "DJ"
+  ],
+  "regions": [
+   "SO"
+  ]
+ },
+ {
+  "code": "sq",
+  "name": "Albanian",
+  "nativeName": "shqip",
+  "iso639_1": "sq",
+  "iso639_2b": "alb",
+  "iso639_2t": "sqi",
+  "iso639_3": "sqi",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sq-AL",
+  "countries": [
+   "AL",
+   "XK",
+   "MK",
+   "RS",
+   "ME"
+  ],
+  "regions": [
+   "AL"
+  ]
+ },
+ {
+  "code": "sr",
+  "name": "Serbian",
+  "nativeName": "српски",
+  "iso639_1": "sr",
+  "iso639_2b": "srp",
+  "iso639_2t": "srp",
+  "iso639_3": "srp",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sr-RS",
+  "countries": [
+   "RS",
+   "ME",
+   "BA",
+   "XK"
+  ],
+  "regions": [
+   "ME",
+   "RS",
+   "XK"
+  ]
+ },
+ {
+  "code": "srx",
+  "name": "Sirmauri",
+  "iso639_3": "srx",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "srx-IN"
+ },
+ {
+  "code": "ss",
+  "name": "Swati",
+  "iso639_1": "ss",
+  "iso639_2b": "ssw",
+  "iso639_2t": "ssw",
+  "iso639_3": "ssw",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ss-ZA",
+  "countries": [
+   "ZA",
+   "SZ"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "st",
+  "name": "Southern Sotho",
+  "nativeName": "Sesotho",
+  "iso639_1": "st",
+  "iso639_2b": "sot",
+  "iso639_2t": "sot",
+  "iso639_3": "sot",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "st-ZA",
+  "countries": [
+   "ZA",
+   "LS"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "su",
+  "name": "Sundanese",
+  "nativeName": "Basa Sunda",
+  "iso639_1": "su",
+  "iso639_2b": "sun",
+  "iso639_2t": "sun",
+  "iso639_3": "sun",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "su-ID",
+  "countries": [
+   "ID"
+  ],
+  "regions": [
+   "ID"
+  ]
+ },
+ {
+  "code": "suk",
+  "name": "Sukuma",
+  "iso639_2b": "suk",
+  "iso639_2t": "suk",
+  "iso639_3": "suk",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "suk-TZ",
+  "countries": [
+   "TZ"
+  ]
+ },
+ {
+  "code": "sv",
+  "name": "Swedish",
+  "nativeName": "svenska",
+  "iso639_1": "sv",
+  "iso639_2b": "swe",
+  "iso639_2t": "swe",
+  "iso639_3": "swe",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sv-SE",
+  "countries": [
+   "SE",
+   "FI",
+   "AX",
+   "DK"
+  ],
+  "regions": [
+   "SE"
+  ]
+ },
+ {
+  "code": "sw",
+  "name": "Swahili",
+  "nativeName": "Kiswahili",
+  "iso639_1": "sw",
+  "iso639_2b": "swa",
+  "iso639_2t": "swa",
+  "iso639_3": "swa",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "sw-TZ",
+  "countries": [
+   "TZ",
+   "CD",
+   "KE",
+   "UG"
+  ],
+  "regions": [
+   "BI",
+   "CD",
+   "KE",
+   "RW",
+   "TZ",
+   "UG"
+  ]
+ },
+ {
+  "code": "syr",
+  "name": "Syriac",
+  "nativeName": "ܣܘܪܝܝܐ",
+  "iso639_2b": "syr",
+  "iso639_2t": "syr",
+  "iso639_3": "syr",
+  "script": "Syrc",
+  "direction": "rtl",
+  "defaultLocale": "syr-IQ"
+ },
+ {
+  "code": "szl",
+  "name": "Silesian",
+  "nativeName": "ślōnski",
+  "iso639_3": "szl",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "szl-PL"
+ },
+ {
+  "code": "ta",
+  "name": "Tamil",
+  "nativeName": "தமிழ்",
+  "iso639_1": "ta",
+  "iso639_2b": "tam",
+  "iso639_2t": "tam",
+  "iso639_3": "tam",
+  "script": "Taml",
+  "scripts": [
+   "Taml"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ta-IN",
+  "countries": [
+   "IN",
+   "LK",
+   "SG",
+   "RE"
+  ],
+  "regions": [
+   "IN",
+   "LK",
+   "MY",
+   "SG"
+  ]
+ },
+ {
+  "code": "taq",
+  "name": "Tamasheq",
+  "iso639_3": "taq",
+  "script": "Latn",
+  "scripts": [
+   "Latn",
+   "Tfng"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "taq-ML"
+ },
+ {
+  "code": "te",
+  "name": "Telugu",
+  "nativeName": "తెలుగు",
+  "iso639_1": "te",
+  "iso639_2b": "tel",
+  "iso639_2t": "tel",
+  "iso639_3": "tel",
+  "script": "Telu",
+  "scripts": [
+   "Telu"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "te-IN",
+  "countries": [
+   "IN"
+  ],
+  "regions": [
+   "IN"
+  ]
+ },
+ {
+  "code": "tem",
+  "name": "Timne",
+  "iso639_2b": "tem",
+  "iso639_2t": "tem",
+  "iso639_3": "tem",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "tem-SL",
+  "countries": [
+   "SL"
+  ]
+ },
+ {
+  "code": "tet",
+  "name": "Tetum",
+  "iso639_2b": "tet",
+  "iso639_2t": "tet",
+  "iso639_3": "tet",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "tet-TL",
+  "countries": [
+   "TL"
+  ]
+ },
+ {
+  "code": "tg",
+  "name": "Tajik",
+  "nativeName": "тоҷикӣ",
+  "iso639_1": "tg",
+  "iso639_2b": "tgk",
+  "iso639_2t": "tgk",
+  "iso639_3": "tgk",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tg-TJ",
+  "countries": [
+   "TJ"
+  ],
+  "regions": [
+   "TJ"
+  ]
+ },
+ {
+  "code": "th",
+  "name": "Thai",
+  "nativeName": "ไทย",
+  "iso639_1": "th",
+  "iso639_2b": "tha",
+  "iso639_2t": "tha",
+  "iso639_3": "tha",
+  "script": "Thai",
+  "scripts": [
+   "Thai"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "th-TH",
+  "countries": [
+   "TH"
+  ],
+  "regions": [
+   "TH"
+  ]
+ },
+ {
+  "code": "thf",
+  "name": "Thangmi",
+  "iso639_3": "thf",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "thf-NP"
+ },
+ {
+  "code": "ti",
+  "name": "Tigrinya",
+  "nativeName": "ትግርኛ",
+  "iso639_1": "ti",
+  "iso639_2b": "tir",
+  "iso639_2t": "tir",
+  "iso639_3": "tir",
+  "script": "Ethi",
+  "scripts": [
+   "Ethi"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ti-ET",
+  "countries": [
+   "ER",
+   "ET"
+  ]
+ },
+ {
+  "code": "tk",
+  "name": "Turkmen",
+  "nativeName": "türkmen dili",
+  "iso639_1": "tk",
+  "iso639_2b": "tuk",
+  "iso639_2t": "tuk",
+  "iso639_3": "tuk",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tk-TM",
+  "countries": [
+   "TM",
+   "AF"
+  ],
+  "regions": [
+   "TM"
+  ]
+ },
+ {
+  "code": "tlh",
+  "name": "Klingon",
+  "iso639_2b": "tlh",
+  "iso639_2t": "tlh",
+  "iso639_3": "tlh",
+  "scripts": [
+   "Latn",
+   "Piqd"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tlh"
+ },
+ {
+  "code": "tn",
+  "name": "Tswana",
+  "nativeName": "Setswana",
+  "iso639_1": "tn",
+  "iso639_2b": "tsn",
+  "iso639_2t": "tsn",
+  "iso639_3": "tsn",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tn-ZA",
+  "countries": [
+   "ZA",
+   "BW"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "to",
+  "name": "Tongan",
+  "nativeName": "lea fakatonga",
+  "iso639_1": "to",
+  "iso639_2b": "ton",
+  "iso639_2t": "ton",
+  "iso639_3": "ton",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "to-TO",
+  "countries": [
+   "TO"
+  ]
+ },
+ {
+  "code": "tog",
+  "name": "Nyasa Tonga",
+  "iso639_2b": "tog",
+  "iso639_2t": "tog",
+  "iso639_3": "tog",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "tog-MW"
+ },
+ {
+  "code": "toi",
+  "name": "Tonga (Zambia)",
+  "iso639_3": "toi",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "toi-ZM",
+  "countries": [
+   "ZM"
+  ]
+ },
+ {
+  "code": "tpi",
+  "name": "Tok Pisin",
+  "iso639_2b": "tpi",
+  "iso639_2t": "tpi",
+  "iso639_3": "tpi",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tpi-PG",
+  "countries": [
+   "PG"
+  ],
+  "regions": [
+   "PG"
+  ]
+ },
+ {
+  "code": "tr",
+  "name": "Turkish",
+  "nativeName": "Türkçe",
+  "iso639_1": "tr",
+  "iso639_2b": "tur",
+  "iso639_2t": "tur",
+  "iso639_3": "tur",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tr-TR",
+  "countries": [
+   "TR",
+   "CY",
+   "BG"
+  ],
+  "regions": [
+   "TR"
+  ]
+ },
+ {
+  "code": "ts",
+  "name": "Tsonga",
+  "iso639_1": "ts",
+  "iso639_2b": "tso",
+  "iso639_2t": "tso",
+  "iso639_3": "tso",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "ts-ZA",
+  "countries": [
+   "ZA",
+   "MZ"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "tt",
+  "name": "Tatar",
+  "nativeName": "татар",
+  "iso639_1": "tt",
+  "iso639_2b": "tat",
+  "iso639_2t": "tat",
+  "iso639_3": "tat",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tt-RU",
+  "countries": [
+   "RU"
+  ],
+  "regions": [
+   "RU"
+  ]
+ },
+ {
+  "code": "tum",
+  "name": "Tumbuka",
+  "iso639_2b": "tum",
+  "iso639_2t": "tum",
+  "iso639_3": "tum",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tum-MW",
+  "countries": [
+   "MW"
+  ]
+ },
+ {
+  "code": "tvl",
+  "name": "Tuvalu",
+  "iso639_2b": "tvl",
+  "iso639_2t": "tvl",
+  "iso639_3": "tvl",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "tvl-TV",
+  "countries": [
+   "TV"
+  ]
+ },
+ {
+  "code": "tw",
+  "name": "Akan",
+  "iso639_1": "tw",
+  "iso639_2b": "twi",
+  "iso639_2t": "twi",
+  "iso639_3": "twi",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "tw-GH"
+ },
+ {
+  "code": "ty",
+  "name": "Tahitian",
+  "iso639_1": "ty",
+  "iso639_2b": "tah",
+  "iso639_2t": "tah",
+  "iso639_3": "tah",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ty-PF",
+  "countries": [
+   "PF"
+  ]
+ },
+ {
+  "code": "tyv",
+  "name": "Tuvinian",
+  "nativeName": "Тыва",
+  "iso639_2b": "tyv",
+  "iso639_2t": "tyv",
+  "iso639_3": "tyv",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "tyv-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "tzm",
+  "name": "Central Atlas Tamazight",
+  "nativeName": "Tamaziɣt n laṭlaṣ",
+  "iso639_3": "tzm",
+  "script": "Latn",
+  "scripts": [
+   "Tfng"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "tzm-MA",
+  "countries": [
+   "MA"
+  ]
+ },
+ {
+  "code": "udm",
+  "name": "Udmurt",
+  "iso639_2b": "udm",
+  "iso639_2t": "udm",
+  "iso639_3": "udm",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "udm-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
+  "code": "ug",
+  "name": "Uyghur",
+  "nativeName": "ئۇيغۇرچە",
+  "iso639_1": "ug",
+  "iso639_2b": "uig",
+  "iso639_2t": "uig",
+  "iso639_3": "uig",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "ug-CN",
+  "countries": [
+   "CN"
+  ],
+  "regions": [
+   "CN"
+  ]
+ },
+ {
+  "code": "uk",
+  "name": "Ukrainian",
+  "nativeName": "українська",
+  "iso639_1": "uk",
+  "iso639_2b": "ukr",
+  "iso639_2t": "ukr",
+  "iso639_3": "ukr",
+  "script": "Cyrl",
+  "scripts": [
+   "Cyrl"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "uk-UA",
+  "countries": [
+   "UA",
+   "RS",
+   "MD"
+  ],
+  "regions": [
+   "UA"
+  ]
+ },
+ {
+  "code": "umb",
+  "name": "Umbundu",
+  "iso639_2b": "umb",
+  "iso639_2t": "umb",
+  "iso639_3": "umb",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "umb-AO",
+  "countries": [
+   "AO"
+  ],
+  "regions": [
+   "AO"
+  ]
+ },
+ {
+  "code": "und",
+  "name": "Undetermined",
+  "iso639_2b": "und",
+  "iso639_2t": "und",
+  "iso639_3": "und",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "und-US",
+  "countries": [
+   "AQ",
+   "CP",
+   "HM"
+  ]
+ },
+ {
+  "code": "ur",
+  "name": "Urdu",
+  "nativeName": "اردو",
+  "iso639_1": "ur",
+  "iso639_2b": "urd",
+  "iso639_2t": "urd",
+  "iso639_3": "urd",
+  "script": "Arab",
+  "scripts": [
+   "Arab"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "ur-PK",
+  "countries": [
+   "PK",
+   "IN",
+   "MU"
+  ],
+  "regions": [
+   "IN",
+   "PK"
+  ]
+ },
+ {
+  "code": "uz",
+  "name": "Uzbek",
+  "nativeName": "o‘zbek",
+  "iso639_1": "uz",
+  "iso639_2b": "uzb",
+  "iso639_2t": "uzb",
+  "iso639_3": "uzb",
+  "script": "Latn",
+  "scripts": [
+   "Arab",
+   "Cyrl",
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "uz-UZ",
+  "countries": [
+   "UZ",
+   "AF",
+   "TM"
+  ],
+  "regions": [
+   "UZ"
+  ]
+ },
+ {
+  "code": "ve",
+  "name": "Venda",
+  "iso639_1": "ve",
+  "iso639_2b": "ven",
+  "iso639_2t": "ven",
+  "iso639_3": "ven",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ve-ZA",
+  "countries": [
+   "ZA"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "vec",
+  "name": "Venetian",
+  "nativeName": "veneto",
+  "iso639_3": "vec",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "vec-IT",
+  "countries": [
+   "IT",
+   "BR",
+   "SI",
+   "HR"
+  ]
+ },
+ {
+  "code": "vi",
+  "name": "Vietnamese",
+  "nativeName": "Tiếng Việt",
+  "iso639_1": "vi",
+  "iso639_2b": "vie",
+  "iso639_2t": "vie",
+  "iso639_3": "vie",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "vi-VN",
+  "countries": [
+   "VN"
+  ],
+  "regions": [
+   "VN"
+  ]
+ },
+ {
+  "code": "vo",
+  "name": "Volapük",
+  "iso639_1": "vo",
+  "iso639_2b": "vol",
+  "iso639_2t": "vol",
+  "iso639_3": "vol",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "vo-001"
+ },
+ {
+  "code": "vot",
+  "name": "Votic",
+  "iso639_2b": "vot",
+  "iso639_2t": "vot",
+  "iso639_3": "vot",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "vot-RU"
+ },
+ {
+  "code": "vun",
+  "name": "Vunjo",
+  "nativeName": "Kyivunjo",
+  "iso639_3": "vun",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "vun-TZ"
+ },
+ {
+  "code": "wa",
+  "name": "Walloon",
+  "iso639_1": "wa",
+  "iso639_2b": "wln",
+  "iso639_2t": "wln",
+  "iso639_3": "wln",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "wa-BE",
+  "countries": [
+   "BE"
+  ]
+ },
+ {
+  "code": "wae",
+  "name": "Walser",
+  "nativeName": "Walser",
+  "iso639_3": "wae",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "wae-CH"
+ },
+ {
+  "code": "war",
+  "name": "Waray",
+  "iso639_2b": "war",
+  "iso639_2t": "war",
+  "iso639_3": "war",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "war-PH",
+  "countries": [
+   "PH"
+  ]
+ },
+ {
+  "code": "wo",
+  "name": "Wolof",
+  "nativeName": "Wolof",
+  "iso639_1": "wo",
+  "iso639_2b": "wol",
+  "iso639_2t": "wol",
+  "iso639_3": "wol",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "wo-SN",
+  "countries": [
+   "SN"
+  ],
+  "regions": [
+   "SN"
+  ]
+ },
+ {
+  "code": "wuu",
+  "name": "Wu Chinese",
+  "iso639_3": "wuu",
+  "script": "Hans",
+  "direction": "ltr",
+  "defaultLocale": "wuu-CN",
+  "countries": [
+   "CN"
+  ],
+  "regions": [
+   "CN"
+  ]
+ },
+ {
+  "code": "xh",
+  "name": "Xhosa",
+  "nativeName": "IsiXhosa",
+  "iso639_1": "xh",
+  "iso639_2b": "xho",
+  "iso639_2t": "xho",
+  "iso639_3": "xho",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "xh-ZA",
+  "countries": [
+   "ZA"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "xnr",
+  "name": "Kangri",
+  "nativeName": "कांगड़ी",
+  "iso639_3": "xnr",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "xnr-IN"
+ },
+ {
+  "code": "xsr",
+  "name": "Sherpa",
+  "iso639_3": "xsr",
+  "script": "Deva",
+  "direction": "ltr",
+  "defaultLocale": "xsr-NP"
+ },
+ {
+  "code": "yi",
+  "name": "Yiddish",
+  "nativeName": "ייִדיש",
+  "iso639_1": "yi",
+  "iso639_2b": "yid",
+  "iso639_2t": "yid",
+  "iso639_3": "yid",
+  "script": "Hebr",
+  "scripts": [
+   "Hebr"
+  ],
+  "direction": "rtl",
+  "defaultLocale": "yi-UA"
+ },
+ {
+  "code": "yo",
+  "name": "Yoruba",
+  "nativeName": "Èdè Yorùbá",
+  "iso639_1": "yo",
+  "iso639_2b": "yor",
+  "iso639_2t": "yor",
+  "iso639_3": "yor",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "yo-NG",
+  "countries": [
+   "NG",
+   "BJ"
+  ],
+  "regions": [
+   "NG"
+  ]
+ },
+ {
+  "code": "yua",
+  "name": "Yucateco",
+  "iso639_3": "yua",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "yua-MX"
+ },
+ {
+  "code": "yue",
+  "name": "Cantonese",
+  "nativeName": "粵語",
+  "iso639_3": "yue",
+  "script": "Hant",
+  "scripts": [
+   "Hant"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "yue-HK",
+  "countries": [
+   "MO",
+   "CN",
+   "HK"
+  ],
+  "regions": [
+   "CN",
+   "HK"
+  ]
+ },
+ {
+  "code": "za",
+  "name": "Zhuang",
+  "nativeName": "Vahcuengh",
+  "iso639_1": "za",
+  "iso639_2b": "zha",
+  "iso639_2t": "zha",
+  "iso639_3": "zha",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "za-CN",
+  "countries": [
+   "CN"
+  ]
+ },
+ {
+  "code": "zap",
+  "name": "Zapotec",
+  "iso639_2b": "zap",
+  "iso639_2t": "zap",
+  "iso639_3": "zap",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "zap-MX"
+ },
+ {
+  "code": "zaz",
+  "name": "Zari",
+  "iso639_3": "zaz",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "zaz-NG"
+ },
+ {
+  "code": "zh",
+  "name": "Chinese",
+  "nativeName": "中文",
+  "iso639_1": "zh",
+  "iso639_2b": "chi",
+  "iso639_2t": "zho",
+  "iso639_3": "zho",
+  "script": "Hans",
+  "scripts": [
+   "Hans",
+   "Hant"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "zh-CN",
+  "countries": [
+   "CN",
+   "TW",
+   "HK",
+   "SG",
+   "MO",
+   "MY",
+   "BN",
+   "PF"
+  ],
+  "regions": [
+   "CN",
+   "HK",
+   "TW"
+  ]
+ },
+ {
+  "code": "zlm",
+  "name": "Malay (individual language)",
+  "iso639_3": "zlm",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "zlm-MY"
+ },
+ {
+  "code": "zu",
+  "name": "Zulu",
+  "nativeName": "isiZulu",
+  "iso639_1": "zu",
+  "iso639_2b": "zul",
+  "iso639_2t": "zul",
+  "iso639_3": "zul",
+  "script": "Latn",
+  "scripts": [
+   "Latn"
+  ],
+  "direction": "ltr",
+  "defaultLocale": "zu-ZA",
+  "countries": [
+   "ZA",
+   "LS",
+   "SZ"
+  ],
+  "regions": [
+   "ZA"
+  ]
+ },
+ {
+  "code": "zza",
+  "name": "Zaza",
+  "iso639_2b": "zza",
+  "iso639_2t": "zza",
+  "iso639_3": "zza",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "zza-TR"
+ }
+]

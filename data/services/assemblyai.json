@@ -1,0 +1,785 @@
+{
+ "id": "assemblyai",
+ "name": "AssemblyAI",
+ "provider": "AssemblyAI",
+ "category": "stt",
+ "docs": "https://www.assemblyai.com/docs/speech-to-text/pre-recorded-audio/supported-languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "en_au",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en_uk",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en_us",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "es",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "de",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "it",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "af",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "yue",
+   "models": [
+    "AssemblyAI-STT-3.7"
+   ],
+   "tag": "yue"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "da",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "et",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "he",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "zh",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "zh"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "no",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "nn",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "nn"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "AssemblyAI-STT-3.7",
+    "Universal-2"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "xh",
+   "models": [
+    "AssemblyAI-STT-3.7"
+   ],
+   "tag": "xh"
+  },
+  {
+   "code": "zu",
+   "models": [
+    "AssemblyAI-STT-3.7"
+   ],
+   "tag": "zu"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "sq",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sq"
+  },
+  {
+   "code": "am",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "am"
+  },
+  {
+   "code": "hy",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "as"
+  },
+  {
+   "code": "az",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "ba",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "br",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "br"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "my",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "my"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "fo",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "fo"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "el",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "ht",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ht"
+  },
+  {
+   "code": "ha",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "haw"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "id",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "jw",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "jv"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "kk",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "km"
+  },
+  {
+   "code": "lo",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "lo"
+  },
+  {
+   "code": "la",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "la"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "ln",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ln"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "lb",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "mg",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "mg"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "mt",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "mt"
+  },
+  {
+   "code": "mi",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "mi"
+  },
+  {
+   "code": "mn",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "ne",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "oc",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "ps",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "sa",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sa"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "sn",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sn"
+  },
+  {
+   "code": "sd",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "so",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "so"
+  },
+  {
+   "code": "su",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "su"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "de_ch",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "tl",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "tg",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "tg"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "tt",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "tt"
+  },
+  {
+   "code": "te",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "bo",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "bo"
+  },
+  {
+   "code": "tk",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "tk"
+  },
+  {
+   "code": "uz",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "cy",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "yi",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "yi"
+  },
+  {
+   "code": "yo",
+   "models": [
+    "Universal-2"
+   ],
+   "tag": "yo"
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "elevenlabs-stt",
+ "name": "ElevenLabs Scribe (Speech-to-Text)",
+ "provider": "ElevenLabs",
+ "category": "stt",
+ "docs": "https://elevenlabs.io/docs/capabilities/speech-to-text",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "afr",
+   "tag": "af"
+  },
+  {
+   "code": "amh",
+   "tag": "am"
+  },
+  {
+   "code": "ara",
+   "tag": "ar"
+  },
+  {
+   "code": "hye",
+   "tag": "hy"
+  },
+  {
+   "code": "asm",
+   "tag": "as"
+  },
+  {
+   "code": "ast",
+   "tag": "ast"
+  },
+  {
+   "code": "aze",
+   "tag": "az"
+  },
+  {
+   "code": "bel",
+   "tag": "be"
+  },
+  {
+   "code": "ben",
+   "tag": "bn"
+  },
+  {
+   "code": "bos",
+   "tag": "bs"
+  },
+  {
+   "code": "bul",
+   "tag": "bg"
+  },
+  {
+   "code": "mya",
+   "tag": "my"
+  },
+  {
+   "code": "yue",
+   "tag": "yue"
+  },
+  {
+   "code": "cat",
+   "tag": "ca"
+  },
+  {
+   "code": "ceb",
+   "tag": "ceb"
+  },
+  {
+   "code": "nya",
+   "tag": "ny"
+  },
+  {
+   "code": "hrv",
+   "tag": "hr"
+  },
+  {
+   "code": "ces",
+   "tag": "cs"
+  },
+  {
+   "code": "dan",
+   "tag": "da"
+  },
+  {
+   "code": "nld",
+   "tag": "nl"
+  },
+  {
+   "code": "eng",
+   "tag": "en"
+  },
+  {
+   "code": "est",
+   "tag": "et"
+  },
+  {
+   "code": "fil",
+   "tag": "fil"
+  },
+  {
+   "code": "fin",
+   "tag": "fi"
+  },
+  {
+   "code": "fra",
+   "tag": "fr"
+  },
+  {
+   "code": "ful",
+   "tag": "ff"
+  },
+  {
+   "code": "glg",
+   "tag": "gl"
+  },
+  {
+   "code": "lug",
+   "tag": "lg"
+  },
+  {
+   "code": "kat",
+   "tag": "ka"
+  },
+  {
+   "code": "deu",
+   "tag": "de"
+  },
+  {
+   "code": "ell",
+   "tag": "el"
+  },
+  {
+   "code": "guj",
+   "tag": "gu"
+  },
+  {
+   "code": "hau",
+   "tag": "ha"
+  },
+  {
+   "code": "heb",
+   "tag": "he"
+  },
+  {
+   "code": "hin",
+   "tag": "hi"
+  },
+  {
+   "code": "hun",
+   "tag": "hu"
+  },
+  {
+   "code": "isl",
+   "tag": "is"
+  },
+  {
+   "code": "ibo",
+   "tag": "ig"
+  },
+  {
+   "code": "ind",
+   "tag": "id"
+  },
+  {
+   "code": "gle",
+   "tag": "ga"
+  },
+  {
+   "code": "ita",
+   "tag": "it"
+  },
+  {
+   "code": "jpn",
+   "tag": "ja"
+  },
+  {
+   "code": "jav",
+   "tag": "jv"
+  },
+  {
+   "code": "kea",
+   "tag": "kea"
+  },
+  {
+   "code": "kan",
+   "tag": "kn"
+  },
+  {
+   "code": "kaz",
+   "tag": "kk"
+  },
+  {
+   "code": "khm",
+   "tag": "km"
+  },
+  {
+   "code": "kor",
+   "tag": "ko"
+  },
+  {
+   "code": "kur",
+   "tag": "ku"
+  },
+  {
+   "code": "kir",
+   "tag": "ky"
+  },
+  {
+   "code": "lao",
+   "tag": "lo"
+  },
+  {
+   "code": "lav",
+   "tag": "lv"
+  },
+  {
+   "code": "lin",
+   "tag": "ln"
+  },
+  {
+   "code": "lit",
+   "tag": "lt"
+  },
+  {
+   "code": "luo",
+   "tag": "luo"
+  },
+  {
+   "code": "ltz",
+   "tag": "lb"
+  },
+  {
+   "code": "mkd",
+   "tag": "mk"
+  },
+  {
+   "code": "msa",
+   "tag": "ms"
+  },
+  {
+   "code": "mal",
+   "tag": "ml"
+  },
+  {
+   "code": "mlt",
+   "tag": "mt"
+  },
+  {
+   "code": "zho",
+   "tag": "zh"
+  },
+  {
+   "code": "mri",
+   "tag": "mi"
+  },
+  {
+   "code": "mar",
+   "tag": "mr"
+  },
+  {
+   "code": "mon",
+   "tag": "mn"
+  },
+  {
+   "code": "nep",
+   "tag": "ne"
+  },
+  {
+   "code": "nso",
+   "tag": "nso"
+  },
+  {
+   "code": "nor",
+   "tag": "no"
+  },
+  {
+   "code": "oci",
+   "tag": "oc"
+  },
+  {
+   "code": "ori",
+   "tag": "or"
+  },
+  {
+   "code": "pus",
+   "tag": "ps"
+  },
+  {
+   "code": "fas",
+   "tag": "fa"
+  },
+  {
+   "code": "pol",
+   "tag": "pl"
+  },
+  {
+   "code": "por",
+   "tag": "pt"
+  },
+  {
+   "code": "pan",
+   "tag": "pa"
+  },
+  {
+   "code": "ron",
+   "tag": "ro"
+  },
+  {
+   "code": "rus",
+   "tag": "ru"
+  },
+  {
+   "code": "srp",
+   "tag": "sr"
+  },
+  {
+   "code": "sna",
+   "tag": "sn"
+  },
+  {
+   "code": "snd",
+   "tag": "sd"
+  },
+  {
+   "code": "sin",
+   "tag": "si"
+  },
+  {
+   "code": "slk",
+   "tag": "sk"
+  },
+  {
+   "code": "slv",
+   "tag": "sl"
+  },
+  {
+   "code": "som",
+   "tag": "so"
+  },
+  {
+   "code": "spa",
+   "tag": "es"
+  },
+  {
+   "code": "swa",
+   "tag": "sw"
+  },
+  {
+   "code": "swe",
+   "tag": "sv"
+  },
+  {
+   "code": "tam",
+   "tag": "ta"
+  },
+  {
+   "code": "tgk",
+   "tag": "tg"
+  },
+  {
+   "code": "tel",
+   "tag": "te"
+  },
+  {
+   "code": "tha",
+   "tag": "th"
+  },
+  {
+   "code": "tur",
+   "tag": "tr"
+  },
+  {
+   "code": "ukr",
+   "tag": "uk"
+  },
+  {
+   "code": "umb",
+   "tag": "umb"
+  },
+  {
+   "code": "urd",
+   "tag": "ur"
+  },
+  {
+   "code": "uzb",
+   "tag": "uz"
+  },
+  {
+   "code": "vie",
+   "tag": "vi"
+  },
+  {
+   "code": "cym",
+   "tag": "cy"
+  },
+  {
+   "code": "wol",
+   "tag": "wo"
+  },
+  {
+   "code": "xho",
+   "tag": "xh"
+  },
+  {
+   "code": "zul",
+   "tag": "zu"
+  }
+ ]
+}

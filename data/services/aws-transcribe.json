@@ -1,0 +1,901 @@
+{
+ "id": "aws-transcribe",
+ "name": "Amazon Transcribe",
+ "provider": "Amazon",
+ "category": "stt",
+ "docs": "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ab-GE",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ab-GE"
+  },
+  {
+   "code": "af-ZA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "af-ZA"
+  },
+  {
+   "code": "sq-AL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sq-AL"
+  },
+  {
+   "code": "am-ET",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "am-ET"
+  },
+  {
+   "code": "ar-AE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ar-AE"
+  },
+  {
+   "code": "ar-SA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ar-SA"
+  },
+  {
+   "code": "hy-AM",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "hy-AM"
+  },
+  {
+   "code": "ast-ES",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ast-ES"
+  },
+  {
+   "code": "az-AZ",
+   "modes": [
+    "batch"
+   ],
+   "tag": "az-AZ"
+  },
+  {
+   "code": "ba-RU",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ba-RU"
+  },
+  {
+   "code": "eu-ES",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "eu-ES"
+  },
+  {
+   "code": "be-BY",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "be-BY"
+  },
+  {
+   "code": "bn-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "bn-IN"
+  },
+  {
+   "code": "bs-BA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "bs-BA"
+  },
+  {
+   "code": "my-MM",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "my-MM"
+  },
+  {
+   "code": "bg-BG",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "bg-BG"
+  },
+  {
+   "code": "ca-ES",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ca-ES"
+  },
+  {
+   "code": "ckb-IR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ckb-IR"
+  },
+  {
+   "code": "ckb-IQ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ckb-IQ"
+  },
+  {
+   "code": "zh-HK",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "yue-HK"
+  },
+  {
+   "code": "zh-CN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "zh-TW",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "zh-TW"
+  },
+  {
+   "code": "hr-HR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "hr-HR"
+  },
+  {
+   "code": "cs-CZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "cs-CZ"
+  },
+  {
+   "code": "da-DK",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "da-DK"
+  },
+  {
+   "code": "nl-NL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "nl-NL"
+  },
+  {
+   "code": "en-AU",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en-GB",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-IN"
+  },
+  {
+   "code": "en-IE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-IE"
+  },
+  {
+   "code": "en-NZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-NZ"
+  },
+  {
+   "code": "en-AB",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-AB"
+  },
+  {
+   "code": "en-ZA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-ZA"
+  },
+  {
+   "code": "en-US",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "en-WL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "en-WL"
+  },
+  {
+   "code": "et-EE",
+   "modes": [
+    "batch"
+   ],
+   "tag": "et-EE"
+  },
+  {
+   "code": "et-ET",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "et-ET"
+  },
+  {
+   "code": "fa-IR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fa-IR"
+  },
+  {
+   "code": "fa-AF",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fa-AF"
+  },
+  {
+   "code": "fi-FI",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fi-FI"
+  },
+  {
+   "code": "fr-FR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "fr-CA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "gl-ES",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "gl-ES"
+  },
+  {
+   "code": "ka-GE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ka-GE"
+  },
+  {
+   "code": "de-DE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "de-CH",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "el-GR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "el-GR"
+  },
+  {
+   "code": "gu-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "gu-IN"
+  },
+  {
+   "code": "ht-HT",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ht-HT"
+  },
+  {
+   "code": "ha-NG",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ha-NG"
+  },
+  {
+   "code": "he-IL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "he-IL"
+  },
+  {
+   "code": "hi-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "hi-IN"
+  },
+  {
+   "code": "hu-HU",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "hu-HU"
+  },
+  {
+   "code": "is-IS",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "is-IS"
+  },
+  {
+   "code": "id-ID",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "id-ID"
+  },
+  {
+   "code": "it-IT",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "it-IT"
+  },
+  {
+   "code": "ja-JP",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ja-JP"
+  },
+  {
+   "code": "jv-ID",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "jv-ID"
+  },
+  {
+   "code": "kab-DZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "kab-DZ"
+  },
+  {
+   "code": "kn-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "kn-IN"
+  },
+  {
+   "code": "kk-KZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "kk-KZ"
+  },
+  {
+   "code": "km-KH",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "km-KH"
+  },
+  {
+   "code": "rw-RW",
+   "modes": [
+    "batch"
+   ],
+   "tag": "rw-RW"
+  },
+  {
+   "code": "ko-KR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ko-KR"
+  },
+  {
+   "code": "ky-KG",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ky-KG"
+  },
+  {
+   "code": "lv-LV",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "lv-LV"
+  },
+  {
+   "code": "lt-LT",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "lt-LT"
+  },
+  {
+   "code": "lg-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "lg-IN"
+  },
+  {
+   "code": "mk-MK",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "mk-MK"
+  },
+  {
+   "code": "ms-MY",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ms-MY"
+  },
+  {
+   "code": "ml-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ml-IN"
+  },
+  {
+   "code": "mt-MT",
+   "modes": [
+    "batch"
+   ],
+   "tag": "mt-MT"
+  },
+  {
+   "code": "mr-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "mr-IN"
+  },
+  {
+   "code": "mhr-RU",
+   "modes": [
+    "batch"
+   ],
+   "tag": "chm-RU"
+  },
+  {
+   "code": "mn-MN",
+   "modes": [
+    "batch"
+   ],
+   "tag": "mn-MN"
+  },
+  {
+   "code": "ne-NP",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ne-NP"
+  },
+  {
+   "code": "no-NO",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "no-NO"
+  },
+  {
+   "code": "or-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "or-IN"
+  },
+  {
+   "code": "ps-AF",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ps-AF"
+  },
+  {
+   "code": "pl-PL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "pl-PL"
+  },
+  {
+   "code": "pt-PT",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "pt-BR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pa-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "pa-IN"
+  },
+  {
+   "code": "ro-RO",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ro-RO"
+  },
+  {
+   "code": "ru-RU",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ru-RU"
+  },
+  {
+   "code": "sr-RS",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sr-RS"
+  },
+  {
+   "code": "si-LK",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "si-LK"
+  },
+  {
+   "code": "sk-SK",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sk-SK"
+  },
+  {
+   "code": "sl-SI",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sl-SI"
+  },
+  {
+   "code": "so-SO",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "so-SO"
+  },
+  {
+   "code": "es-ES",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "es-ES"
+  },
+  {
+   "code": "es-MX",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "es-MX"
+  },
+  {
+   "code": "es-US",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "es-US"
+  },
+  {
+   "code": "su-ID",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "su-ID"
+  },
+  {
+   "code": "sw-KE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sw-KE"
+  },
+  {
+   "code": "sw-BI",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sw-BI"
+  },
+  {
+   "code": "sw-RW",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sw-RW"
+  },
+  {
+   "code": "sw-TZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sw-TZ"
+  },
+  {
+   "code": "sw-UG",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sw-UG"
+  },
+  {
+   "code": "sv-SE",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "sv-SE"
+  },
+  {
+   "code": "tl-PH",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "fil-PH"
+  },
+  {
+   "code": "ta-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "ta-IN"
+  },
+  {
+   "code": "tt-RU",
+   "modes": [
+    "batch"
+   ],
+   "tag": "tt-RU"
+  },
+  {
+   "code": "te-IN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "te-IN"
+  },
+  {
+   "code": "th-TH",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "th-TH"
+  },
+  {
+   "code": "tr-TR",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "tr-TR"
+  },
+  {
+   "code": "uk-UA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "uk-UA"
+  },
+  {
+   "code": "ug-CN",
+   "modes": [
+    "batch"
+   ],
+   "tag": "ug-CN"
+  },
+  {
+   "code": "uz-UZ",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "uz-UZ"
+  },
+  {
+   "code": "vi-VN",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "vi-VN"
+  },
+  {
+   "code": "cy-WL",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "cy-WL"
+  },
+  {
+   "code": "wo-SN",
+   "modes": [
+    "batch"
+   ],
+   "tag": "wo-SN"
+  },
+  {
+   "code": "zu-ZA",
+   "modes": [
+    "batch",
+    "streaming"
+   ],
+   "tag": "zu-ZA"
+  }
+ ]
+}

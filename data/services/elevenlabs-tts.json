@@ -1,0 +1,1211 @@
+{
+ "id": "elevenlabs-tts",
+ "name": "ElevenLabs Text-to-Speech",
+ "provider": "ElevenLabs",
+ "category": "tts",
+ "docs": "https://elevenlabs.io/docs/models",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ace",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ace"
+  },
+  {
+   "code": "af",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "am",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "am"
+  },
+  {
+   "code": "gcf",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "gcf"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "as"
+  },
+  {
+   "code": "ast",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ast"
+  },
+  {
+   "code": "az",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "ban",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ban"
+  },
+  {
+   "code": "bci",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "bci"
+  },
+  {
+   "code": "ba",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "bew",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "bew"
+  },
+  {
+   "code": "bhb",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "bhb"
+  },
+  {
+   "code": "bik",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "bik"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "my",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "my"
+  },
+  {
+   "code": "yue",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "yue"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "ceb",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ceb"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "doi",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "doi"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "et",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "ee",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ee"
+  },
+  {
+   "code": "fan",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "fan"
+  },
+  {
+   "code": "fil",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "ff",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ff"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "de",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "ha",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ha"
+  },
+  {
+   "code": "he",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "ilo",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ilo"
+  },
+  {
+   "code": "id",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "ga",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ga"
+  },
+  {
+   "code": "it",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "jam",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "jam"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "jv",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "jv"
+  },
+  {
+   "code": "kab",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "kab"
+  },
+  {
+   "code": "kam",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "kam"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "ks",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ks"
+  },
+  {
+   "code": "kk",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "km"
+  },
+  {
+   "code": "rw",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "rw"
+  },
+  {
+   "code": "kok",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "kok"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "ky",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ky"
+  },
+  {
+   "code": "lo",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "lo"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "ln",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ln"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "lg",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "lg"
+  },
+  {
+   "code": "luy",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "luy"
+  },
+  {
+   "code": "lb",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "mak",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "mak"
+  },
+  {
+   "code": "mg",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "mg"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "mt",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "mt"
+  },
+  {
+   "code": "zh",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "zh"
+  },
+  {
+   "code": "mi",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "mi"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "mn",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "mfe",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "mfe"
+  },
+  {
+   "code": "ne",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "no",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "oc",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "or",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "or"
+  },
+  {
+   "code": "ryu",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ryu"
+  },
+  {
+   "code": "pap",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "pap"
+  },
+  {
+   "code": "ps",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sas",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "sas"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "sn",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "sn"
+  },
+  {
+   "code": "sd",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "so",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "so"
+  },
+  {
+   "code": "ckb",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ckb"
+  },
+  {
+   "code": "es",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "suk",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "suk"
+  },
+  {
+   "code": "su",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "su"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tg",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "tg"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "tt",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "tt"
+  },
+  {
+   "code": "te",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "bo",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "bo"
+  },
+  {
+   "code": "ti",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ti"
+  },
+  {
+   "code": "tn",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "tn"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "ug",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "ug"
+  },
+  {
+   "code": "uz",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "wo",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "wo"
+  },
+  {
+   "code": "yo",
+   "models": [
+    "v4",
+    "v4 Turbo",
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "yo"
+  },
+  {
+   "code": "zza",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "zza"
+  },
+  {
+   "code": "zu",
+   "models": [
+    "v4",
+    "v4 Turbo"
+   ],
+   "tag": "zu"
+  },
+  {
+   "code": "ny",
+   "models": [
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ny"
+  }
+ ]
+}

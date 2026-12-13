@@ -1,0 +1,81 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import googleTranslate from "../dist/services/google-translate.js";
+import deepl from "../dist/services/deepl.js";
+import googleTts from "../dist/services/google-tts.js";
+import papago from "../dist/services/papago.js";
+import { getSupport, findServices, getServices, getService } from "../dist/support.js";
+import { getLocaleInfo, getPluralCategories } from "../dist/i18n.js";
+import { getIso639 } from "../dist/iso639-3.js";
+
+const require = createRequire(import.meta.url);
+
+test("every service data file is well formed", () => {
+  const dir = new URL("../data/services/", import.meta.url);
+  const files = readdirSync(dir).filter((f) => f.endsWith(".json"));
+  assert.ok(files.length >= 36);
+  for (const f of files) {
+    const s = JSON.parse(readFileSync(new URL(f, dir), "utf8"));
+    assert.equal(`${s.id}.json`, f);
+    assert.ok(["translation", "stt", "tts", "ocr", "llm"].includes(s.category), f);
+    assert.match(s.docs, /^https:\/\//, f);
+    assert.match(s.updatedAt, /^\d{4}-\d{2}-\d{2}$/, f);
+    assert.ok(s.languages.length > 0, f);
+    for (const l of s.languages) {
+      assert.ok(l.code && l.tag, `${f}: ${JSON.stringify(l)}`);
+      assert.doesNotThrow(() => Intl.getCanonicalLocales(l.tag), `${f}: ${l.tag}`);
+    }
+  }
+});
+
+test("getCode returns the provider's own code", () => {
+  assert.equal(googleTranslate.getCode("zh"), "zh-CN");
+  assert.equal(googleTranslate.getCode("zh-TW"), "zh-TW");
+  assert.equal(googleTranslate.getCode("zh-Hant"), "zh-TW");
+  assert.equal(googleTranslate.getCode("he"), "iw");
+  assert.equal(googleTranslate.getCode("ur-PK"), "ur");
+  assert.equal(deepl.getCode("zh-TW"), "ZH-HANT");
+  assert.equal(deepl.getCode("de"), "DE");
+  assert.equal(papago.getCode("ur"), null);
+  assert.equal(papago.supports("ko"), true);
+});
+
+test("script mismatch never matches", () => {
+  // Serbian Cyrillic must not resolve to a Latin-only entry and vice versa.
+  for (const s of getServices()) {
+    const e = s.getLanguage("zh-Hant");
+    if (e) assert.notEqual(new Intl.Locale(e.tag).maximize().script, "Hans", `${s.id} -> ${e.tag}`);
+  }
+});
+
+test("TTS voices", () => {
+  assert.ok(googleTts.getVoices("en-US").length > 10);
+  assert.ok(googleTts.getVoices("ur").length > 0);
+  assert.deepEqual(googleTts.getVoices("xx"), []);
+});
+
+test("support across services", () => {
+  const s = getSupport("ur", { category: "translation" });
+  assert.equal(s["google-translate"], "ur");
+  assert.equal(s.papago, false);
+  assert.ok(findServices("en").length >= 30);
+  assert.equal(getService("deepl"), deepl);
+  assert.equal(getService("nope"), null);
+});
+
+test("i18n and ISO 639-3", () => {
+  assert.deepEqual(getPluralCategories("ar"), ["zero", "one", "two", "few", "many", "other"]);
+  assert.equal(getLocaleInfo("de-DE").decimal, ",");
+  assert.equal(getLocaleInfo("xx"), null);
+  assert.equal(getIso639("urd").iso639_1, "ur");
+  assert.equal(getIso639("ger").iso639_3, "deu");
+});
+
+test("CommonJS service modules", () => {
+  const d = require("../dist/services/deepl.cjs");
+  assert.equal(d.getCode("de"), "DE");
+  const { googleTranslate: g } = require("../dist/translation.cjs");
+  assert.equal(g.getCode("zh"), "zh-CN");
+});

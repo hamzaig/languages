@@ -1,0 +1,480 @@
+{
+ "id": "tesseract",
+ "name": "Tesseract OCR",
+ "provider": "Tesseract (open source)",
+ "category": "ocr",
+ "docs": "https://tesseract-ocr.github.io/tessdoc/Data-Files-in-different-versions.html",
+ "api": "https://api.github.com/repos/tesseract-ocr/tessdata_fast/contents",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "afr",
+   "tag": "af"
+  },
+  {
+   "code": "amh",
+   "tag": "am"
+  },
+  {
+   "code": "ara",
+   "tag": "ar"
+  },
+  {
+   "code": "asm",
+   "tag": "as"
+  },
+  {
+   "code": "aze",
+   "tag": "az"
+  },
+  {
+   "code": "aze_cyrl",
+   "tag": "az-Cyrl"
+  },
+  {
+   "code": "bel",
+   "tag": "be"
+  },
+  {
+   "code": "ben",
+   "tag": "bn"
+  },
+  {
+   "code": "bod",
+   "tag": "bo"
+  },
+  {
+   "code": "bos",
+   "tag": "bs"
+  },
+  {
+   "code": "bre",
+   "tag": "br"
+  },
+  {
+   "code": "bul",
+   "tag": "bg"
+  },
+  {
+   "code": "cat",
+   "tag": "ca"
+  },
+  {
+   "code": "ceb",
+   "tag": "ceb"
+  },
+  {
+   "code": "ces",
+   "tag": "cs"
+  },
+  {
+   "code": "chi_sim",
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "chi_tra",
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "chr",
+   "tag": "chr"
+  },
+  {
+   "code": "cos",
+   "tag": "co"
+  },
+  {
+   "code": "cym",
+   "tag": "cy"
+  },
+  {
+   "code": "dan",
+   "tag": "da"
+  },
+  {
+   "code": "deu",
+   "tag": "de"
+  },
+  {
+   "code": "deu_latf",
+   "tag": "de-Latf"
+  },
+  {
+   "code": "div",
+   "tag": "dv"
+  },
+  {
+   "code": "dzo",
+   "tag": "dz"
+  },
+  {
+   "code": "ell",
+   "tag": "el"
+  },
+  {
+   "code": "eng",
+   "tag": "en"
+  },
+  {
+   "code": "enm",
+   "tag": "enm"
+  },
+  {
+   "code": "epo",
+   "tag": "eo"
+  },
+  {
+   "code": "est",
+   "tag": "et"
+  },
+  {
+   "code": "eus",
+   "tag": "eu"
+  },
+  {
+   "code": "fao",
+   "tag": "fo"
+  },
+  {
+   "code": "fas",
+   "tag": "fa"
+  },
+  {
+   "code": "fil",
+   "tag": "fil"
+  },
+  {
+   "code": "fin",
+   "tag": "fi"
+  },
+  {
+   "code": "fra",
+   "tag": "fr"
+  },
+  {
+   "code": "frk",
+   "tag": "frk"
+  },
+  {
+   "code": "frm",
+   "tag": "frm"
+  },
+  {
+   "code": "fry",
+   "tag": "fy"
+  },
+  {
+   "code": "gla",
+   "tag": "gd"
+  },
+  {
+   "code": "gle",
+   "tag": "ga"
+  },
+  {
+   "code": "glg",
+   "tag": "gl"
+  },
+  {
+   "code": "grc",
+   "tag": "grc"
+  },
+  {
+   "code": "guj",
+   "tag": "gu"
+  },
+  {
+   "code": "hat",
+   "tag": "ht"
+  },
+  {
+   "code": "heb",
+   "tag": "he"
+  },
+  {
+   "code": "hin",
+   "tag": "hi"
+  },
+  {
+   "code": "hrv",
+   "tag": "hr"
+  },
+  {
+   "code": "hun",
+   "tag": "hu"
+  },
+  {
+   "code": "hye",
+   "tag": "hy"
+  },
+  {
+   "code": "iku",
+   "tag": "iu"
+  },
+  {
+   "code": "ind",
+   "tag": "id"
+  },
+  {
+   "code": "isl",
+   "tag": "is"
+  },
+  {
+   "code": "ita",
+   "tag": "it"
+  },
+  {
+   "code": "jav",
+   "tag": "jv"
+  },
+  {
+   "code": "jpn",
+   "tag": "ja"
+  },
+  {
+   "code": "kan",
+   "tag": "kn"
+  },
+  {
+   "code": "kat",
+   "tag": "ka"
+  },
+  {
+   "code": "kaz",
+   "tag": "kk"
+  },
+  {
+   "code": "khm",
+   "tag": "km"
+  },
+  {
+   "code": "kir",
+   "tag": "ky"
+  },
+  {
+   "code": "kmr",
+   "tag": "ku"
+  },
+  {
+   "code": "kor",
+   "tag": "ko"
+  },
+  {
+   "code": "lao",
+   "tag": "lo"
+  },
+  {
+   "code": "lat",
+   "tag": "la"
+  },
+  {
+   "code": "lav",
+   "tag": "lv"
+  },
+  {
+   "code": "lit",
+   "tag": "lt"
+  },
+  {
+   "code": "ltz",
+   "tag": "lb"
+  },
+  {
+   "code": "mal",
+   "tag": "ml"
+  },
+  {
+   "code": "mar",
+   "tag": "mr"
+  },
+  {
+   "code": "mkd",
+   "tag": "mk"
+  },
+  {
+   "code": "mlt",
+   "tag": "mt"
+  },
+  {
+   "code": "mon",
+   "tag": "mn"
+  },
+  {
+   "code": "mri",
+   "tag": "mi"
+  },
+  {
+   "code": "msa",
+   "tag": "ms"
+  },
+  {
+   "code": "mya",
+   "tag": "my"
+  },
+  {
+   "code": "nep",
+   "tag": "ne"
+  },
+  {
+   "code": "nld",
+   "tag": "nl"
+  },
+  {
+   "code": "nor",
+   "tag": "no"
+  },
+  {
+   "code": "oci",
+   "tag": "oc"
+  },
+  {
+   "code": "ori",
+   "tag": "or"
+  },
+  {
+   "code": "pan",
+   "tag": "pa"
+  },
+  {
+   "code": "pol",
+   "tag": "pl"
+  },
+  {
+   "code": "por",
+   "tag": "pt"
+  },
+  {
+   "code": "pus",
+   "tag": "ps"
+  },
+  {
+   "code": "que",
+   "tag": "qu"
+  },
+  {
+   "code": "ron",
+   "tag": "ro"
+  },
+  {
+   "code": "rus",
+   "tag": "ru"
+  },
+  {
+   "code": "san",
+   "tag": "sa"
+  },
+  {
+   "code": "sin",
+   "tag": "si"
+  },
+  {
+   "code": "slk",
+   "tag": "sk"
+  },
+  {
+   "code": "slv",
+   "tag": "sl"
+  },
+  {
+   "code": "snd",
+   "tag": "sd"
+  },
+  {
+   "code": "spa",
+   "tag": "es"
+  },
+  {
+   "code": "sqi",
+   "tag": "sq"
+  },
+  {
+   "code": "srp",
+   "tag": "sr"
+  },
+  {
+   "code": "srp_latn",
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "sun",
+   "tag": "su"
+  },
+  {
+   "code": "swa",
+   "tag": "sw"
+  },
+  {
+   "code": "swe",
+   "tag": "sv"
+  },
+  {
+   "code": "syr",
+   "tag": "syr"
+  },
+  {
+   "code": "tam",
+   "tag": "ta"
+  },
+  {
+   "code": "tat",
+   "tag": "tt"
+  },
+  {
+   "code": "tel",
+   "tag": "te"
+  },
+  {
+   "code": "tgk",
+   "tag": "tg"
+  },
+  {
+   "code": "tha",
+   "tag": "th"
+  },
+  {
+   "code": "tir",
+   "tag": "ti"
+  },
+  {
+   "code": "ton",
+   "tag": "to"
+  },
+  {
+   "code": "tur",
+   "tag": "tr"
+  },
+  {
+   "code": "uig",
+   "tag": "ug"
+  },
+  {
+   "code": "ukr",
+   "tag": "uk"
+  },
+  {
+   "code": "urd",
+   "tag": "ur"
+  },
+  {
+   "code": "uzb",
+   "tag": "uz"
+  },
+  {
+   "code": "uzb_cyrl",
+   "tag": "uz-Cyrl"
+  },
+  {
+   "code": "vie",
+   "tag": "vi"
+  },
+  {
+   "code": "yid",
+   "tag": "yi"
+  },
+  {
+   "code": "yor",
+   "tag": "yo"
+  }
+ ]
+}

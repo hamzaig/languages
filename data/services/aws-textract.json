@@ -1,0 +1,299 @@
+{
+ "id": "aws-textract",
+ "name": "Amazon Textract",
+ "provider": "Amazon",
+ "category": "ocr",
+ "docs": "https://aws.amazon.com/textract/faqs/",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "als",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "als"
+  },
+  {
+   "code": "ar",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "eu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bs",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "zh-Hans",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "zh-Hant",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "hr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "kinds": [
+    "printed",
+    "handwritten"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "ekk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ekk"
+  },
+  {
+   "code": "fi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "de",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "he",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "it",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "ko",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "lv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "lb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "no",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "pl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "ro",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sr-Cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sr-Cyrl"
+  },
+  {
+   "code": "sr-Latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "sk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "es",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "sv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "tk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tk"
+  },
+  {
+   "code": "uk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "uk"
+  }
+ ]
+}

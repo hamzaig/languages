@@ -1,0 +1,63 @@
+{
+ "id": "papago",
+ "name": "Naver Papago",
+ "provider": "Naver",
+ "category": "translation",
+ "docs": "https://api.ncloud-docs.com/docs/en/ai-naver-papagonmt-translation",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "zh-CN",
+   "tag": "zh-CN"
+  },
+  {
+   "code": "zh-TW",
+   "tag": "zh-TW"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  }
+ ]
+}

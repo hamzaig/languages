@@ -1,0 +1,1161 @@
+{
+ "id": "google-vision-ocr",
+ "name": "Google Cloud Vision OCR",
+ "provider": "Google",
+ "category": "ocr",
+ "docs": "https://cloud.google.com/vision/docs/languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af",
+   "status": "supported",
+   "tag": "af"
+  },
+  {
+   "code": "sq",
+   "status": "supported",
+   "tag": "sq"
+  },
+  {
+   "code": "ar",
+   "status": "supported",
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "status": "supported",
+   "tag": "hy"
+  },
+  {
+   "code": "be",
+   "status": "supported",
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "status": "supported",
+   "tag": "bn"
+  },
+  {
+   "code": "bg",
+   "status": "supported",
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "status": "supported",
+   "tag": "ca"
+  },
+  {
+   "code": "zh",
+   "status": "supported",
+   "tag": "zh"
+  },
+  {
+   "code": "hr",
+   "status": "supported",
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "status": "supported",
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "status": "supported",
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "status": "supported",
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "status": "supported",
+   "tag": "en"
+  },
+  {
+   "code": "et",
+   "status": "supported",
+   "tag": "et"
+  },
+  {
+   "code": "fil",
+   "status": "supported",
+   "tag": "fil"
+  },
+  {
+   "code": "fi",
+   "status": "supported",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "status": "supported",
+   "tag": "fr"
+  },
+  {
+   "code": "de",
+   "status": "supported",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "status": "supported",
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "status": "supported",
+   "tag": "gu"
+  },
+  {
+   "code": "iw",
+   "status": "supported",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "status": "supported",
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "status": "supported",
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "status": "supported",
+   "tag": "is"
+  },
+  {
+   "code": "id",
+   "status": "supported",
+   "tag": "id"
+  },
+  {
+   "code": "it",
+   "status": "supported",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "status": "supported",
+   "tag": "ja"
+  },
+  {
+   "code": "kn",
+   "status": "supported",
+   "tag": "kn"
+  },
+  {
+   "code": "km",
+   "status": "supported",
+   "tag": "km"
+  },
+  {
+   "code": "ko",
+   "status": "supported",
+   "tag": "ko"
+  },
+  {
+   "code": "lo",
+   "status": "supported",
+   "tag": "lo"
+  },
+  {
+   "code": "lv",
+   "status": "supported",
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "status": "supported",
+   "tag": "lt"
+  },
+  {
+   "code": "mk",
+   "status": "supported",
+   "tag": "mk"
+  },
+  {
+   "code": "ms",
+   "status": "supported",
+   "tag": "ms"
+  },
+  {
+   "code": "ml",
+   "status": "supported",
+   "tag": "ml"
+  },
+  {
+   "code": "mr",
+   "status": "supported",
+   "tag": "mr"
+  },
+  {
+   "code": "ne",
+   "status": "supported",
+   "tag": "ne"
+  },
+  {
+   "code": "no",
+   "status": "supported",
+   "tag": "no"
+  },
+  {
+   "code": "fa",
+   "status": "supported",
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "status": "supported",
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "status": "supported",
+   "tag": "pt"
+  },
+  {
+   "code": "pa",
+   "status": "supported",
+   "tag": "pa"
+  },
+  {
+   "code": "ro",
+   "status": "supported",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "status": "supported",
+   "tag": "ru"
+  },
+  {
+   "code": "ru-PETR1708",
+   "status": "supported",
+   "tag": "ru-Petr"
+  },
+  {
+   "code": "sr",
+   "status": "supported",
+   "tag": "sr"
+  },
+  {
+   "code": "sr-Latn",
+   "status": "supported",
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "sk",
+   "status": "supported",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "status": "supported",
+   "tag": "sl"
+  },
+  {
+   "code": "es",
+   "status": "supported",
+   "tag": "es"
+  },
+  {
+   "code": "sv",
+   "status": "supported",
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "status": "supported",
+   "tag": "fil"
+  },
+  {
+   "code": "ta",
+   "status": "supported",
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "status": "supported",
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "status": "supported",
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "status": "supported",
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "status": "supported",
+   "tag": "uk"
+  },
+  {
+   "code": "vi",
+   "status": "supported",
+   "tag": "vi"
+  },
+  {
+   "code": "yi",
+   "status": "supported",
+   "tag": "yi"
+  },
+  {
+   "code": "am",
+   "status": "experimental",
+   "tag": "am"
+  },
+  {
+   "code": "grc",
+   "status": "experimental",
+   "tag": "grc"
+  },
+  {
+   "code": "as",
+   "status": "experimental",
+   "tag": "as"
+  },
+  {
+   "code": "az",
+   "status": "experimental",
+   "tag": "az"
+  },
+  {
+   "code": "az-Cyrl",
+   "status": "experimental",
+   "tag": "az-Cyrl"
+  },
+  {
+   "code": "eu",
+   "status": "experimental",
+   "tag": "eu"
+  },
+  {
+   "code": "bs",
+   "status": "experimental",
+   "tag": "bs"
+  },
+  {
+   "code": "my",
+   "status": "experimental",
+   "tag": "my"
+  },
+  {
+   "code": "ceb",
+   "status": "experimental",
+   "tag": "ceb"
+  },
+  {
+   "code": "chr",
+   "status": "experimental",
+   "tag": "chr"
+  },
+  {
+   "code": "dv",
+   "status": "experimental",
+   "tag": "dv"
+  },
+  {
+   "code": "dz",
+   "status": "experimental",
+   "tag": "dz"
+  },
+  {
+   "code": "eo",
+   "status": "experimental",
+   "tag": "eo"
+  },
+  {
+   "code": "gl",
+   "status": "experimental",
+   "tag": "gl"
+  },
+  {
+   "code": "ka",
+   "status": "experimental",
+   "tag": "ka"
+  },
+  {
+   "code": "ht",
+   "status": "experimental",
+   "tag": "ht"
+  },
+  {
+   "code": "ga",
+   "status": "experimental",
+   "tag": "ga"
+  },
+  {
+   "code": "jv",
+   "status": "experimental",
+   "tag": "jv"
+  },
+  {
+   "code": "kk",
+   "status": "experimental",
+   "tag": "kk"
+  },
+  {
+   "code": "ky",
+   "status": "experimental",
+   "tag": "ky"
+  },
+  {
+   "code": "la",
+   "status": "experimental",
+   "tag": "la"
+  },
+  {
+   "code": "mt",
+   "status": "experimental",
+   "tag": "mt"
+  },
+  {
+   "code": "mn",
+   "status": "experimental",
+   "tag": "mn"
+  },
+  {
+   "code": "or",
+   "status": "experimental",
+   "tag": "or"
+  },
+  {
+   "code": "ps",
+   "status": "experimental",
+   "tag": "ps"
+  },
+  {
+   "code": "sa",
+   "status": "experimental",
+   "tag": "sa"
+  },
+  {
+   "code": "si",
+   "status": "experimental",
+   "tag": "si"
+  },
+  {
+   "code": "sw",
+   "status": "experimental",
+   "tag": "sw"
+  },
+  {
+   "code": "syr",
+   "status": "experimental",
+   "tag": "syr"
+  },
+  {
+   "code": "bo",
+   "status": "experimental",
+   "tag": "bo"
+  },
+  {
+   "code": "ti",
+   "status": "experimental",
+   "tag": "ti"
+  },
+  {
+   "code": "ur",
+   "status": "experimental",
+   "tag": "ur"
+  },
+  {
+   "code": "uz",
+   "status": "experimental",
+   "tag": "uz"
+  },
+  {
+   "code": "uz-Cyrl",
+   "status": "experimental",
+   "tag": "uz-Cyrl"
+  },
+  {
+   "code": "cy",
+   "status": "experimental",
+   "tag": "cy"
+  },
+  {
+   "code": "zu",
+   "status": "experimental",
+   "tag": "zu"
+  },
+  {
+   "code": "ace",
+   "status": "mapped",
+   "tag": "ace"
+  },
+  {
+   "code": "ach",
+   "status": "mapped",
+   "tag": "ach"
+  },
+  {
+   "code": "ada",
+   "status": "mapped",
+   "tag": "ada"
+  },
+  {
+   "code": "ak",
+   "status": "mapped",
+   "tag": "ak"
+  },
+  {
+   "code": "alg",
+   "status": "mapped",
+   "tag": "alg"
+  },
+  {
+   "code": "arn",
+   "status": "mapped",
+   "tag": "arn"
+  },
+  {
+   "code": "ast",
+   "status": "mapped",
+   "tag": "ast"
+  },
+  {
+   "code": "ath",
+   "status": "mapped",
+   "tag": "ath"
+  },
+  {
+   "code": "ay",
+   "status": "mapped",
+   "tag": "ay"
+  },
+  {
+   "code": "ban",
+   "status": "mapped",
+   "tag": "ban"
+  },
+  {
+   "code": "bm",
+   "status": "mapped",
+   "tag": "bm"
+  },
+  {
+   "code": "bnt",
+   "status": "mapped",
+   "tag": "bnt"
+  },
+  {
+   "code": "ba",
+   "status": "mapped",
+   "tag": "ba"
+  },
+  {
+   "code": "btk",
+   "status": "mapped",
+   "tag": "btk"
+  },
+  {
+   "code": "bem",
+   "status": "mapped",
+   "tag": "bem"
+  },
+  {
+   "code": "bik",
+   "status": "mapped",
+   "tag": "bik"
+  },
+  {
+   "code": "bi",
+   "status": "mapped",
+   "tag": "bi"
+  },
+  {
+   "code": "br",
+   "status": "mapped",
+   "tag": "br"
+  },
+  {
+   "code": "ce",
+   "status": "mapped",
+   "tag": "ce"
+  },
+  {
+   "code": "zh-Hans",
+   "status": "mapped",
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "zh-Hant",
+   "status": "mapped",
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "zh-Hant-HK",
+   "status": "mapped",
+   "tag": "zh-Hant-HK"
+  },
+  {
+   "code": "cho",
+   "status": "mapped",
+   "tag": "cho"
+  },
+  {
+   "code": "cv",
+   "status": "mapped",
+   "tag": "cv"
+  },
+  {
+   "code": "cr",
+   "status": "mapped",
+   "tag": "cr"
+  },
+  {
+   "code": "mus",
+   "status": "mapped",
+   "tag": "mus"
+  },
+  {
+   "code": "crh",
+   "status": "mapped",
+   "tag": "crh"
+  },
+  {
+   "code": "dak",
+   "status": "mapped",
+   "tag": "dak"
+  },
+  {
+   "code": "dua",
+   "status": "mapped",
+   "tag": "dua"
+  },
+  {
+   "code": "efi",
+   "status": "mapped",
+   "tag": "efi"
+  },
+  {
+   "code": "en-GB",
+   "status": "mapped",
+   "tag": "en-GB"
+  },
+  {
+   "code": "ee",
+   "status": "mapped",
+   "tag": "ee"
+  },
+  {
+   "code": "fo",
+   "status": "mapped",
+   "tag": "fo"
+  },
+  {
+   "code": "fj",
+   "status": "mapped",
+   "tag": "fj"
+  },
+  {
+   "code": "fon",
+   "status": "mapped",
+   "tag": "fon"
+  },
+  {
+   "code": "fr-CA",
+   "status": "mapped",
+   "tag": "fr-CA"
+  },
+  {
+   "code": "ff",
+   "status": "mapped",
+   "tag": "ff"
+  },
+  {
+   "code": "gaa",
+   "status": "mapped",
+   "tag": "gaa"
+  },
+  {
+   "code": "lg",
+   "status": "mapped",
+   "tag": "lg"
+  },
+  {
+   "code": "gay",
+   "status": "mapped",
+   "tag": "gay"
+  },
+  {
+   "code": "gil",
+   "status": "mapped",
+   "tag": "gil"
+  },
+  {
+   "code": "got",
+   "status": "mapped",
+   "tag": "got"
+  },
+  {
+   "code": "gn",
+   "status": "mapped",
+   "tag": "gn"
+  },
+  {
+   "code": "ha",
+   "status": "mapped",
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "status": "mapped",
+   "tag": "haw"
+  },
+  {
+   "code": "hz",
+   "status": "mapped",
+   "tag": "hz"
+  },
+  {
+   "code": "hil",
+   "status": "mapped",
+   "tag": "hil"
+  },
+  {
+   "code": "iba",
+   "status": "mapped",
+   "tag": "iba"
+  },
+  {
+   "code": "ig",
+   "status": "mapped",
+   "tag": "ig"
+  },
+  {
+   "code": "ilo",
+   "status": "mapped",
+   "tag": "ilo"
+  },
+  {
+   "code": "kab",
+   "status": "mapped",
+   "tag": "kab"
+  },
+  {
+   "code": "kac",
+   "status": "mapped",
+   "tag": "kac"
+  },
+  {
+   "code": "kl",
+   "status": "mapped",
+   "tag": "kl"
+  },
+  {
+   "code": "kam",
+   "status": "mapped",
+   "tag": "kam"
+  },
+  {
+   "code": "kr",
+   "status": "mapped",
+   "tag": "kr"
+  },
+  {
+   "code": "kaa",
+   "status": "mapped",
+   "tag": "kaa"
+  },
+  {
+   "code": "kha",
+   "status": "mapped",
+   "tag": "kha"
+  },
+  {
+   "code": "ki",
+   "status": "mapped",
+   "tag": "ki"
+  },
+  {
+   "code": "rw",
+   "status": "mapped",
+   "tag": "rw"
+  },
+  {
+   "code": "kv",
+   "status": "mapped",
+   "tag": "kv"
+  },
+  {
+   "code": "kg",
+   "status": "mapped",
+   "tag": "kg"
+  },
+  {
+   "code": "kos",
+   "status": "mapped",
+   "tag": "kos"
+  },
+  {
+   "code": "kj",
+   "status": "mapped",
+   "tag": "kj"
+  },
+  {
+   "code": "ln",
+   "status": "mapped",
+   "tag": "ln"
+  },
+  {
+   "code": "nds",
+   "status": "mapped",
+   "tag": "nds"
+  },
+  {
+   "code": "loz",
+   "status": "mapped",
+   "tag": "loz"
+  },
+  {
+   "code": "lu",
+   "status": "mapped",
+   "tag": "lu"
+  },
+  {
+   "code": "luo",
+   "status": "mapped",
+   "tag": "luo"
+  },
+  {
+   "code": "mad",
+   "status": "mapped",
+   "tag": "mad"
+  },
+  {
+   "code": "mg",
+   "status": "mapped",
+   "tag": "mg"
+  },
+  {
+   "code": "man",
+   "status": "mapped",
+   "tag": "man"
+  },
+  {
+   "code": "gv",
+   "status": "mapped",
+   "tag": "gv"
+  },
+  {
+   "code": "mi",
+   "status": "mapped",
+   "tag": "mi"
+  },
+  {
+   "code": "mh",
+   "status": "mapped",
+   "tag": "mh"
+  },
+  {
+   "code": "men",
+   "status": "mapped",
+   "tag": "men"
+  },
+  {
+   "code": "enm",
+   "status": "mapped",
+   "tag": "enm"
+  },
+  {
+   "code": "gmh",
+   "status": "mapped",
+   "tag": "gmh"
+  },
+  {
+   "code": "min",
+   "status": "mapped",
+   "tag": "min"
+  },
+  {
+   "code": "moh",
+   "status": "mapped",
+   "tag": "moh"
+  },
+  {
+   "code": "lol",
+   "status": "mapped",
+   "tag": "lol"
+  },
+  {
+   "code": "nah",
+   "status": "mapped",
+   "tag": "nah"
+  },
+  {
+   "code": "nv",
+   "status": "mapped",
+   "tag": "nv"
+  },
+  {
+   "code": "ng",
+   "status": "mapped",
+   "tag": "ng"
+  },
+  {
+   "code": "niu",
+   "status": "mapped",
+   "tag": "niu"
+  },
+  {
+   "code": "nd",
+   "status": "mapped",
+   "tag": "nd"
+  },
+  {
+   "code": "nso",
+   "status": "mapped",
+   "tag": "nso"
+  },
+  {
+   "code": "ny",
+   "status": "mapped",
+   "tag": "ny"
+  },
+  {
+   "code": "nyn",
+   "status": "mapped",
+   "tag": "nyn"
+  },
+  {
+   "code": "tog",
+   "status": "mapped",
+   "tag": "tog"
+  },
+  {
+   "code": "nzi",
+   "status": "mapped",
+   "tag": "nzi"
+  },
+  {
+   "code": "oc",
+   "status": "mapped",
+   "tag": "oc"
+  },
+  {
+   "code": "oj",
+   "status": "mapped",
+   "tag": "oj"
+  },
+  {
+   "code": "ang",
+   "status": "mapped",
+   "tag": "ang"
+  },
+  {
+   "code": "fro",
+   "status": "mapped",
+   "tag": "fro"
+  },
+  {
+   "code": "goh",
+   "status": "mapped",
+   "tag": "goh"
+  },
+  {
+   "code": "non",
+   "status": "mapped",
+   "tag": "non"
+  },
+  {
+   "code": "pro",
+   "status": "mapped",
+   "tag": "pro"
+  },
+  {
+   "code": "os",
+   "status": "mapped",
+   "tag": "os"
+  },
+  {
+   "code": "pam",
+   "status": "mapped",
+   "tag": "pam"
+  },
+  {
+   "code": "pag",
+   "status": "mapped",
+   "tag": "pag"
+  },
+  {
+   "code": "pap",
+   "status": "mapped",
+   "tag": "pap"
+  },
+  {
+   "code": "pt-PT",
+   "status": "mapped",
+   "tag": "pt-PT"
+  },
+  {
+   "code": "qu",
+   "status": "mapped",
+   "tag": "qu"
+  },
+  {
+   "code": "rm",
+   "status": "mapped",
+   "tag": "rm"
+  },
+  {
+   "code": "rom",
+   "status": "mapped",
+   "tag": "rom"
+  },
+  {
+   "code": "rn",
+   "status": "mapped",
+   "tag": "rn"
+  },
+  {
+   "code": "sah",
+   "status": "mapped",
+   "tag": "sah"
+  },
+  {
+   "code": "sm",
+   "status": "mapped",
+   "tag": "sm"
+  },
+  {
+   "code": "sg",
+   "status": "mapped",
+   "tag": "sg"
+  },
+  {
+   "code": "sco",
+   "status": "mapped",
+   "tag": "sco"
+  },
+  {
+   "code": "gd",
+   "status": "mapped",
+   "tag": "gd"
+  },
+  {
+   "code": "sn",
+   "status": "mapped",
+   "tag": "sn"
+  },
+  {
+   "code": "son",
+   "status": "mapped",
+   "tag": "son"
+  },
+  {
+   "code": "st",
+   "status": "mapped",
+   "tag": "st"
+  },
+  {
+   "code": "es-419",
+   "status": "mapped",
+   "tag": "es-419"
+  },
+  {
+   "code": "su",
+   "status": "mapped",
+   "tag": "su"
+  },
+  {
+   "code": "ss",
+   "status": "mapped",
+   "tag": "ss"
+  },
+  {
+   "code": "ty",
+   "status": "mapped",
+   "tag": "ty"
+  },
+  {
+   "code": "tg",
+   "status": "mapped",
+   "tag": "tg"
+  },
+  {
+   "code": "tt",
+   "status": "mapped",
+   "tag": "tt"
+  },
+  {
+   "code": "tem",
+   "status": "mapped",
+   "tag": "tem"
+  },
+  {
+   "code": "to",
+   "status": "mapped",
+   "tag": "to"
+  },
+  {
+   "code": "ts",
+   "status": "mapped",
+   "tag": "ts"
+  },
+  {
+   "code": "tn",
+   "status": "mapped",
+   "tag": "tn"
+  },
+  {
+   "code": "tk",
+   "status": "mapped",
+   "tag": "tk"
+  },
+  {
+   "code": "udm",
+   "status": "mapped",
+   "tag": "udm"
+  },
+  {
+   "code": "ve",
+   "status": "mapped",
+   "tag": "ve"
+  },
+  {
+   "code": "vot",
+   "status": "mapped",
+   "tag": "vot"
+  },
+  {
+   "code": "fy",
+   "status": "mapped",
+   "tag": "fy"
+  },
+  {
+   "code": "wo",
+   "status": "mapped",
+   "tag": "wo"
+  },
+  {
+   "code": "xh",
+   "status": "mapped",
+   "tag": "xh"
+  },
+  {
+   "code": "yo",
+   "status": "mapped",
+   "tag": "yo"
+  },
+  {
+   "code": "zap",
+   "status": "mapped",
+   "tag": "zap"
+  }
+ ]
+}

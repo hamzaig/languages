@@ -1,0 +1,816 @@
+{
+ "id": "gladia",
+ "name": "Gladia",
+ "provider": "Gladia",
+ "category": "stt",
+ "docs": "https://docs.gladia.io/chapters/language/supported-languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "af"
+  },
+  {
+   "code": "sq",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sq"
+  },
+  {
+   "code": "am",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "am"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "as"
+  },
+  {
+   "code": "az",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "az"
+  },
+  {
+   "code": "ba",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "bs"
+  },
+  {
+   "code": "br",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "br"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ca"
+  },
+  {
+   "code": "zh",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "zh"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "models": [
+    "solaria-1",
+    "solaria-3"
+   ],
+   "translation": true,
+   "tag": "en"
+  },
+  {
+   "code": "et",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "et"
+  },
+  {
+   "code": "fo",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "fo"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "solaria-1",
+    "solaria-3"
+   ],
+   "translation": true,
+   "tag": "fr"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "gl"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ka"
+  },
+  {
+   "code": "de",
+   "models": [
+    "solaria-1",
+    "solaria-3"
+   ],
+   "translation": true,
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "gu"
+  },
+  {
+   "code": "ht",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ht"
+  },
+  {
+   "code": "ha",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "haw"
+  },
+  {
+   "code": "he",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "is"
+  },
+  {
+   "code": "id",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "id"
+  },
+  {
+   "code": "it",
+   "models": [
+    "solaria-1",
+    "solaria-3"
+   ],
+   "translation": true,
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ja"
+  },
+  {
+   "code": "jw",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "jv"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "kn"
+  },
+  {
+   "code": "kk",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "km"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ko"
+  },
+  {
+   "code": "lo",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "lo"
+  },
+  {
+   "code": "la",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "la"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "lv"
+  },
+  {
+   "code": "ln",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ln"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "lt"
+  },
+  {
+   "code": "lb",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "lb"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mk"
+  },
+  {
+   "code": "mg",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mg"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ms"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ml"
+  },
+  {
+   "code": "mt",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mt"
+  },
+  {
+   "code": "mi",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mi"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mr"
+  },
+  {
+   "code": "mn",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "mn"
+  },
+  {
+   "code": "my",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "my"
+  },
+  {
+   "code": "ne",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ne"
+  },
+  {
+   "code": "no",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "no"
+  },
+  {
+   "code": "nn",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "nn"
+  },
+  {
+   "code": "oc",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "oc"
+  },
+  {
+   "code": "ps",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ps"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "pt"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "pa"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ru"
+  },
+  {
+   "code": "sa",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sa"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sr"
+  },
+  {
+   "code": "sn",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sn"
+  },
+  {
+   "code": "sd",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sl"
+  },
+  {
+   "code": "so",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "so"
+  },
+  {
+   "code": "es",
+   "models": [
+    "solaria-1",
+    "solaria-3"
+   ],
+   "translation": true,
+   "tag": "es"
+  },
+  {
+   "code": "su",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "su"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "fil"
+  },
+  {
+   "code": "tg",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "tg"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ta"
+  },
+  {
+   "code": "tt",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "tt"
+  },
+  {
+   "code": "te",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "th"
+  },
+  {
+   "code": "bo",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "bo"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "tr"
+  },
+  {
+   "code": "tk",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "tk"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "ur"
+  },
+  {
+   "code": "uz",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "uz"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "cy"
+  },
+  {
+   "code": "wo",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "wo"
+  },
+  {
+   "code": "yi",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "yi"
+  },
+  {
+   "code": "yo",
+   "models": [
+    "solaria-1"
+   ],
+   "translation": true,
+   "tag": "yo"
+  }
+ ]
+}
