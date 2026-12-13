@@ -1,0 +1,411 @@
+{
+ "id": "openai-tts",
+ "name": "OpenAI Text-to-Speech",
+ "provider": "OpenAI",
+ "category": "tts",
+ "docs": "https://platform.openai.com/docs/guides/text-to-speech#supported-languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "zh",
+   "tag": "zh"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "hr",
+   "tag": "hr"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "la",
+   "tag": "la"
+  },
+  {
+   "code": "mi",
+   "tag": "mi"
+  },
+  {
+   "code": "ml",
+   "tag": "ml"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "te",
+   "tag": "te"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "sr",
+   "tag": "sr"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "kn",
+   "tag": "kn"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "mk",
+   "tag": "mk"
+  },
+  {
+   "code": "br",
+   "tag": "br"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "is",
+   "tag": "is"
+  },
+  {
+   "code": "hy",
+   "tag": "hy"
+  },
+  {
+   "code": "ne",
+   "tag": "ne"
+  },
+  {
+   "code": "mn",
+   "tag": "mn"
+  },
+  {
+   "code": "bs",
+   "tag": "bs"
+  },
+  {
+   "code": "kk",
+   "tag": "kk"
+  },
+  {
+   "code": "sq",
+   "tag": "sq"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "pa",
+   "tag": "pa"
+  },
+  {
+   "code": "si",
+   "tag": "si"
+  },
+  {
+   "code": "km",
+   "tag": "km"
+  },
+  {
+   "code": "sn",
+   "tag": "sn"
+  },
+  {
+   "code": "yo",
+   "tag": "yo"
+  },
+  {
+   "code": "so",
+   "tag": "so"
+  },
+  {
+   "code": "af",
+   "tag": "af"
+  },
+  {
+   "code": "oc",
+   "tag": "oc"
+  },
+  {
+   "code": "ka",
+   "tag": "ka"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "tg",
+   "tag": "tg"
+  },
+  {
+   "code": "sd",
+   "tag": "sd"
+  },
+  {
+   "code": "gu",
+   "tag": "gu"
+  },
+  {
+   "code": "am",
+   "tag": "am"
+  },
+  {
+   "code": "yi",
+   "tag": "yi"
+  },
+  {
+   "code": "lo",
+   "tag": "lo"
+  },
+  {
+   "code": "uz",
+   "tag": "uz"
+  },
+  {
+   "code": "fo",
+   "tag": "fo"
+  },
+  {
+   "code": "ht",
+   "tag": "ht"
+  },
+  {
+   "code": "ps",
+   "tag": "ps"
+  },
+  {
+   "code": "tk",
+   "tag": "tk"
+  },
+  {
+   "code": "nn",
+   "tag": "nn"
+  },
+  {
+   "code": "mt",
+   "tag": "mt"
+  },
+  {
+   "code": "sa",
+   "tag": "sa"
+  },
+  {
+   "code": "lb",
+   "tag": "lb"
+  },
+  {
+   "code": "my",
+   "tag": "my"
+  },
+  {
+   "code": "bo",
+   "tag": "bo"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "mg",
+   "tag": "mg"
+  },
+  {
+   "code": "as",
+   "tag": "as"
+  },
+  {
+   "code": "tt",
+   "tag": "tt"
+  },
+  {
+   "code": "haw",
+   "tag": "haw"
+  },
+  {
+   "code": "ln",
+   "tag": "ln"
+  },
+  {
+   "code": "ha",
+   "tag": "ha"
+  },
+  {
+   "code": "ba",
+   "tag": "ba"
+  },
+  {
+   "code": "jw",
+   "tag": "jv"
+  },
+  {
+   "code": "su",
+   "tag": "su"
+  },
+  {
+   "code": "yue",
+   "tag": "yue"
+  }
+ ]
+}

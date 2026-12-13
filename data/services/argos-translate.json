@@ -1,0 +1,212 @@
+{
+ "id": "argos-translate",
+ "name": "Argos Translate",
+ "provider": "Argos (open source, offline)",
+ "category": "translation",
+ "docs": "https://github.com/argosopentech/argos-translate",
+ "api": "https://raw.githubusercontent.com/argosopentech/argospm-index/main/index.json",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "sq",
+   "tag": "sq"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "zt",
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "zh",
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "eo",
+   "tag": "eo"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "ga",
+   "tag": "ga"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "ky",
+   "tag": "ky"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "nb",
+   "tag": "nb"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "pb",
+   "tag": "pt-BR"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  }
+ ]
+}

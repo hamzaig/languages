@@ -1,0 +1,820 @@
+{
+ "id": "nllb-200",
+ "name": "Meta NLLB-200",
+ "provider": "Meta (open model)",
+ "category": "translation",
+ "docs": "https://huggingface.co/facebook/nllb-200-distilled-600M",
+ "source": "https://raw.githubusercontent.com/huggingface/transformers/main/src/transformers/models/nllb/tokenization_nllb.py",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ace_Arab",
+   "tag": "ace-Arab"
+  },
+  {
+   "code": "ace_Latn",
+   "tag": "ace-Latn"
+  },
+  {
+   "code": "acm_Arab",
+   "tag": "acm-Arab"
+  },
+  {
+   "code": "acq_Arab",
+   "tag": "acq-Arab"
+  },
+  {
+   "code": "aeb_Arab",
+   "tag": "aeb-Arab"
+  },
+  {
+   "code": "afr_Latn",
+   "tag": "af-Latn"
+  },
+  {
+   "code": "ajp_Arab",
+   "tag": "apc-Arab"
+  },
+  {
+   "code": "aka_Latn",
+   "tag": "ak-Latn"
+  },
+  {
+   "code": "amh_Ethi",
+   "tag": "am-Ethi"
+  },
+  {
+   "code": "apc_Arab",
+   "tag": "apc-Arab"
+  },
+  {
+   "code": "arb_Arab",
+   "tag": "ar-Arab"
+  },
+  {
+   "code": "ars_Arab",
+   "tag": "ars-Arab"
+  },
+  {
+   "code": "ary_Arab",
+   "tag": "ary-Arab"
+  },
+  {
+   "code": "arz_Arab",
+   "tag": "arz-Arab"
+  },
+  {
+   "code": "asm_Beng",
+   "tag": "as-Beng"
+  },
+  {
+   "code": "ast_Latn",
+   "tag": "ast-Latn"
+  },
+  {
+   "code": "awa_Deva",
+   "tag": "awa-Deva"
+  },
+  {
+   "code": "ayr_Latn",
+   "tag": "ay-Latn"
+  },
+  {
+   "code": "azb_Arab",
+   "tag": "azb-Arab"
+  },
+  {
+   "code": "azj_Latn",
+   "tag": "az-Latn"
+  },
+  {
+   "code": "bak_Cyrl",
+   "tag": "ba-Cyrl"
+  },
+  {
+   "code": "bam_Latn",
+   "tag": "bm-Latn"
+  },
+  {
+   "code": "ban_Latn",
+   "tag": "ban-Latn"
+  },
+  {
+   "code": "bel_Cyrl",
+   "tag": "be-Cyrl"
+  },
+  {
+   "code": "bem_Latn",
+   "tag": "bem-Latn"
+  },
+  {
+   "code": "ben_Beng",
+   "tag": "bn-Beng"
+  },
+  {
+   "code": "bho_Deva",
+   "tag": "bho-Deva"
+  },
+  {
+   "code": "bjn_Arab",
+   "tag": "bjn-Arab"
+  },
+  {
+   "code": "bjn_Latn",
+   "tag": "bjn-Latn"
+  },
+  {
+   "code": "bod_Tibt",
+   "tag": "bo-Tibt"
+  },
+  {
+   "code": "bos_Latn",
+   "tag": "bs-Latn"
+  },
+  {
+   "code": "bug_Latn",
+   "tag": "bug-Latn"
+  },
+  {
+   "code": "bul_Cyrl",
+   "tag": "bg-Cyrl"
+  },
+  {
+   "code": "cat_Latn",
+   "tag": "ca-Latn"
+  },
+  {
+   "code": "ceb_Latn",
+   "tag": "ceb-Latn"
+  },
+  {
+   "code": "ces_Latn",
+   "tag": "cs-Latn"
+  },
+  {
+   "code": "cjk_Latn",
+   "tag": "cjk-Latn"
+  },
+  {
+   "code": "ckb_Arab",
+   "tag": "ckb-Arab"
+  },
+  {
+   "code": "crh_Latn",
+   "tag": "crh-Latn"
+  },
+  {
+   "code": "cym_Latn",
+   "tag": "cy-Latn"
+  },
+  {
+   "code": "dan_Latn",
+   "tag": "da-Latn"
+  },
+  {
+   "code": "deu_Latn",
+   "tag": "de-Latn"
+  },
+  {
+   "code": "dik_Latn",
+   "tag": "din-Latn"
+  },
+  {
+   "code": "dyu_Latn",
+   "tag": "dyu-Latn"
+  },
+  {
+   "code": "dzo_Tibt",
+   "tag": "dz-Tibt"
+  },
+  {
+   "code": "ell_Grek",
+   "tag": "el-Grek"
+  },
+  {
+   "code": "eng_Latn",
+   "tag": "en-Latn"
+  },
+  {
+   "code": "epo_Latn",
+   "tag": "eo-Latn"
+  },
+  {
+   "code": "est_Latn",
+   "tag": "et-Latn"
+  },
+  {
+   "code": "eus_Latn",
+   "tag": "eu-Latn"
+  },
+  {
+   "code": "ewe_Latn",
+   "tag": "ee-Latn"
+  },
+  {
+   "code": "fao_Latn",
+   "tag": "fo-Latn"
+  },
+  {
+   "code": "pes_Arab",
+   "tag": "fa-Arab"
+  },
+  {
+   "code": "fij_Latn",
+   "tag": "fj-Latn"
+  },
+  {
+   "code": "fin_Latn",
+   "tag": "fi-Latn"
+  },
+  {
+   "code": "fon_Latn",
+   "tag": "fon-Latn"
+  },
+  {
+   "code": "fra_Latn",
+   "tag": "fr-Latn"
+  },
+  {
+   "code": "fur_Latn",
+   "tag": "fur-Latn"
+  },
+  {
+   "code": "fuv_Latn",
+   "tag": "fuv-Latn"
+  },
+  {
+   "code": "gla_Latn",
+   "tag": "gd-Latn"
+  },
+  {
+   "code": "gle_Latn",
+   "tag": "ga-Latn"
+  },
+  {
+   "code": "glg_Latn",
+   "tag": "gl-Latn"
+  },
+  {
+   "code": "grn_Latn",
+   "tag": "gn-Latn"
+  },
+  {
+   "code": "guj_Gujr",
+   "tag": "gu-Gujr"
+  },
+  {
+   "code": "hat_Latn",
+   "tag": "ht-Latn"
+  },
+  {
+   "code": "hau_Latn",
+   "tag": "ha-Latn"
+  },
+  {
+   "code": "heb_Hebr",
+   "tag": "he-Hebr"
+  },
+  {
+   "code": "hin_Deva",
+   "tag": "hi-Deva"
+  },
+  {
+   "code": "hne_Deva",
+   "tag": "hne-Deva"
+  },
+  {
+   "code": "hrv_Latn",
+   "tag": "hr-Latn"
+  },
+  {
+   "code": "hun_Latn",
+   "tag": "hu-Latn"
+  },
+  {
+   "code": "hye_Armn",
+   "tag": "hy-Armn"
+  },
+  {
+   "code": "ibo_Latn",
+   "tag": "ig-Latn"
+  },
+  {
+   "code": "ilo_Latn",
+   "tag": "ilo-Latn"
+  },
+  {
+   "code": "ind_Latn",
+   "tag": "id-Latn"
+  },
+  {
+   "code": "isl_Latn",
+   "tag": "is-Latn"
+  },
+  {
+   "code": "ita_Latn",
+   "tag": "it-Latn"
+  },
+  {
+   "code": "jav_Latn",
+   "tag": "jv-Latn"
+  },
+  {
+   "code": "jpn_Jpan",
+   "tag": "ja-Jpan"
+  },
+  {
+   "code": "kab_Latn",
+   "tag": "kab-Latn"
+  },
+  {
+   "code": "kac_Latn",
+   "tag": "kac-Latn"
+  },
+  {
+   "code": "kam_Latn",
+   "tag": "kam-Latn"
+  },
+  {
+   "code": "kan_Knda",
+   "tag": "kn-Knda"
+  },
+  {
+   "code": "kas_Arab",
+   "tag": "ks-Arab"
+  },
+  {
+   "code": "kas_Deva",
+   "tag": "ks-Deva"
+  },
+  {
+   "code": "kat_Geor",
+   "tag": "ka-Geor"
+  },
+  {
+   "code": "knc_Arab",
+   "tag": "kr-Arab"
+  },
+  {
+   "code": "knc_Latn",
+   "tag": "kr-Latn"
+  },
+  {
+   "code": "kaz_Cyrl",
+   "tag": "kk-Cyrl"
+  },
+  {
+   "code": "kbp_Latn",
+   "tag": "kbp-Latn"
+  },
+  {
+   "code": "kea_Latn",
+   "tag": "kea-Latn"
+  },
+  {
+   "code": "khm_Khmr",
+   "tag": "km-Khmr"
+  },
+  {
+   "code": "kik_Latn",
+   "tag": "ki-Latn"
+  },
+  {
+   "code": "kin_Latn",
+   "tag": "rw-Latn"
+  },
+  {
+   "code": "kir_Cyrl",
+   "tag": "ky-Cyrl"
+  },
+  {
+   "code": "kmb_Latn",
+   "tag": "kmb-Latn"
+  },
+  {
+   "code": "kon_Latn",
+   "tag": "kg-Latn"
+  },
+  {
+   "code": "kor_Hang",
+   "tag": "ko-Hang"
+  },
+  {
+   "code": "kmr_Latn",
+   "tag": "ku-Latn"
+  },
+  {
+   "code": "lao_Laoo",
+   "tag": "lo-Laoo"
+  },
+  {
+   "code": "lvs_Latn",
+   "tag": "lv-Latn"
+  },
+  {
+   "code": "lij_Latn",
+   "tag": "lij-Latn"
+  },
+  {
+   "code": "lim_Latn",
+   "tag": "li-Latn"
+  },
+  {
+   "code": "lin_Latn",
+   "tag": "ln-Latn"
+  },
+  {
+   "code": "lit_Latn",
+   "tag": "lt-Latn"
+  },
+  {
+   "code": "lmo_Latn",
+   "tag": "lmo-Latn"
+  },
+  {
+   "code": "ltg_Latn",
+   "tag": "ltg-Latn"
+  },
+  {
+   "code": "ltz_Latn",
+   "tag": "lb-Latn"
+  },
+  {
+   "code": "lua_Latn",
+   "tag": "lua-Latn"
+  },
+  {
+   "code": "lug_Latn",
+   "tag": "lg-Latn"
+  },
+  {
+   "code": "luo_Latn",
+   "tag": "luo-Latn"
+  },
+  {
+   "code": "lus_Latn",
+   "tag": "lus-Latn"
+  },
+  {
+   "code": "mag_Deva",
+   "tag": "mag-Deva"
+  },
+  {
+   "code": "mai_Deva",
+   "tag": "mai-Deva"
+  },
+  {
+   "code": "mal_Mlym",
+   "tag": "ml-Mlym"
+  },
+  {
+   "code": "mar_Deva",
+   "tag": "mr-Deva"
+  },
+  {
+   "code": "min_Latn",
+   "tag": "min-Latn"
+  },
+  {
+   "code": "mkd_Cyrl",
+   "tag": "mk-Cyrl"
+  },
+  {
+   "code": "plt_Latn",
+   "tag": "mg-Latn"
+  },
+  {
+   "code": "mlt_Latn",
+   "tag": "mt-Latn"
+  },
+  {
+   "code": "mni_Beng",
+   "tag": "mni-Beng"
+  },
+  {
+   "code": "khk_Cyrl",
+   "tag": "mn-Cyrl"
+  },
+  {
+   "code": "mos_Latn",
+   "tag": "mos-Latn"
+  },
+  {
+   "code": "mri_Latn",
+   "tag": "mi-Latn"
+  },
+  {
+   "code": "zsm_Latn",
+   "tag": "ms-Latn"
+  },
+  {
+   "code": "mya_Mymr",
+   "tag": "my-Mymr"
+  },
+  {
+   "code": "nld_Latn",
+   "tag": "nl-Latn"
+  },
+  {
+   "code": "nno_Latn",
+   "tag": "nn-Latn"
+  },
+  {
+   "code": "nob_Latn",
+   "tag": "nb-Latn"
+  },
+  {
+   "code": "npi_Deva",
+   "tag": "ne-Deva"
+  },
+  {
+   "code": "nso_Latn",
+   "tag": "nso-Latn"
+  },
+  {
+   "code": "nus_Latn",
+   "tag": "nus-Latn"
+  },
+  {
+   "code": "nya_Latn",
+   "tag": "ny-Latn"
+  },
+  {
+   "code": "oci_Latn",
+   "tag": "oc-Latn"
+  },
+  {
+   "code": "gaz_Latn",
+   "tag": "om-Latn"
+  },
+  {
+   "code": "ory_Orya",
+   "tag": "or-Orya"
+  },
+  {
+   "code": "pag_Latn",
+   "tag": "pag-Latn"
+  },
+  {
+   "code": "pan_Guru",
+   "tag": "pa-Guru"
+  },
+  {
+   "code": "pap_Latn",
+   "tag": "pap-Latn"
+  },
+  {
+   "code": "pol_Latn",
+   "tag": "pl-Latn"
+  },
+  {
+   "code": "por_Latn",
+   "tag": "pt-Latn"
+  },
+  {
+   "code": "prs_Arab",
+   "tag": "fa-Arab-AF"
+  },
+  {
+   "code": "pbt_Arab",
+   "tag": "pbt-Arab"
+  },
+  {
+   "code": "quy_Latn",
+   "tag": "quy-Latn"
+  },
+  {
+   "code": "ron_Latn",
+   "tag": "ro-Latn"
+  },
+  {
+   "code": "run_Latn",
+   "tag": "rn-Latn"
+  },
+  {
+   "code": "rus_Cyrl",
+   "tag": "ru-Cyrl"
+  },
+  {
+   "code": "sag_Latn",
+   "tag": "sg-Latn"
+  },
+  {
+   "code": "san_Deva",
+   "tag": "sa-Deva"
+  },
+  {
+   "code": "sat_Beng",
+   "tag": "sat-Beng"
+  },
+  {
+   "code": "scn_Latn",
+   "tag": "scn-Latn"
+  },
+  {
+   "code": "shn_Mymr",
+   "tag": "shn-Mymr"
+  },
+  {
+   "code": "sin_Sinh",
+   "tag": "si-Sinh"
+  },
+  {
+   "code": "slk_Latn",
+   "tag": "sk-Latn"
+  },
+  {
+   "code": "slv_Latn",
+   "tag": "sl-Latn"
+  },
+  {
+   "code": "smo_Latn",
+   "tag": "sm-Latn"
+  },
+  {
+   "code": "sna_Latn",
+   "tag": "sn-Latn"
+  },
+  {
+   "code": "snd_Arab",
+   "tag": "sd-Arab"
+  },
+  {
+   "code": "som_Latn",
+   "tag": "so-Latn"
+  },
+  {
+   "code": "sot_Latn",
+   "tag": "st-Latn"
+  },
+  {
+   "code": "spa_Latn",
+   "tag": "es-Latn"
+  },
+  {
+   "code": "als_Latn",
+   "tag": "sq-Latn"
+  },
+  {
+   "code": "srd_Latn",
+   "tag": "sc-Latn"
+  },
+  {
+   "code": "srp_Cyrl",
+   "tag": "sr-Cyrl"
+  },
+  {
+   "code": "ssw_Latn",
+   "tag": "ss-Latn"
+  },
+  {
+   "code": "sun_Latn",
+   "tag": "su-Latn"
+  },
+  {
+   "code": "swe_Latn",
+   "tag": "sv-Latn"
+  },
+  {
+   "code": "swh_Latn",
+   "tag": "sw-Latn"
+  },
+  {
+   "code": "szl_Latn",
+   "tag": "szl-Latn"
+  },
+  {
+   "code": "tam_Taml",
+   "tag": "ta-Taml"
+  },
+  {
+   "code": "tat_Cyrl",
+   "tag": "tt-Cyrl"
+  },
+  {
+   "code": "tel_Telu",
+   "tag": "te-Telu"
+  },
+  {
+   "code": "tgk_Cyrl",
+   "tag": "tg-Cyrl"
+  },
+  {
+   "code": "tgl_Latn",
+   "tag": "fil-Latn"
+  },
+  {
+   "code": "tha_Thai",
+   "tag": "th-Thai"
+  },
+  {
+   "code": "tir_Ethi",
+   "tag": "ti-Ethi"
+  },
+  {
+   "code": "taq_Latn",
+   "tag": "taq-Latn"
+  },
+  {
+   "code": "taq_Tfng",
+   "tag": "taq-Tfng"
+  },
+  {
+   "code": "tpi_Latn",
+   "tag": "tpi-Latn"
+  },
+  {
+   "code": "tsn_Latn",
+   "tag": "tn-Latn"
+  },
+  {
+   "code": "tso_Latn",
+   "tag": "ts-Latn"
+  },
+  {
+   "code": "tuk_Latn",
+   "tag": "tk-Latn"
+  },
+  {
+   "code": "tum_Latn",
+   "tag": "tum-Latn"
+  },
+  {
+   "code": "tur_Latn",
+   "tag": "tr-Latn"
+  },
+  {
+   "code": "twi_Latn",
+   "tag": "ak-Latn"
+  },
+  {
+   "code": "tzm_Tfng",
+   "tag": "tzm-Tfng"
+  },
+  {
+   "code": "uig_Arab",
+   "tag": "ug-Arab"
+  },
+  {
+   "code": "ukr_Cyrl",
+   "tag": "uk-Cyrl"
+  },
+  {
+   "code": "umb_Latn",
+   "tag": "umb-Latn"
+  },
+  {
+   "code": "urd_Arab",
+   "tag": "ur-Arab"
+  },
+  {
+   "code": "uzn_Latn",
+   "tag": "uz-Latn"
+  },
+  {
+   "code": "vec_Latn",
+   "tag": "vec-Latn"
+  },
+  {
+   "code": "vie_Latn",
+   "tag": "vi-Latn"
+  },
+  {
+   "code": "war_Latn",
+   "tag": "war-Latn"
+  },
+  {
+   "code": "wol_Latn",
+   "tag": "wo-Latn"
+  },
+  {
+   "code": "xho_Latn",
+   "tag": "xh-Latn"
+  },
+  {
+   "code": "ydd_Hebr",
+   "tag": "yi-Hebr"
+  },
+  {
+   "code": "yor_Latn",
+   "tag": "yo-Latn"
+  },
+  {
+   "code": "yue_Hant",
+   "tag": "yue-Hant"
+  },
+  {
+   "code": "zho_Hans",
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "zho_Hant",
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "zul_Latn",
+   "tag": "zu-Latn"
+  }
+ ]
+}

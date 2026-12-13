@@ -1,0 +1,467 @@
+{
+ "id": "yandex-translate",
+ "name": "Yandex Translate",
+ "provider": "Yandex",
+ "category": "translation",
+ "docs": "https://yandex.cloud/en/docs/translate/concepts/supported-languages",
+ "method": "static",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ab",
+   "tag": "ab"
+  },
+  {
+   "code": "abq",
+   "tag": "abq"
+  },
+  {
+   "code": "af",
+   "tag": "af"
+  },
+  {
+   "code": "am",
+   "tag": "am"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "ba",
+   "tag": "ba"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "tag": "bs"
+  },
+  {
+   "code": "bua",
+   "tag": "bua"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "ce",
+   "tag": "ce"
+  },
+  {
+   "code": "ceb",
+   "tag": "ceb"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "cv",
+   "tag": "cv"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "eo",
+   "tag": "eo"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "ga",
+   "tag": "ga"
+  },
+  {
+   "code": "gd",
+   "tag": "gd"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "gu",
+   "tag": "gu"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "hr",
+   "tag": "hr"
+  },
+  {
+   "code": "ht",
+   "tag": "ht"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "hy",
+   "tag": "hy"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "is",
+   "tag": "is"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "jv",
+   "tag": "jv"
+  },
+  {
+   "code": "ka",
+   "tag": "ka"
+  },
+  {
+   "code": "kazlat",
+   "tag": "kk-Latn"
+  },
+  {
+   "code": "kbd",
+   "tag": "kbd"
+  },
+  {
+   "code": "kjh",
+   "tag": "kjh"
+  },
+  {
+   "code": "kk",
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "tag": "km"
+  },
+  {
+   "code": "kn",
+   "tag": "kn"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "krc",
+   "tag": "krc"
+  },
+  {
+   "code": "kv",
+   "tag": "kv"
+  },
+  {
+   "code": "ky",
+   "tag": "ky"
+  },
+  {
+   "code": "la",
+   "tag": "la"
+  },
+  {
+   "code": "lb",
+   "tag": "lb"
+  },
+  {
+   "code": "lo",
+   "tag": "lo"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "mdf",
+   "tag": "mdf"
+  },
+  {
+   "code": "mg",
+   "tag": "mg"
+  },
+  {
+   "code": "mhr",
+   "tag": "chm"
+  },
+  {
+   "code": "mi",
+   "tag": "mi"
+  },
+  {
+   "code": "mk",
+   "tag": "mk"
+  },
+  {
+   "code": "ml",
+   "tag": "ml"
+  },
+  {
+   "code": "mn",
+   "tag": "mn"
+  },
+  {
+   "code": "mns",
+   "tag": "mns"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "mrj",
+   "tag": "mrj"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "mt",
+   "tag": "mt"
+  },
+  {
+   "code": "my",
+   "tag": "my"
+  },
+  {
+   "code": "myv",
+   "tag": "myv"
+  },
+  {
+   "code": "ne",
+   "tag": "ne"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "nog",
+   "tag": "nog"
+  },
+  {
+   "code": "os",
+   "tag": "os"
+  },
+  {
+   "code": "pa",
+   "tag": "pa"
+  },
+  {
+   "code": "pap",
+   "tag": "pap"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "pt-BR",
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "sah",
+   "tag": "sah"
+  },
+  {
+   "code": "si",
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "sq",
+   "tag": "sq"
+  },
+  {
+   "code": "sr-Latn",
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "sr",
+   "tag": "sr"
+  },
+  {
+   "code": "su",
+   "tag": "su"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "tag": "te"
+  },
+  {
+   "code": "tg",
+   "tag": "tg"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "tt",
+   "tag": "tt"
+  },
+  {
+   "code": "tyv",
+   "tag": "tyv"
+  },
+  {
+   "code": "udm",
+   "tag": "udm"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "uz",
+   "tag": "uz"
+  },
+  {
+   "code": "uzbcyr",
+   "tag": "uz-Cyrl"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "xh",
+   "tag": "xh"
+  },
+  {
+   "code": "yi",
+   "tag": "yi"
+  },
+  {
+   "code": "zh",
+   "tag": "zh"
+  },
+  {
+   "code": "zu",
+   "tag": "zu"
+  }
+ ]
+}

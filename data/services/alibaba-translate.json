@@ -1,0 +1,867 @@
+{
+ "id": "alibaba-translate",
+ "name": "Alibaba Cloud Machine Translation",
+ "provider": "Alibaba",
+ "category": "translation",
+ "docs": "https://help.aliyun.com/zh/machine-translation/support/supported-languages-and-codes",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ab",
+   "tag": "ab"
+  },
+  {
+   "code": "sq",
+   "tag": "sq"
+  },
+  {
+   "code": "ak",
+   "tag": "ak"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "an",
+   "tag": "an"
+  },
+  {
+   "code": "am",
+   "tag": "am"
+  },
+  {
+   "code": "as",
+   "tag": "as"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "ast",
+   "tag": "ast"
+  },
+  {
+   "code": "nch",
+   "tag": "nch"
+  },
+  {
+   "code": "ee",
+   "tag": "ee"
+  },
+  {
+   "code": "ay",
+   "tag": "ay"
+  },
+  {
+   "code": "ga",
+   "tag": "ga"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "oj",
+   "tag": "oj"
+  },
+  {
+   "code": "oc",
+   "tag": "oc"
+  },
+  {
+   "code": "or",
+   "tag": "or"
+  },
+  {
+   "code": "om",
+   "tag": "om"
+  },
+  {
+   "code": "os",
+   "tag": "os"
+  },
+  {
+   "code": "tpi",
+   "tag": "tpi"
+  },
+  {
+   "code": "ba",
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "tag": "eu"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "ber",
+   "tag": "ber"
+  },
+  {
+   "code": "bm",
+   "tag": "bm"
+  },
+  {
+   "code": "pag",
+   "tag": "pag"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "se",
+   "tag": "se"
+  },
+  {
+   "code": "bem",
+   "tag": "bem"
+  },
+  {
+   "code": "byn",
+   "tag": "byn"
+  },
+  {
+   "code": "bi",
+   "tag": "bi"
+  },
+  {
+   "code": "bal",
+   "tag": "bal"
+  },
+  {
+   "code": "is",
+   "tag": "is"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "bs",
+   "tag": "bs"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "bho",
+   "tag": "bho"
+  },
+  {
+   "code": "br",
+   "tag": "br"
+  },
+  {
+   "code": "ch",
+   "tag": "ch"
+  },
+  {
+   "code": "cbk",
+   "tag": "cbk"
+  },
+  {
+   "code": "cv",
+   "tag": "cv"
+  },
+  {
+   "code": "ts",
+   "tag": "ts"
+  },
+  {
+   "code": "tt",
+   "tag": "tt"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "shn",
+   "tag": "shn"
+  },
+  {
+   "code": "tet",
+   "tag": "tet"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "nds",
+   "tag": "nds"
+  },
+  {
+   "code": "sco",
+   "tag": "sco"
+  },
+  {
+   "code": "dv",
+   "tag": "dv"
+  },
+  {
+   "code": "kdx",
+   "tag": "kdx"
+  },
+  {
+   "code": "dtp",
+   "tag": "dtp"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "fo",
+   "tag": "fo"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "sa",
+   "tag": "sa"
+  },
+  {
+   "code": "fil",
+   "tag": "fil"
+  },
+  {
+   "code": "fj",
+   "tag": "fj"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fur",
+   "tag": "fur"
+  },
+  {
+   "code": "fvr",
+   "tag": "fvr"
+  },
+  {
+   "code": "kg",
+   "tag": "kg"
+  },
+  {
+   "code": "km",
+   "tag": "km"
+  },
+  {
+   "code": "ngu",
+   "tag": "ngu"
+  },
+  {
+   "code": "kl",
+   "tag": "kl"
+  },
+  {
+   "code": "ka",
+   "tag": "ka"
+  },
+  {
+   "code": "gos",
+   "tag": "gos"
+  },
+  {
+   "code": "gu",
+   "tag": "gu"
+  },
+  {
+   "code": "gn",
+   "tag": "gn"
+  },
+  {
+   "code": "kk",
+   "tag": "kk"
+  },
+  {
+   "code": "ht",
+   "tag": "ht"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "ha",
+   "tag": "ha"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "cnr",
+   "tag": "sr-ME"
+  },
+  {
+   "code": "hup",
+   "tag": "hup"
+  },
+  {
+   "code": "gil",
+   "tag": "gil"
+  },
+  {
+   "code": "rn",
+   "tag": "rn"
+  },
+  {
+   "code": "quc",
+   "tag": "quc"
+  },
+  {
+   "code": "ky",
+   "tag": "ky"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "kab",
+   "tag": "kab"
+  },
+  {
+   "code": "kn",
+   "tag": "kn"
+  },
+  {
+   "code": "kr",
+   "tag": "kr"
+  },
+  {
+   "code": "csb",
+   "tag": "csb"
+  },
+  {
+   "code": "kha",
+   "tag": "kha"
+  },
+  {
+   "code": "kw",
+   "tag": "kw"
+  },
+  {
+   "code": "xh",
+   "tag": "xh"
+  },
+  {
+   "code": "co",
+   "tag": "co"
+  },
+  {
+   "code": "mus",
+   "tag": "mus"
+  },
+  {
+   "code": "crh",
+   "tag": "crh"
+  },
+  {
+   "code": "tlh",
+   "tag": "tlh"
+  },
+  {
+   "code": "hbs",
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "qu",
+   "tag": "qu"
+  },
+  {
+   "code": "ks",
+   "tag": "ks"
+  },
+  {
+   "code": "ku",
+   "tag": "ku"
+  },
+  {
+   "code": "la",
+   "tag": "la"
+  },
+  {
+   "code": "ltg",
+   "tag": "ltg"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "lo",
+   "tag": "lo"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "li",
+   "tag": "li"
+  },
+  {
+   "code": "ln",
+   "tag": "ln"
+  },
+  {
+   "code": "lg",
+   "tag": "lg"
+  },
+  {
+   "code": "lb",
+   "tag": "lb"
+  },
+  {
+   "code": "rue",
+   "tag": "rue"
+  },
+  {
+   "code": "rw",
+   "tag": "rw"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "rm",
+   "tag": "rm"
+  },
+  {
+   "code": "rom",
+   "tag": "rom"
+  },
+  {
+   "code": "jbo",
+   "tag": "jbo"
+  },
+  {
+   "code": "mg",
+   "tag": "mg"
+  },
+  {
+   "code": "gv",
+   "tag": "gv"
+  },
+  {
+   "code": "mt",
+   "tag": "mt"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "ml",
+   "tag": "ml"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "chm",
+   "tag": "chm"
+  },
+  {
+   "code": "mk",
+   "tag": "mk"
+  },
+  {
+   "code": "mh",
+   "tag": "mh"
+  },
+  {
+   "code": "kek",
+   "tag": "kek"
+  },
+  {
+   "code": "mai",
+   "tag": "mai"
+  },
+  {
+   "code": "mfe",
+   "tag": "mfe"
+  },
+  {
+   "code": "mi",
+   "tag": "mi"
+  },
+  {
+   "code": "mn",
+   "tag": "mn"
+  },
+  {
+   "code": "bn",
+   "tag": "bn"
+  },
+  {
+   "code": "my",
+   "tag": "my"
+  },
+  {
+   "code": "hmn",
+   "tag": "hmn"
+  },
+  {
+   "code": "umb",
+   "tag": "umb"
+  },
+  {
+   "code": "nv",
+   "tag": "nv"
+  },
+  {
+   "code": "af",
+   "tag": "af"
+  },
+  {
+   "code": "ne",
+   "tag": "ne"
+  },
+  {
+   "code": "niu",
+   "tag": "niu"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "pmn",
+   "tag": "pmn"
+  },
+  {
+   "code": "pap",
+   "tag": "pap"
+  },
+  {
+   "code": "pa",
+   "tag": "pa"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "ps",
+   "tag": "ps"
+  },
+  {
+   "code": "ny",
+   "tag": "ny"
+  },
+  {
+   "code": "tw",
+   "tag": "tw"
+  },
+  {
+   "code": "chr",
+   "tag": "chr"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "sm",
+   "tag": "sm"
+  },
+  {
+   "code": "sg",
+   "tag": "sg"
+  },
+  {
+   "code": "si",
+   "tag": "si"
+  },
+  {
+   "code": "hsb",
+   "tag": "hsb"
+  },
+  {
+   "code": "eo",
+   "tag": "eo"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "so",
+   "tag": "so"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "tg",
+   "tag": "tg"
+  },
+  {
+   "code": "ty",
+   "tag": "ty"
+  },
+  {
+   "code": "te",
+   "tag": "te"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "to",
+   "tag": "to"
+  },
+  {
+   "code": "toi",
+   "tag": "toi"
+  },
+  {
+   "code": "ti",
+   "tag": "ti"
+  },
+  {
+   "code": "tvl",
+   "tag": "tvl"
+  },
+  {
+   "code": "tyv",
+   "tag": "tyv"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "tk",
+   "tag": "tk"
+  },
+  {
+   "code": "wa",
+   "tag": "wa"
+  },
+  {
+   "code": "war",
+   "tag": "war"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  },
+  {
+   "code": "ve",
+   "tag": "ve"
+  },
+  {
+   "code": "vo",
+   "tag": "vo"
+  },
+  {
+   "code": "wo",
+   "tag": "wo"
+  },
+  {
+   "code": "udm",
+   "tag": "udm"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "uz",
+   "tag": "uz"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "ie",
+   "tag": "ie"
+  },
+  {
+   "code": "fy",
+   "tag": "fy"
+  },
+  {
+   "code": "szl",
+   "tag": "szl"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "hil",
+   "tag": "hil"
+  },
+  {
+   "code": "haw",
+   "tag": "haw"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "lfn",
+   "tag": "lfn"
+  },
+  {
+   "code": "sd",
+   "tag": "sd"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "sn",
+   "tag": "sn"
+  },
+  {
+   "code": "ceb",
+   "tag": "ceb"
+  },
+  {
+   "code": "syr",
+   "tag": "syr"
+  },
+  {
+   "code": "su",
+   "tag": "su"
+  },
+  {
+   "code": "hy",
+   "tag": "hy"
+  },
+  {
+   "code": "ace",
+   "tag": "ace"
+  },
+  {
+   "code": "iba",
+   "tag": "iba"
+  },
+  {
+   "code": "ig",
+   "tag": "ig"
+  },
+  {
+   "code": "io",
+   "tag": "io"
+  },
+  {
+   "code": "ilo",
+   "tag": "ilo"
+  },
+  {
+   "code": "iu",
+   "tag": "iu"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "yi",
+   "tag": "yi"
+  },
+  {
+   "code": "ia",
+   "tag": "ia"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "inh",
+   "tag": "inh"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "yo",
+   "tag": "yo"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "zza",
+   "tag": "zza"
+  },
+  {
+   "code": "jv",
+   "tag": "jv"
+  },
+  {
+   "code": "zh",
+   "tag": "zh"
+  },
+  {
+   "code": "zh-tw",
+   "tag": "zh-TW"
+  },
+  {
+   "code": "yue",
+   "tag": "yue"
+  },
+  {
+   "code": "zu",
+   "tag": "zu"
+  }
+ ]
+}

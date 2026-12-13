@@ -1,0 +1,80 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { createRequire } from "node:module";
+import * as L from "../dist/index.js";
+
+const require = createRequire(import.meta.url);
+
+test("isValid returns booleans", () => {
+  assert.equal(L.isValid("ur"), true);
+  assert.equal(L.isValid("UR-pk"), true);
+  assert.equal(L.isValid("zh-CN"), true);
+  assert.equal(L.isValid("en_us"), true);
+  assert.equal(L.isValid("xyz"), false);
+  assert.equal(L.isValid(""), false);
+  assert.equal(L.isValid(null), false);
+  assert.equal(L.isValid(42), false);
+});
+
+test("names", () => {
+  assert.equal(L.getLanguageName("es-419"), "Spanish");
+  assert.equal(L.getLanguageName("iw"), "Hebrew");
+  assert.equal(L.getLanguageName("ger"), "German");
+  assert.equal(L.getLanguageName("deu"), "German");
+  assert.equal(L.getLanguageName("nope"), null);
+  assert.equal(L.getNativeName("ur"), "اردو");
+  assert.equal(L.getDisplayName("es-419"), "Latin American Spanish");
+});
+
+test("direction: every regional Arabic/Hebrew/Urdu/Persian tag is RTL", () => {
+  for (const t of ["ar", "ar-SA", "ar-US", "he-US", "ur-IN", "fa-AF", "ps", "ckb", "sd", "dv", "yi", "ug"]) {
+    assert.equal(L.getDirection(t), "rtl", t);
+    assert.equal(L.getLanguageWritingStyle(t), "RTL", t);
+  }
+  for (const t of ["en", "ko", "pt-BR", "zh-Hant-TW", "az-Latn"]) assert.equal(L.getDirection(t), "ltr", t);
+  assert.equal(L.getDirection("pa-Arab"), "rtl");
+  assert.equal(L.getDirection("pa"), "ltr");
+  assert.equal(L.getDirection(""), null);
+});
+
+test("v1 languages are still present", async () => {
+  const { codes } = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/static/v1-codes.json", import.meta.url), "utf8"));
+  // v1 also had junk entries ("Month", "hindi", "jp", "us", "z"...): only real language codes must survive.
+  const real = new Intl.DisplayNames(["en"], { type: "language", fallback: "none" });
+  const isReal = (c) => {
+    try {
+      return real.of(c) !== undefined;
+    } catch {
+      return false; // not even a well-formed tag ("d", "Month")
+    }
+  };
+  const missing = codes.filter((c) => isReal(c) && !L.isValid(c));
+  assert.deepEqual(missing, []);
+});
+
+test("language objects are complete and frozen", () => {
+  const all = L.getAllLanguages();
+  assert.ok(all.length > 350);
+  assert.ok(Object.isFrozen(all) && Object.isFrozen(all[0]));
+  for (const l of all) {
+    assert.match(l.code, /^[a-z]{2,3}$/);
+    assert.ok(l.name);
+    assert.ok(["ltr", "rtl"].includes(l.direction));
+  }
+  const ur = L.getLanguage("ur-PK");
+  assert.equal(ur.iso639_3, "urd");
+  assert.equal(ur.defaultLocale, "ur-PK");
+  assert.ok(ur.countries.includes("PK"));
+});
+
+test("search", () => {
+  assert.equal(L.searchLanguages("Urdu")[0].code, "ur");
+  assert.equal(L.searchLanguages("español")[0].code, "es");
+  assert.deepEqual(L.searchLanguages(""), []);
+});
+
+test("CommonJS build matches ESM", () => {
+  const C = require("../dist/index.cjs");
+  assert.equal(C.getLanguageName("ur"), "Urdu");
+  assert.equal(C.isValid("xyz"), false);
+});

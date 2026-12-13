@@ -1,0 +1,319 @@
+{
+ "id": "cartesia",
+ "name": "Cartesia Sonic",
+ "provider": "Cartesia",
+ "category": "tts",
+ "docs": "https://docs.cartesia.ai/build-with-cartesia/tts-models",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "de",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "es",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "zh",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "zh"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "it",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "tl",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "el",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "da",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "no",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "th",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "he",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "id",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "te",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "or",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "or"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "sonic-3.6-2026-08-27"
+   ],
+   "tag": "ur"
+  }
+ ]
+}

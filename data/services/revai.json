@@ -1,0 +1,247 @@
+{
+ "id": "revai",
+ "name": "Rev.ai",
+ "provider": "Rev",
+ "category": "stt",
+ "docs": "https://docs.rev.ai/api/asynchronous/reference/",
+ "method": "static",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af",
+   "tag": "af"
+  },
+  {
+   "code": "ar",
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "tag": "hy"
+  },
+  {
+   "code": "az",
+   "tag": "az"
+  },
+  {
+   "code": "be",
+   "tag": "be"
+  },
+  {
+   "code": "bs",
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "tag": "ca"
+  },
+  {
+   "code": "hr",
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "tag": "nl"
+  },
+  {
+   "code": "en",
+   "tag": "en"
+  },
+  {
+   "code": "en-gb",
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-us",
+   "tag": "en-US"
+  },
+  {
+   "code": "et",
+   "tag": "et"
+  },
+  {
+   "code": "fa",
+   "tag": "fa"
+  },
+  {
+   "code": "fi",
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "tag": "fr"
+  },
+  {
+   "code": "gl",
+   "tag": "gl"
+  },
+  {
+   "code": "de",
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "tag": "el"
+  },
+  {
+   "code": "he",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "tag": "hu"
+  },
+  {
+   "code": "is",
+   "tag": "is"
+  },
+  {
+   "code": "id",
+   "tag": "id"
+  },
+  {
+   "code": "it",
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "tag": "ja"
+  },
+  {
+   "code": "kn",
+   "tag": "kn"
+  },
+  {
+   "code": "kk",
+   "tag": "kk"
+  },
+  {
+   "code": "ko",
+   "tag": "ko"
+  },
+  {
+   "code": "lv",
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "tag": "lt"
+  },
+  {
+   "code": "mk",
+   "tag": "mk"
+  },
+  {
+   "code": "ms",
+   "tag": "ms"
+  },
+  {
+   "code": "cmn",
+   "tag": "zh"
+  },
+  {
+   "code": "mr",
+   "tag": "mr"
+  },
+  {
+   "code": "ne",
+   "tag": "ne"
+  },
+  {
+   "code": "no",
+   "tag": "no"
+  },
+  {
+   "code": "pl",
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "tag": "pt"
+  },
+  {
+   "code": "ro",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "tag": "ru"
+  },
+  {
+   "code": "sr",
+   "tag": "sr"
+  },
+  {
+   "code": "sk",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "tag": "sl"
+  },
+  {
+   "code": "es",
+   "tag": "es"
+  },
+  {
+   "code": "sw",
+   "tag": "sw"
+  },
+  {
+   "code": "sv",
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "tag": "fil"
+  },
+  {
+   "code": "ta",
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "tag": "ur"
+  },
+  {
+   "code": "vi",
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "tag": "cy"
+  }
+ ]
+}

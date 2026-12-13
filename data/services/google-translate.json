@@ -1,0 +1,1456 @@
+{
+ "id": "google-translate",
+ "name": "Google Cloud Translation",
+ "provider": "Google",
+ "category": "translation",
+ "docs": "https://cloud.google.com/translate/docs/languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ab",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ab"
+  },
+  {
+   "code": "ace",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ace"
+  },
+  {
+   "code": "ach",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ach"
+  },
+  {
+   "code": "af",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "sq",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sq"
+  },
+  {
+   "code": "alz",
+   "models": [
+    "nmt"
+   ],
+   "tag": "alz"
+  },
+  {
+   "code": "am",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "am"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "hy",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "models": [
+    "nmt"
+   ],
+   "tag": "as"
+  },
+  {
+   "code": "awa",
+   "models": [
+    "nmt"
+   ],
+   "tag": "awa"
+  },
+  {
+   "code": "ay",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ay"
+  },
+  {
+   "code": "az",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "ban",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ban"
+  },
+  {
+   "code": "bm",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bm"
+  },
+  {
+   "code": "ba",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ba"
+  },
+  {
+   "code": "eu",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "btx",
+   "models": [
+    "nmt"
+   ],
+   "tag": "btx"
+  },
+  {
+   "code": "bts",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bts"
+  },
+  {
+   "code": "bbc",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bbc"
+  },
+  {
+   "code": "be",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bem",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bem"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "bew",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bew"
+  },
+  {
+   "code": "bho",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bho"
+  },
+  {
+   "code": "bik",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bik"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "br",
+   "models": [
+    "nmt"
+   ],
+   "tag": "br"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "bua",
+   "models": [
+    "nmt"
+   ],
+   "tag": "bua"
+  },
+  {
+   "code": "yue",
+   "models": [
+    "nmt"
+   ],
+   "tag": "yue"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "ceb",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ceb"
+  },
+  {
+   "code": "ny",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ny"
+  },
+  {
+   "code": "zh-CN",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "zh-TW",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "zh-TW"
+  },
+  {
+   "code": "cv",
+   "models": [
+    "nmt"
+   ],
+   "tag": "cv"
+  },
+  {
+   "code": "co",
+   "models": [
+    "nmt"
+   ],
+   "tag": "co"
+  },
+  {
+   "code": "crh",
+   "models": [
+    "nmt"
+   ],
+   "tag": "crh"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "din",
+   "models": [
+    "nmt"
+   ],
+   "tag": "din"
+  },
+  {
+   "code": "dv",
+   "models": [
+    "nmt"
+   ],
+   "tag": "dv"
+  },
+  {
+   "code": "doi",
+   "models": [
+    "nmt"
+   ],
+   "tag": "doi"
+  },
+  {
+   "code": "dov",
+   "models": [
+    "nmt"
+   ],
+   "tag": "dov"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "dz",
+   "models": [
+    "nmt"
+   ],
+   "tag": "dz"
+  },
+  {
+   "code": "en",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "eo",
+   "models": [
+    "nmt"
+   ],
+   "tag": "eo"
+  },
+  {
+   "code": "et",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "ee",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ee"
+  },
+  {
+   "code": "fj",
+   "models": [
+    "nmt"
+   ],
+   "tag": "fj"
+  },
+  {
+   "code": "fil",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "fr-FR",
+   "models": [
+    "nmt"
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "fr-CA",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "fy",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fy"
+  },
+  {
+   "code": "ff",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ff"
+  },
+  {
+   "code": "gaa",
+   "models": [
+    "nmt"
+   ],
+   "tag": "gaa"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "lg",
+   "models": [
+    "nmt"
+   ],
+   "tag": "lg"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "de",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "gn",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "gn"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "ht",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ht"
+  },
+  {
+   "code": "cnh",
+   "models": [
+    "nmt"
+   ],
+   "tag": "cnh"
+  },
+  {
+   "code": "ha",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "models": [
+    "nmt"
+   ],
+   "tag": "haw"
+  },
+  {
+   "code": "iw",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hil",
+   "models": [
+    "nmt"
+   ],
+   "tag": "hil"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "hmn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "hmn"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "hrx",
+   "models": [
+    "nmt"
+   ],
+   "tag": "hrx"
+  },
+  {
+   "code": "is",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "ig",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ig"
+  },
+  {
+   "code": "ilo",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ilo"
+  },
+  {
+   "code": "id",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "ga",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ga"
+  },
+  {
+   "code": "it",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "jw",
+   "models": [
+    "nmt"
+   ],
+   "tag": "jv"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "pam",
+   "models": [
+    "nmt"
+   ],
+   "tag": "pam"
+  },
+  {
+   "code": "kk",
+   "models": [
+    "nmt"
+   ],
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "km"
+  },
+  {
+   "code": "cgg",
+   "models": [
+    "nmt"
+   ],
+   "tag": "cgg"
+  },
+  {
+   "code": "rw",
+   "models": [
+    "nmt"
+   ],
+   "tag": "rw"
+  },
+  {
+   "code": "ktu",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ktu"
+  },
+  {
+   "code": "gom",
+   "models": [
+    "nmt"
+   ],
+   "tag": "kok"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "kri",
+   "models": [
+    "nmt"
+   ],
+   "tag": "kri"
+  },
+  {
+   "code": "ku",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ku"
+  },
+  {
+   "code": "ckb",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ckb"
+  },
+  {
+   "code": "ky",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ky"
+  },
+  {
+   "code": "lo",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "lo"
+  },
+  {
+   "code": "ltg",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ltg"
+  },
+  {
+   "code": "la",
+   "models": [
+    "nmt"
+   ],
+   "tag": "la"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "lij",
+   "models": [
+    "nmt"
+   ],
+   "tag": "lij"
+  },
+  {
+   "code": "li",
+   "models": [
+    "nmt"
+   ],
+   "tag": "li"
+  },
+  {
+   "code": "ln",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ln"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "lmo",
+   "models": [
+    "nmt"
+   ],
+   "tag": "lmo"
+  },
+  {
+   "code": "luo",
+   "models": [
+    "nmt"
+   ],
+   "tag": "luo"
+  },
+  {
+   "code": "lb",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "mai",
+   "models": [
+    "nmt"
+   ],
+   "tag": "mai"
+  },
+  {
+   "code": "mak",
+   "models": [
+    "nmt"
+   ],
+   "tag": "mak"
+  },
+  {
+   "code": "mg",
+   "models": [
+    "nmt"
+   ],
+   "tag": "mg"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "ms-Arab",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ms-Arab"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "mt",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "mt"
+  },
+  {
+   "code": "mi",
+   "models": [
+    "nmt"
+   ],
+   "tag": "mi"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "chm",
+   "models": [
+    "nmt"
+   ],
+   "tag": "chm"
+  },
+  {
+   "code": "mni-Mtei",
+   "models": [
+    "nmt"
+   ],
+   "tag": "mni-Mtei"
+  },
+  {
+   "code": "min",
+   "models": [
+    "nmt"
+   ],
+   "tag": "min"
+  },
+  {
+   "code": "lus",
+   "models": [
+    "nmt"
+   ],
+   "tag": "lus"
+  },
+  {
+   "code": "mn",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "my",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "my"
+  },
+  {
+   "code": "nr",
+   "models": [
+    "nmt"
+   ],
+   "tag": "nr"
+  },
+  {
+   "code": "new",
+   "models": [
+    "nmt"
+   ],
+   "tag": "new"
+  },
+  {
+   "code": "ne",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "nso",
+   "models": [
+    "nmt"
+   ],
+   "tag": "nso"
+  },
+  {
+   "code": "no",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "nus",
+   "models": [
+    "nmt"
+   ],
+   "tag": "nus"
+  },
+  {
+   "code": "oc",
+   "models": [
+    "nmt"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "or",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "or"
+  },
+  {
+   "code": "om",
+   "models": [
+    "nmt"
+   ],
+   "tag": "om"
+  },
+  {
+   "code": "pag",
+   "models": [
+    "nmt"
+   ],
+   "tag": "pag"
+  },
+  {
+   "code": "pap",
+   "models": [
+    "nmt"
+   ],
+   "tag": "pap"
+  },
+  {
+   "code": "ps",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "pt-PT",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "pt-BR",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "pa-Arab",
+   "models": [
+    "nmt"
+   ],
+   "tag": "pa-Arab"
+  },
+  {
+   "code": "qu",
+   "models": [
+    "nmt"
+   ],
+   "tag": "qu"
+  },
+  {
+   "code": "rom",
+   "models": [
+    "nmt"
+   ],
+   "tag": "rom"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "rn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "rn"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sm",
+   "models": [
+    "nmt"
+   ],
+   "tag": "sm"
+  },
+  {
+   "code": "sg",
+   "models": [
+    "nmt"
+   ],
+   "tag": "sg"
+  },
+  {
+   "code": "sa",
+   "models": [
+    "nmt"
+   ],
+   "tag": "sa"
+  },
+  {
+   "code": "gd",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "gd"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "st",
+   "models": [
+    "nmt"
+   ],
+   "tag": "st"
+  },
+  {
+   "code": "crs",
+   "models": [
+    "nmt"
+   ],
+   "tag": "crs"
+  },
+  {
+   "code": "shn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "shn"
+  },
+  {
+   "code": "sn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "sn"
+  },
+  {
+   "code": "scn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "scn"
+  },
+  {
+   "code": "szl",
+   "models": [
+    "nmt"
+   ],
+   "tag": "szl"
+  },
+  {
+   "code": "sd",
+   "models": [
+    "nmt"
+   ],
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "models": [
+    "nmt"
+   ],
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "so",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "so"
+  },
+  {
+   "code": "es",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "su",
+   "models": [
+    "nmt"
+   ],
+   "tag": "su"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "ss",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ss"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tg",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "tg"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "tt",
+   "models": [
+    "nmt"
+   ],
+   "tag": "tt"
+  },
+  {
+   "code": "te",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "tet",
+   "models": [
+    "nmt"
+   ],
+   "tag": "tet"
+  },
+  {
+   "code": "th",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "ti",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ti"
+  },
+  {
+   "code": "ts",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ts"
+  },
+  {
+   "code": "tn",
+   "models": [
+    "nmt"
+   ],
+   "tag": "tn"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "tk",
+   "models": [
+    "nmt"
+   ],
+   "tag": "tk"
+  },
+  {
+   "code": "ak",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ak"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "ug",
+   "models": [
+    "nmt"
+   ],
+   "tag": "ug"
+  },
+  {
+   "code": "uz",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "cy",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "xh",
+   "models": [
+    "nmt"
+   ],
+   "tag": "xh"
+  },
+  {
+   "code": "yi",
+   "models": [
+    "nmt"
+   ],
+   "tag": "yi"
+  },
+  {
+   "code": "yo",
+   "models": [
+    "nmt"
+   ],
+   "tag": "yo"
+  },
+  {
+   "code": "yua",
+   "models": [
+    "nmt"
+   ],
+   "tag": "yua"
+  },
+  {
+   "code": "zu",
+   "models": [
+    "nmt",
+    "translation-llm"
+   ],
+   "tag": "zu"
+  }
+ ]
+}

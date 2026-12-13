@@ -1,0 +1,948 @@
+{
+ "id": "microsoft-translator",
+ "name": "Azure AI Translator",
+ "provider": "Microsoft",
+ "category": "translation",
+ "docs": "https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support",
+ "api": "https://api.cognitive.microsofttranslator.com/languages?api-version=3.0",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af",
+   "nativeName": "Afrikaans",
+   "direction": "ltr",
+   "tag": "af"
+  },
+  {
+   "code": "am",
+   "nativeName": "አማርኛ",
+   "direction": "ltr",
+   "tag": "am"
+  },
+  {
+   "code": "ar",
+   "nativeName": "العربية",
+   "direction": "rtl",
+   "tag": "ar"
+  },
+  {
+   "code": "as",
+   "nativeName": "অসমীয়া",
+   "direction": "ltr",
+   "tag": "as"
+  },
+  {
+   "code": "awa",
+   "nativeName": "अवधी",
+   "direction": "ltr",
+   "tag": "awa"
+  },
+  {
+   "code": "az",
+   "nativeName": "Azərbaycan",
+   "direction": "ltr",
+   "tag": "az"
+  },
+  {
+   "code": "ba",
+   "nativeName": "Bashkir",
+   "direction": "ltr",
+   "tag": "ba"
+  },
+  {
+   "code": "be",
+   "nativeName": "беларуская",
+   "direction": "ltr",
+   "tag": "be"
+  },
+  {
+   "code": "bg",
+   "nativeName": "Български",
+   "direction": "ltr",
+   "tag": "bg"
+  },
+  {
+   "code": "bho",
+   "nativeName": "भोजपुरी",
+   "direction": "ltr",
+   "tag": "bho"
+  },
+  {
+   "code": "bn",
+   "nativeName": "বাংলা",
+   "direction": "ltr",
+   "tag": "bn"
+  },
+  {
+   "code": "bo",
+   "nativeName": "བོད་སྐད་",
+   "direction": "ltr",
+   "tag": "bo"
+  },
+  {
+   "code": "brx",
+   "nativeName": "बड़ो",
+   "direction": "ltr",
+   "tag": "brx"
+  },
+  {
+   "code": "bs",
+   "nativeName": "Bosanski",
+   "direction": "ltr",
+   "tag": "bs"
+  },
+  {
+   "code": "ca",
+   "nativeName": "Català",
+   "direction": "ltr",
+   "tag": "ca"
+  },
+  {
+   "code": "ce",
+   "nativeName": "Нохчийн мотт",
+   "direction": "ltr",
+   "tag": "ce"
+  },
+  {
+   "code": "ceb",
+   "nativeName": "Cebuano",
+   "direction": "ltr",
+   "tag": "ceb"
+  },
+  {
+   "code": "cs",
+   "nativeName": "Čeština",
+   "direction": "ltr",
+   "tag": "cs"
+  },
+  {
+   "code": "cv",
+   "nativeName": "Chuvash",
+   "direction": "ltr",
+   "tag": "cv"
+  },
+  {
+   "code": "cy",
+   "nativeName": "Cymraeg",
+   "direction": "ltr",
+   "tag": "cy"
+  },
+  {
+   "code": "da",
+   "nativeName": "Dansk",
+   "direction": "ltr",
+   "tag": "da"
+  },
+  {
+   "code": "de",
+   "nativeName": "Deutsch",
+   "direction": "ltr",
+   "tag": "de"
+  },
+  {
+   "code": "doi",
+   "nativeName": "डोगरी",
+   "direction": "ltr",
+   "tag": "doi"
+  },
+  {
+   "code": "dsb",
+   "nativeName": "Dolnoserbšćina",
+   "direction": "ltr",
+   "tag": "dsb"
+  },
+  {
+   "code": "dv",
+   "nativeName": "ދިވެހިބަސް",
+   "direction": "rtl",
+   "tag": "dv"
+  },
+  {
+   "code": "dz",
+   "nativeName": "རྫོང་ཁ་",
+   "direction": "ltr",
+   "tag": "dz"
+  },
+  {
+   "code": "el",
+   "nativeName": "Ελληνικά",
+   "direction": "ltr",
+   "tag": "el"
+  },
+  {
+   "code": "en",
+   "nativeName": "English",
+   "direction": "ltr",
+   "tag": "en"
+  },
+  {
+   "code": "es",
+   "nativeName": "Español",
+   "direction": "ltr",
+   "tag": "es"
+  },
+  {
+   "code": "es-MX",
+   "nativeName": "Español (México)",
+   "direction": "ltr",
+   "tag": "es-MX"
+  },
+  {
+   "code": "et",
+   "nativeName": "Eesti",
+   "direction": "ltr",
+   "tag": "et"
+  },
+  {
+   "code": "eu",
+   "nativeName": "Euskara",
+   "direction": "ltr",
+   "tag": "eu"
+  },
+  {
+   "code": "fa",
+   "nativeName": "فارسی",
+   "direction": "rtl",
+   "tag": "fa"
+  },
+  {
+   "code": "fi",
+   "nativeName": "Suomi",
+   "direction": "ltr",
+   "tag": "fi"
+  },
+  {
+   "code": "fil",
+   "nativeName": "Filipino",
+   "direction": "ltr",
+   "tag": "fil"
+  },
+  {
+   "code": "fj",
+   "nativeName": "Na Vosa Vakaviti",
+   "direction": "ltr",
+   "tag": "fj"
+  },
+  {
+   "code": "fo",
+   "nativeName": "Føroyskt",
+   "direction": "ltr",
+   "tag": "fo"
+  },
+  {
+   "code": "fr",
+   "nativeName": "Français",
+   "direction": "ltr",
+   "tag": "fr"
+  },
+  {
+   "code": "fr-CA",
+   "nativeName": "Français (Canada)",
+   "direction": "ltr",
+   "tag": "fr-CA"
+  },
+  {
+   "code": "ga",
+   "nativeName": "Gaeilge",
+   "direction": "ltr",
+   "tag": "ga"
+  },
+  {
+   "code": "gl",
+   "nativeName": "Galego",
+   "direction": "ltr",
+   "tag": "gl"
+  },
+  {
+   "code": "gom",
+   "nativeName": "कोंकणी",
+   "direction": "ltr",
+   "tag": "kok"
+  },
+  {
+   "code": "gu",
+   "nativeName": "ગુજરાતી",
+   "direction": "ltr",
+   "tag": "gu"
+  },
+  {
+   "code": "ha",
+   "nativeName": "Hausa",
+   "direction": "ltr",
+   "tag": "ha"
+  },
+  {
+   "code": "haw",
+   "nativeName": "ʻŌlelo Hawaiʻi",
+   "direction": "ltr",
+   "tag": "haw"
+  },
+  {
+   "code": "he",
+   "nativeName": "עברית",
+   "direction": "rtl",
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "nativeName": "हिन्दी",
+   "direction": "ltr",
+   "tag": "hi"
+  },
+  {
+   "code": "hne",
+   "nativeName": "छत्तीसगढ़ी",
+   "direction": "ltr",
+   "tag": "hne"
+  },
+  {
+   "code": "hr",
+   "nativeName": "Hrvatski",
+   "direction": "ltr",
+   "tag": "hr"
+  },
+  {
+   "code": "hsb",
+   "nativeName": "Hornjoserbšćina",
+   "direction": "ltr",
+   "tag": "hsb"
+  },
+  {
+   "code": "ht",
+   "nativeName": "Haitian Creole",
+   "direction": "ltr",
+   "tag": "ht"
+  },
+  {
+   "code": "hu",
+   "nativeName": "Magyar",
+   "direction": "ltr",
+   "tag": "hu"
+  },
+  {
+   "code": "hy",
+   "nativeName": "Հայերեն",
+   "direction": "ltr",
+   "tag": "hy"
+  },
+  {
+   "code": "id",
+   "nativeName": "Indonesia",
+   "direction": "ltr",
+   "tag": "id"
+  },
+  {
+   "code": "ig",
+   "nativeName": "Ásụ̀sụ́ Ìgbò",
+   "direction": "ltr",
+   "tag": "ig"
+  },
+  {
+   "code": "ikt",
+   "nativeName": "Inuinnaqtun",
+   "direction": "ltr",
+   "tag": "ikt"
+  },
+  {
+   "code": "is",
+   "nativeName": "Íslenska",
+   "direction": "ltr",
+   "tag": "is"
+  },
+  {
+   "code": "it",
+   "nativeName": "Italiano",
+   "direction": "ltr",
+   "tag": "it"
+  },
+  {
+   "code": "iu",
+   "nativeName": "ᐃᓄᒃᑎᑐᑦ",
+   "direction": "ltr",
+   "tag": "iu"
+  },
+  {
+   "code": "iu-Latn",
+   "nativeName": "Inuktitut (Latin)",
+   "direction": "ltr",
+   "tag": "iu-Latn"
+  },
+  {
+   "code": "ja",
+   "nativeName": "日本語",
+   "direction": "ltr",
+   "tag": "ja"
+  },
+  {
+   "code": "jv",
+   "nativeName": "Basa Jawa",
+   "direction": "ltr",
+   "tag": "jv"
+  },
+  {
+   "code": "ka",
+   "nativeName": "ქართული",
+   "direction": "ltr",
+   "tag": "ka"
+  },
+  {
+   "code": "kha",
+   "nativeName": "Ka Ktien Khasi",
+   "direction": "ltr",
+   "tag": "kha"
+  },
+  {
+   "code": "kk",
+   "nativeName": "Қазақ Тілі",
+   "direction": "ltr",
+   "tag": "kk"
+  },
+  {
+   "code": "km",
+   "nativeName": "ខ្មែរ",
+   "direction": "ltr",
+   "tag": "km"
+  },
+  {
+   "code": "kmr",
+   "nativeName": "Kurdî (Bakur)",
+   "direction": "ltr",
+   "tag": "ku"
+  },
+  {
+   "code": "kn",
+   "nativeName": "ಕನ್ನಡ",
+   "direction": "ltr",
+   "tag": "kn"
+  },
+  {
+   "code": "ko",
+   "nativeName": "한국어",
+   "direction": "ltr",
+   "tag": "ko"
+  },
+  {
+   "code": "ks",
+   "nativeName": "کٲشُر",
+   "direction": "rtl",
+   "tag": "ks"
+  },
+  {
+   "code": "ku",
+   "nativeName": "Kurdî (Navîn)",
+   "direction": "rtl",
+   "tag": "ku"
+  },
+  {
+   "code": "ky",
+   "nativeName": "Кыргызча",
+   "direction": "ltr",
+   "tag": "ky"
+  },
+  {
+   "code": "la",
+   "nativeName": "lingua Latina",
+   "direction": "ltr",
+   "tag": "la"
+  },
+  {
+   "code": "lb",
+   "nativeName": "Lëtzebuergesch",
+   "direction": "ltr",
+   "tag": "lb"
+  },
+  {
+   "code": "ln",
+   "nativeName": "Lingála",
+   "direction": "ltr",
+   "tag": "ln"
+  },
+  {
+   "code": "lo",
+   "nativeName": "ລາວ",
+   "direction": "ltr",
+   "tag": "lo"
+  },
+  {
+   "code": "lt",
+   "nativeName": "Lietuvių",
+   "direction": "ltr",
+   "tag": "lt"
+  },
+  {
+   "code": "lug",
+   "nativeName": "Ganda",
+   "direction": "ltr",
+   "tag": "lg"
+  },
+  {
+   "code": "luo",
+   "nativeName": "Dholuo",
+   "direction": "ltr",
+   "tag": "luo"
+  },
+  {
+   "code": "lus",
+   "nativeName": "Mizo ṭawng",
+   "direction": "ltr",
+   "tag": "lus"
+  },
+  {
+   "code": "lv",
+   "nativeName": "Latviešu",
+   "direction": "ltr",
+   "tag": "lv"
+  },
+  {
+   "code": "lzh",
+   "nativeName": "中文 (文言文)",
+   "direction": "ltr",
+   "tag": "lzh"
+  },
+  {
+   "code": "mag",
+   "nativeName": "मगही",
+   "direction": "ltr",
+   "tag": "mag"
+  },
+  {
+   "code": "mai",
+   "nativeName": "मैथिली",
+   "direction": "ltr",
+   "tag": "mai"
+  },
+  {
+   "code": "mg",
+   "nativeName": "Malagasy",
+   "direction": "ltr",
+   "tag": "mg"
+  },
+  {
+   "code": "mi",
+   "nativeName": "Te Reo Māori",
+   "direction": "ltr",
+   "tag": "mi"
+  },
+  {
+   "code": "mk",
+   "nativeName": "Македонски",
+   "direction": "ltr",
+   "tag": "mk"
+  },
+  {
+   "code": "ml",
+   "nativeName": "മലയാളം",
+   "direction": "ltr",
+   "tag": "ml"
+  },
+  {
+   "code": "mn-Cyrl",
+   "nativeName": "Монгол",
+   "direction": "ltr",
+   "tag": "mn-Cyrl"
+  },
+  {
+   "code": "mn-Mong",
+   "nativeName": "ᠮᠣᠩᠭᠣᠯ ᠬᠡᠯᠡ",
+   "direction": "ltr",
+   "tag": "mn-Mong"
+  },
+  {
+   "code": "mni",
+   "nativeName": "ꯃꯩꯇꯩꯂꯣꯟ",
+   "direction": "ltr",
+   "tag": "mni"
+  },
+  {
+   "code": "mr",
+   "nativeName": "मराठी",
+   "direction": "ltr",
+   "tag": "mr"
+  },
+  {
+   "code": "ms",
+   "nativeName": "Melayu",
+   "direction": "ltr",
+   "tag": "ms"
+  },
+  {
+   "code": "mt",
+   "nativeName": "Malti",
+   "direction": "ltr",
+   "tag": "mt"
+  },
+  {
+   "code": "mww",
+   "nativeName": "Hmong Daw",
+   "direction": "ltr",
+   "tag": "mww"
+  },
+  {
+   "code": "my",
+   "nativeName": "မြန်မာ",
+   "direction": "ltr",
+   "tag": "my"
+  },
+  {
+   "code": "nb",
+   "nativeName": "Norsk Bokmål",
+   "direction": "ltr",
+   "tag": "nb"
+  },
+  {
+   "code": "ne",
+   "nativeName": "नेपाली",
+   "direction": "ltr",
+   "tag": "ne"
+  },
+  {
+   "code": "nl",
+   "nativeName": "Nederlands",
+   "direction": "ltr",
+   "tag": "nl"
+  },
+  {
+   "code": "nso",
+   "nativeName": "Sesotho sa Leboa",
+   "direction": "ltr",
+   "tag": "nso"
+  },
+  {
+   "code": "nya",
+   "nativeName": "Nyanja",
+   "direction": "ltr",
+   "tag": "ny"
+  },
+  {
+   "code": "oc",
+   "nativeName": "occitan",
+   "direction": "ltr",
+   "tag": "oc"
+  },
+  {
+   "code": "or",
+   "nativeName": "ଓଡ଼ିଆ",
+   "direction": "ltr",
+   "tag": "or"
+  },
+  {
+   "code": "otq",
+   "nativeName": "Hñähñu",
+   "direction": "ltr",
+   "tag": "otq"
+  },
+  {
+   "code": "pa",
+   "nativeName": "ਪੰਜਾਬੀ",
+   "direction": "ltr",
+   "tag": "pa"
+  },
+  {
+   "code": "pl",
+   "nativeName": "Polski",
+   "direction": "ltr",
+   "tag": "pl"
+  },
+  {
+   "code": "prs",
+   "nativeName": "دری",
+   "direction": "rtl",
+   "tag": "fa-AF"
+  },
+  {
+   "code": "ps",
+   "nativeName": "پښتو",
+   "direction": "rtl",
+   "tag": "ps"
+  },
+  {
+   "code": "pt",
+   "nativeName": "Português (Brasil)",
+   "direction": "ltr",
+   "tag": "pt"
+  },
+  {
+   "code": "pt-PT",
+   "nativeName": "Português (Portugal)",
+   "direction": "ltr",
+   "tag": "pt-PT"
+  },
+  {
+   "code": "ro",
+   "nativeName": "Română",
+   "direction": "ltr",
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "nativeName": "Русский",
+   "direction": "ltr",
+   "tag": "ru"
+  },
+  {
+   "code": "run",
+   "nativeName": "Rundi",
+   "direction": "ltr",
+   "tag": "rn"
+  },
+  {
+   "code": "rw",
+   "nativeName": "Kinyarwanda",
+   "direction": "ltr",
+   "tag": "rw"
+  },
+  {
+   "code": "sa",
+   "nativeName": "संस्कृत",
+   "direction": "ltr",
+   "tag": "sa"
+  },
+  {
+   "code": "sat",
+   "nativeName": "ᱥᱚᱸᱴᱚᱞᱤ",
+   "direction": "ltr",
+   "tag": "sat"
+  },
+  {
+   "code": "sd",
+   "nativeName": "سنڌي",
+   "direction": "rtl",
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "nativeName": "සිංහල",
+   "direction": "ltr",
+   "tag": "si"
+  },
+  {
+   "code": "sk",
+   "nativeName": "Slovenčina",
+   "direction": "ltr",
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "nativeName": "Slovenščina",
+   "direction": "ltr",
+   "tag": "sl"
+  },
+  {
+   "code": "sm",
+   "nativeName": "Gagana Sāmoa",
+   "direction": "ltr",
+   "tag": "sm"
+  },
+  {
+   "code": "sn",
+   "nativeName": "chiShona",
+   "direction": "ltr",
+   "tag": "sn"
+  },
+  {
+   "code": "so",
+   "nativeName": "Soomaali",
+   "direction": "ltr",
+   "tag": "so"
+  },
+  {
+   "code": "sq",
+   "nativeName": "Shqip",
+   "direction": "ltr",
+   "tag": "sq"
+  },
+  {
+   "code": "sr-Cyrl",
+   "nativeName": "Српски (ћирилица)",
+   "direction": "ltr",
+   "tag": "sr-Cyrl"
+  },
+  {
+   "code": "sr-Latn",
+   "nativeName": "Srpski (latinica)",
+   "direction": "ltr",
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "st",
+   "nativeName": "Sesotho",
+   "direction": "ltr",
+   "tag": "st"
+  },
+  {
+   "code": "su",
+   "nativeName": "Basa Sunda",
+   "direction": "ltr",
+   "tag": "su"
+  },
+  {
+   "code": "sv",
+   "nativeName": "Svenska",
+   "direction": "ltr",
+   "tag": "sv"
+  },
+  {
+   "code": "sw",
+   "nativeName": "Kiswahili",
+   "direction": "ltr",
+   "tag": "sw"
+  },
+  {
+   "code": "ta",
+   "nativeName": "தமிழ்",
+   "direction": "ltr",
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "nativeName": "తెలుగు",
+   "direction": "ltr",
+   "tag": "te"
+  },
+  {
+   "code": "tet",
+   "nativeName": "Tetum",
+   "direction": "ltr",
+   "tag": "tet"
+  },
+  {
+   "code": "tg",
+   "nativeName": "Тоҷикӣ",
+   "direction": "ltr",
+   "tag": "tg"
+  },
+  {
+   "code": "th",
+   "nativeName": "ไทย",
+   "direction": "ltr",
+   "tag": "th"
+  },
+  {
+   "code": "ti",
+   "nativeName": "ትግር",
+   "direction": "ltr",
+   "tag": "ti"
+  },
+  {
+   "code": "tk",
+   "nativeName": "Türkmen Dili",
+   "direction": "ltr",
+   "tag": "tk"
+  },
+  {
+   "code": "tlh-Latn",
+   "nativeName": "Klingon (Latin)",
+   "direction": "ltr",
+   "tag": "tlh-Latn"
+  },
+  {
+   "code": "tlh-Piqd",
+   "nativeName": "Klingon (pIqaD)",
+   "direction": "ltr",
+   "tag": "tlh-Piqd"
+  },
+  {
+   "code": "tn",
+   "nativeName": "Setswana",
+   "direction": "ltr",
+   "tag": "tn"
+  },
+  {
+   "code": "to",
+   "nativeName": "Lea Fakatonga",
+   "direction": "ltr",
+   "tag": "to"
+  },
+  {
+   "code": "tr",
+   "nativeName": "Türkçe",
+   "direction": "ltr",
+   "tag": "tr"
+  },
+  {
+   "code": "tt",
+   "nativeName": "Татар",
+   "direction": "ltr",
+   "tag": "tt"
+  },
+  {
+   "code": "ty",
+   "nativeName": "Reo Tahiti",
+   "direction": "ltr",
+   "tag": "ty"
+  },
+  {
+   "code": "ug",
+   "nativeName": "ئۇيغۇرچە",
+   "direction": "rtl",
+   "tag": "ug"
+  },
+  {
+   "code": "uk",
+   "nativeName": "Українська",
+   "direction": "ltr",
+   "tag": "uk"
+  },
+  {
+   "code": "ur",
+   "nativeName": "اردو",
+   "direction": "rtl",
+   "tag": "ur"
+  },
+  {
+   "code": "uz",
+   "nativeName": "O‘Zbek",
+   "direction": "ltr",
+   "tag": "uz"
+  },
+  {
+   "code": "vi",
+   "nativeName": "Tiếng Việt",
+   "direction": "ltr",
+   "tag": "vi"
+  },
+  {
+   "code": "xh",
+   "nativeName": "isiXhosa",
+   "direction": "ltr",
+   "tag": "xh"
+  },
+  {
+   "code": "yo",
+   "nativeName": "Èdè Yorùbá",
+   "direction": "ltr",
+   "tag": "yo"
+  },
+  {
+   "code": "yua",
+   "nativeName": "Yucatec Maya",
+   "direction": "ltr",
+   "tag": "yua"
+  },
+  {
+   "code": "yue",
+   "nativeName": "粵語 (繁體)",
+   "direction": "ltr",
+   "tag": "yue"
+  },
+  {
+   "code": "zh-Hans",
+   "nativeName": "中文 (简体)",
+   "direction": "ltr",
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "zh-Hant",
+   "nativeName": "繁體中文 (繁體)",
+   "direction": "ltr",
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "zu",
+   "nativeName": "Isi-Zulu",
+   "direction": "ltr",
+   "tag": "zu"
+  }
+ ]
+}

@@ -1,0 +1,1205 @@
+{
+ "id": "aws-polly",
+ "name": "Amazon Polly",
+ "provider": "Amazon",
+ "category": "tts",
+ "docs": "https://docs.aws.amazon.com/polly/latest/dg/available-voices.html",
+ "needs": "AWS credentials",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ar-AE",
+   "voices": [
+    {
+     "name": "Hala",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Zayd",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "ar-AE"
+  },
+  {
+   "code": "arb",
+   "voices": [
+    {
+     "name": "Zeina",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Hala",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Zayd",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "ca-ES",
+   "voices": [
+    {
+     "name": "Arlet",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "ca-ES"
+  },
+  {
+   "code": "cmn-CN",
+   "voices": [
+    {
+     "name": "Zhiyu",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    }
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "cs-CZ",
+   "voices": [
+    {
+     "name": "Jitka",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "cs-CZ"
+  },
+  {
+   "code": "cy-GB",
+   "voices": [
+    {
+     "name": "Gwyneth",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "cy-GB"
+  },
+  {
+   "code": "da-DK",
+   "voices": [
+    {
+     "name": "Naja",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Mads",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Sofie",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "da-DK"
+  },
+  {
+   "code": "de-AT",
+   "voices": [
+    {
+     "name": "Hannah",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "de-AT"
+  },
+  {
+   "code": "de-CH",
+   "voices": [
+    {
+     "name": "Sabrina",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "de-DE",
+   "voices": [
+    {
+     "name": "Vicki",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Marlene",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Hans",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Daniel",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Lennart",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Tina",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "en-AU",
+   "voices": [
+    {
+     "name": "Russell",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "standard"
+     ]
+    },
+    {
+     "name": "Nicole",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Olivia",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Curtis",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en-GB",
+   "voices": [
+    {
+     "name": "Emma",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Brian",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Amy",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Arthur",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-GB-WLS",
+   "voices": [
+    {
+     "name": "Geraint",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-IE",
+   "voices": [
+    {
+     "name": "Niamh",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "en-IE"
+  },
+  {
+   "code": "en-IN",
+   "voices": [
+    {
+     "name": "Raveena",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Aditi",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Kajal",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Arjun",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Kiara",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "en-IN"
+  },
+  {
+   "code": "en-NZ",
+   "voices": [
+    {
+     "name": "Aria",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "en-NZ"
+  },
+  {
+   "code": "en-SG",
+   "voices": [
+    {
+     "name": "Jasmine",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "en-SG"
+  },
+  {
+   "code": "en-US",
+   "voices": [
+    {
+     "name": "Danielle",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "long-form",
+      "neural"
+     ]
+    },
+    {
+     "name": "Gregory",
+     "gender": "male",
+     "engines": [
+      "long-form",
+      "neural"
+     ]
+    },
+    {
+     "name": "Patrick",
+     "gender": "male",
+     "engines": [
+      "long-form"
+     ]
+    },
+    {
+     "name": "Joanna",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Ruth",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "long-form",
+      "neural"
+     ]
+    },
+    {
+     "name": "Kevin",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Salli",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Matthew",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Kimberly",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Kendra",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Justin",
+     "gender": "male",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Joey",
+     "gender": "male",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Ivy",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Stephen",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Kenneth",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Nate",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Tiffany",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "en-ZA",
+   "voices": [
+    {
+     "name": "Ayanda",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "en-ZA"
+  },
+  {
+   "code": "es-ES",
+   "voices": [
+    {
+     "name": "Alba",
+     "gender": "female",
+     "engines": [
+      "long-form"
+     ]
+    },
+    {
+     "name": "Raul",
+     "gender": "male",
+     "engines": [
+      "long-form"
+     ]
+    },
+    {
+     "name": "Lucia",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Enrique",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Conchita",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Sergio",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "es-ES"
+  },
+  {
+   "code": "es-MX",
+   "voices": [
+    {
+     "name": "Mia",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Andres",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "es-MX"
+  },
+  {
+   "code": "es-US",
+   "voices": [
+    {
+     "name": "Lupe",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Penelope",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Miguel",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Pedro",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Carlos",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "es-US"
+  },
+  {
+   "code": "fi-FI",
+   "voices": [
+    {
+     "name": "Suvi",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "fi-FI"
+  },
+  {
+   "code": "fr-BE",
+   "voices": [
+    {
+     "name": "Isabelle",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "fr-BE"
+  },
+  {
+   "code": "fr-CA",
+   "voices": [
+    {
+     "name": "Chantal",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Gabrielle",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Liam",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "fr-FR",
+   "voices": [
+    {
+     "name": "Mathieu",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Lea",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Celine",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "standard"
+     ]
+    },
+    {
+     "name": "Remi",
+     "gender": "male",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Ambre",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Florian",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "hi-IN",
+   "voices": [
+    {
+     "name": "Aditi",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Kajal",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    },
+    {
+     "name": "Arjun",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Kiara",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "hi-IN"
+  },
+  {
+   "code": "is-IS",
+   "voices": [
+    {
+     "name": "Karl",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Dora",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "is-IS"
+  },
+  {
+   "code": "it-IT",
+   "voices": [
+    {
+     "name": "Bianca",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Giorgio",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Carla",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Adriano",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Beatrice",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Lorenzo",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "it-IT"
+  },
+  {
+   "code": "ja-JP",
+   "voices": [
+    {
+     "name": "Kazuha",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Tomoko",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Takumi",
+     "gender": "male",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Mizuki",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "ja-JP"
+  },
+  {
+   "code": "ko-KR",
+   "voices": [
+    {
+     "name": "Jihye",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Seoyeon",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Hyunduk",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "ko-KR"
+  },
+  {
+   "code": "nb-NO",
+   "voices": [
+    {
+     "name": "Ida",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Liv",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "nb-NO"
+  },
+  {
+   "code": "nl-BE",
+   "voices": [
+    {
+     "name": "Lisa",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "nl-BE"
+  },
+  {
+   "code": "nl-NL",
+   "voices": [
+    {
+     "name": "Ruben",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Lotte",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Laura",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "nl-NL"
+  },
+  {
+   "code": "pl-PL",
+   "voices": [
+    {
+     "name": "Maja",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Jan",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Jacek",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Ewa",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "standard"
+     ]
+    },
+    {
+     "name": "Ola",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural"
+     ]
+    }
+   ],
+   "tag": "pl-PL"
+  },
+  {
+   "code": "pt-BR",
+   "voices": [
+    {
+     "name": "Vitoria",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Ricardo",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Camila",
+     "gender": "female",
+     "engines": [
+      "generative",
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Thiago",
+     "gender": "male",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Carolina",
+     "gender": "female",
+     "engines": [
+      "generative"
+     ]
+    },
+    {
+     "name": "Leo",
+     "gender": "male",
+     "engines": [
+      "generative"
+     ]
+    }
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pt-PT",
+   "voices": [
+    {
+     "name": "Ines",
+     "gender": "female",
+     "engines": [
+      "neural",
+      "standard"
+     ]
+    },
+    {
+     "name": "Cristiano",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "ro-RO",
+   "voices": [
+    {
+     "name": "Carmen",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "ro-RO"
+  },
+  {
+   "code": "ru-RU",
+   "voices": [
+    {
+     "name": "Tatyana",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    },
+    {
+     "name": "Maxim",
+     "gender": "male",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "ru-RU"
+  },
+  {
+   "code": "sv-SE",
+   "voices": [
+    {
+     "name": "Elin",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Astrid",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "sv-SE"
+  },
+  {
+   "code": "tr-TR",
+   "voices": [
+    {
+     "name": "Burcu",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    },
+    {
+     "name": "Filiz",
+     "gender": "female",
+     "engines": [
+      "standard"
+     ]
+    }
+   ],
+   "tag": "tr-TR"
+  },
+  {
+   "code": "yue-CN",
+   "voices": [
+    {
+     "name": "Hiujin",
+     "gender": "female",
+     "engines": [
+      "neural"
+     ]
+    }
+   ],
+   "tag": "yue-CN"
+  }
+ ]
+}

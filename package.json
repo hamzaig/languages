@@ -1,10 +1,70 @@
 {
   "name": "languages-details",
-  "version": "1.0.16",
-  "description": "This package provides detailed information about various languages, including locale codes, simple language codes, and support across popular translation services such as Google Translate, AWS Translate, Microsoft Translator, and others.",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "Language codes, names, native names, RTL/LTR, ISO 639, CLDR plural rules, and up-to-date language support for 39 translation, speech-to-text, text-to-speech, OCR and LLM services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). Tree-shakeable: the core is small; service data loads only when you import it.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./services/*": {
+      "import": { "types": "./dist/services/*.d.ts", "default": "./dist/services/*.js" },
+      "require": { "types": "./dist/services/*.d.cts", "default": "./dist/services/*.cjs" }
+    },
+    "./translation": {
+      "import": { "types": "./dist/translation.d.ts", "default": "./dist/translation.js" },
+      "require": { "types": "./dist/translation.d.cts", "default": "./dist/translation.cjs" }
+    },
+    "./stt": {
+      "import": { "types": "./dist/stt.d.ts", "default": "./dist/stt.js" },
+      "require": { "types": "./dist/stt.d.cts", "default": "./dist/stt.cjs" }
+    },
+    "./tts": {
+      "import": { "types": "./dist/tts.d.ts", "default": "./dist/tts.js" },
+      "require": { "types": "./dist/tts.d.cts", "default": "./dist/tts.cjs" }
+    },
+    "./ocr": {
+      "import": { "types": "./dist/ocr.d.ts", "default": "./dist/ocr.js" },
+      "require": { "types": "./dist/ocr.d.cts", "default": "./dist/ocr.cjs" }
+    },
+    "./llm": {
+      "import": { "types": "./dist/llm.d.ts", "default": "./dist/llm.js" },
+      "require": { "types": "./dist/llm.d.cts", "default": "./dist/llm.cjs" }
+    },
+    "./support": {
+      "import": { "types": "./dist/support.d.ts", "default": "./dist/support.js" },
+      "require": { "types": "./dist/support.d.cts", "default": "./dist/support.cjs" }
+    },
+    "./i18n": {
+      "import": { "types": "./dist/i18n.d.ts", "default": "./dist/i18n.js" },
+      "require": { "types": "./dist/i18n.d.cts", "default": "./dist/i18n.cjs" }
+    },
+    "./iso639-3": {
+      "import": { "types": "./dist/iso639-3.d.ts", "default": "./dist/iso639-3.js" },
+      "require": { "types": "./dist/iso639-3.d.cts", "default": "./dist/iso639-3.cjs" }
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "data/core.json",
+    "data/i18n.json",
+    "data/services"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "sync": "node scripts/sync.mjs; node scripts/build-data.mjs && node scripts/readme.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "repository": {
     "type": "git",
@@ -12,24 +72,29 @@
   },
   "keywords": [
     "languages",
-    "google translate",
-    "aws translate",
-    "microsoft translator",
     "language codes",
-    "locale codes",
-    "language details",
-    "language information",
-    "language support",
-    "language translation",
-    "language translator",
-    "language translator support",
-    "language translator details",
-    "language translator information",
-    "language translator support details",
-    "language translator support information"
+    "locale",
+    "bcp47",
+    "iso 639",
+    "iso639-3",
+    "rtl",
+    "native name",
+    "cldr",
+    "plural rules",
+    "i18n",
+    "google translate",
+    "deepl",
+    "azure translator",
+    "aws translate",
+    "speech to text",
+    "text to speech",
+    "tts voices",
+    "whisper",
+    "elevenlabs",
+    "ocr languages"
   ],
-  "author": "hamza ali khalid (CEO MoonSys LTD)",
-  "license": "ISC",
+  "author": "Hamza Ali Khalid (MoonSys LTD)",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/hamzaig/languages/issues"
   },

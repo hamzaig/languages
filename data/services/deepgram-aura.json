@@ -1,0 +1,509 @@
+{
+ "id": "deepgram-aura",
+ "name": "Deepgram Aura (Text-to-Speech)",
+ "provider": "Deepgram",
+ "category": "tts",
+ "docs": "https://developers.deepgram.com/docs/tts-models",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en-us",
+   "voices": [
+    {
+     "name": "aura-2-thalia-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-andromeda-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-helena-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-apollo-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-arcas-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-aries-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-asteria-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-athena-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-atlas-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-aurora-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-callista-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-cora-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-cordelia-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-delia-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-electra-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-harmonia-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-hera-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-hermes-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-iris-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-janus-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-juno-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-jupiter-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-luna-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-mars-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-minerva-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-neptune-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-odysseus-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-ophelia-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-orion-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-orpheus-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-phoebe-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-pluto-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-saturn-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-selene-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-vesta-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-zeus-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-asteria-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-luna-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-stella-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-hera-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-orion-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-arcas-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-perseus-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-orpheus-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-zeus-en",
+     "gender": "masculine"
+    }
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "en-ph",
+   "voices": [
+    {
+     "name": "aura-2-amalthea-en",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "en-PH"
+  },
+  {
+   "code": "en-gb",
+   "voices": [
+    {
+     "name": "aura-2-draco-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-pandora-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-athena-en",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-helios-en",
+     "gender": "masculine"
+    }
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-au",
+   "voices": [
+    {
+     "name": "aura-2-hyperion-en",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-theia-en",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "es-co",
+   "voices": [
+    {
+     "name": "aura-2-celeste-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-gloria-es",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "es-CO"
+  },
+  {
+   "code": "es-mx",
+   "voices": [
+    {
+     "name": "aura-2-estrella-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-sirio-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-javier-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-luciano-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-olivia-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-valerio-es",
+     "gender": "masculine"
+    }
+   ],
+   "tag": "es-MX"
+  },
+  {
+   "code": "es-es",
+   "voices": [
+    {
+     "name": "aura-2-nestor-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-carina-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-alvaro-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-diana-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-agustina-es",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-silvia-es",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "es-ES"
+  },
+  {
+   "code": "es-419",
+   "voices": [
+    {
+     "name": "aura-2-aquila-es",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-selena-es",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "es-419"
+  },
+  {
+   "code": "es-ar",
+   "voices": [
+    {
+     "name": "aura-2-antonia-es",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "es-AR"
+  },
+  {
+   "code": "nl-nl",
+   "voices": [
+    {
+     "name": "aura-2-rhea-nl",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-sander-nl",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-beatrix-nl",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-daphne-nl",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-cornelia-nl",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-hestia-nl",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-lars-nl",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-roman-nl",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-leda-nl",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "nl-NL"
+  },
+  {
+   "code": "fr-fr",
+   "voices": [
+    {
+     "name": "aura-2-agathe-fr",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-hector-fr",
+     "gender": "masculine"
+    }
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "de-de",
+   "voices": [
+    {
+     "name": "aura-2-julius-de",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-viktoria-de",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-elara-de",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-aurelia-de",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-lara-de",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-fabian-de",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-kara-de",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "it-it",
+   "voices": [
+    {
+     "name": "aura-2-livia-it",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-dionisio-it",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-melia-it",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-elio-it",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-flavio-it",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-maia-it",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-cinzia-it",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-cesare-it",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-demetra-it",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "it-IT"
+  },
+  {
+   "code": "ja-jp",
+   "voices": [
+    {
+     "name": "aura-2-fujin-ja",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-izanami-ja",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-uzume-ja",
+     "gender": "feminine"
+    },
+    {
+     "name": "aura-2-ebisu-ja",
+     "gender": "masculine"
+    },
+    {
+     "name": "aura-2-ama-ja",
+     "gender": "feminine"
+    }
+   ],
+   "tag": "ja-JP"
+  },
+  {
+   "code": "en-ie",
+   "voices": [
+    {
+     "name": "aura-angus-en",
+     "gender": "masculine"
+    }
+   ],
+   "tag": "en-IE"
+  }
+ ]
+}

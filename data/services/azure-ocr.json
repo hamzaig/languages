@@ -1,0 +1,1168 @@
+{
+ "id": "azure-ocr",
+ "name": "Azure AI Vision OCR (Read)",
+ "provider": "Microsoft",
+ "category": "ocr",
+ "docs": "https://learn.microsoft.com/en-us/azure/ai-services/computer-vision/language-support",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "ja",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "zh-Hans",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "ko",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "fr",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "pt",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "de",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "es",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "it",
+   "kinds": [
+    "handwritten",
+    "printed"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "af",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "kha",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kha"
+  },
+  {
+   "code": "sq",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sq"
+  },
+  {
+   "code": "quc",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "quc"
+  },
+  {
+   "code": "anp",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "anp"
+  },
+  {
+   "code": "ar",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "kfq",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kfq"
+  },
+  {
+   "code": "ast",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ast"
+  },
+  {
+   "code": "kpy",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kpy"
+  },
+  {
+   "code": "awa",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "awa"
+  },
+  {
+   "code": "kos",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kos"
+  },
+  {
+   "code": "az",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "kum",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kum"
+  },
+  {
+   "code": "bfy",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bfy"
+  },
+  {
+   "code": "ku-arab",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ku-Arab"
+  },
+  {
+   "code": "eu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "ku-latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ku-Latn"
+  },
+  {
+   "code": "be-cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "be-Cyrl"
+  },
+  {
+   "code": "kru",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kru"
+  },
+  {
+   "code": "be-latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "be-Latn"
+  },
+  {
+   "code": "ky",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ky"
+  },
+  {
+   "code": "bho",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bho"
+  },
+  {
+   "code": "lkt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lkt"
+  },
+  {
+   "code": "bi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bi"
+  },
+  {
+   "code": "la",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "la"
+  },
+  {
+   "code": "brx",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "brx"
+  },
+  {
+   "code": "lt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "bs",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "dsb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "dsb"
+  },
+  {
+   "code": "bra",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bra"
+  },
+  {
+   "code": "smj",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "smj"
+  },
+  {
+   "code": "br",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "br"
+  },
+  {
+   "code": "lb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "bg",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "bfz",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bfz"
+  },
+  {
+   "code": "bns",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bns"
+  },
+  {
+   "code": "ms",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "bua",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bua"
+  },
+  {
+   "code": "mt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "mt"
+  },
+  {
+   "code": "ca",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "kmj",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kmj"
+  },
+  {
+   "code": "ceb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ceb"
+  },
+  {
+   "code": "gv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gv"
+  },
+  {
+   "code": "rab",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "rab"
+  },
+  {
+   "code": "mi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "mi"
+  },
+  {
+   "code": "ch",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ch"
+  },
+  {
+   "code": "mr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "hne",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hne"
+  },
+  {
+   "code": "mn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "cnr-cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sr-Cyrl-ME"
+  },
+  {
+   "code": "zh-Hant",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "cnr-latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sr-Latn-ME"
+  },
+  {
+   "code": "kw",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kw"
+  },
+  {
+   "code": "nap",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "nap"
+  },
+  {
+   "code": "co",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "co"
+  },
+  {
+   "code": "ne",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "crh",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "crh"
+  },
+  {
+   "code": "niu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "niu"
+  },
+  {
+   "code": "hr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "nog",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "nog"
+  },
+  {
+   "code": "cs",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "sme",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "se"
+  },
+  {
+   "code": "da",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "no",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "prs",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fa-AF"
+  },
+  {
+   "code": "oc",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "dhi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "dhi"
+  },
+  {
+   "code": "os",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "os"
+  },
+  {
+   "code": "doi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "doi"
+  },
+  {
+   "code": "ps",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "nl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "fa",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "myv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "myv"
+  },
+  {
+   "code": "et",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "pa",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "fo",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fo"
+  },
+  {
+   "code": "ksh",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ksh"
+  },
+  {
+   "code": "fj",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fj"
+  },
+  {
+   "code": "ro",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "fil",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "rm",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "rm"
+  },
+  {
+   "code": "fi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "ru",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sck",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sck"
+  },
+  {
+   "code": "fur",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fur"
+  },
+  {
+   "code": "sm",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sm"
+  },
+  {
+   "code": "gag",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gag"
+  },
+  {
+   "code": "sa",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sa"
+  },
+  {
+   "code": "gl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "sat",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sat"
+  },
+  {
+   "code": "sco",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sco"
+  },
+  {
+   "code": "gil",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gil"
+  },
+  {
+   "code": "gd",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gd"
+  },
+  {
+   "code": "gon",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gon"
+  },
+  {
+   "code": "sr-latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sr-Latn"
+  },
+  {
+   "code": "kl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kl"
+  },
+  {
+   "code": "xsr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "xsr"
+  },
+  {
+   "code": "gvr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "gvr"
+  },
+  {
+   "code": "srx",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "srx"
+  },
+  {
+   "code": "ht",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ht"
+  },
+  {
+   "code": "sms",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sms"
+  },
+  {
+   "code": "hlb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hlb"
+  },
+  {
+   "code": "sk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "hni",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hni"
+  },
+  {
+   "code": "sl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "bgc",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "bgc"
+  },
+  {
+   "code": "so",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "so"
+  },
+  {
+   "code": "haw",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "haw"
+  },
+  {
+   "code": "sma",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sma"
+  },
+  {
+   "code": "hi",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "mww",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "mww"
+  },
+  {
+   "code": "sw",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "hoc",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hoc"
+  },
+  {
+   "code": "sv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "hu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "tg",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tg"
+  },
+  {
+   "code": "is",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "tt",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tt"
+  },
+  {
+   "code": "smn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "smn"
+  },
+  {
+   "code": "tet",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tet"
+  },
+  {
+   "code": "id",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "thf",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "thf"
+  },
+  {
+   "code": "ia",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ia"
+  },
+  {
+   "code": "to",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "to"
+  },
+  {
+   "code": "iu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "iu"
+  },
+  {
+   "code": "tr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "ga",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ga"
+  },
+  {
+   "code": "tk",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tk"
+  },
+  {
+   "code": "tyv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "tyv"
+  },
+  {
+   "code": "hsb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "hsb"
+  },
+  {
+   "code": "Jns",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "jns"
+  },
+  {
+   "code": "ur",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "jv",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "jv"
+  },
+  {
+   "code": "ug",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "ug"
+  },
+  {
+   "code": "kea",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kea"
+  },
+  {
+   "code": "uz-arab",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "uz-Arab"
+  },
+  {
+   "code": "kac",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kac"
+  },
+  {
+   "code": "uz-cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "uz-Cyrl"
+  },
+  {
+   "code": "xnr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "xnr"
+  },
+  {
+   "code": "uz",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "krc",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "krc"
+  },
+  {
+   "code": "vo",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "vo"
+  },
+  {
+   "code": "kaa-cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kaa-Cyrl"
+  },
+  {
+   "code": "wae",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "wae"
+  },
+  {
+   "code": "kaa",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kaa"
+  },
+  {
+   "code": "cy",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "csb",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "csb"
+  },
+  {
+   "code": "fy",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "fy"
+  },
+  {
+   "code": "kk-cyrl",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kk-Cyrl"
+  },
+  {
+   "code": "yua",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "yua"
+  },
+  {
+   "code": "kk-latn",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "kk-Latn"
+  },
+  {
+   "code": "za",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "za"
+  },
+  {
+   "code": "klr",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "klr"
+  },
+  {
+   "code": "zu",
+   "kinds": [
+    "printed"
+   ],
+   "tag": "zu"
+  }
+ ]
+}

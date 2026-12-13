@@ -1,0 +1,1563 @@
+{
+ "id": "azure-stt",
+ "name": "Azure AI Speech (Speech-to-Text)",
+ "provider": "Microsoft",
+ "category": "stt",
+ "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "af-ZA"
+  },
+  {
+   "code": "am-ET",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "am-ET"
+  },
+  {
+   "code": "ar-AE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-AE"
+  },
+  {
+   "code": "ar-BH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-BH"
+  },
+  {
+   "code": "ar-DZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-DZ"
+  },
+  {
+   "code": "ar-EG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-EG"
+  },
+  {
+   "code": "ar-IL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-IL"
+  },
+  {
+   "code": "ar-IQ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-IQ"
+  },
+  {
+   "code": "ar-JO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-JO"
+  },
+  {
+   "code": "ar-KW",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-KW"
+  },
+  {
+   "code": "ar-LB",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-LB"
+  },
+  {
+   "code": "ar-LY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-LY"
+  },
+  {
+   "code": "ar-MA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-MA"
+  },
+  {
+   "code": "ar-OM",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-OM"
+  },
+  {
+   "code": "ar-PS",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-PS"
+  },
+  {
+   "code": "ar-QA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-QA"
+  },
+  {
+   "code": "ar-SA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-SA"
+  },
+  {
+   "code": "ar-SY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-SY"
+  },
+  {
+   "code": "ar-TN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-TN"
+  },
+  {
+   "code": "ar-YE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ar-YE"
+  },
+  {
+   "code": "as-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "as-IN"
+  },
+  {
+   "code": "az-AZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "az-AZ"
+  },
+  {
+   "code": "bg-BG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "bg-BG"
+  },
+  {
+   "code": "bho-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "bho-IN"
+  },
+  {
+   "code": "bn-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "bn-IN"
+  },
+  {
+   "code": "bs-BA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "bs-BA"
+  },
+  {
+   "code": "ca-ES",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ca-ES"
+  },
+  {
+   "code": "cs-CZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "cs-CZ"
+  },
+  {
+   "code": "cy-GB",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "cy-GB"
+  },
+  {
+   "code": "da-DK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "da-DK"
+  },
+  {
+   "code": "de-AT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "de-AT"
+  },
+  {
+   "code": "de-CH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "de-DE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "el-GR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "el-GR"
+  },
+  {
+   "code": "en-AU",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en-CA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-CA"
+  },
+  {
+   "code": "en-GB",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-GH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-GH"
+  },
+  {
+   "code": "en-HK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-HK"
+  },
+  {
+   "code": "en-IE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-IE"
+  },
+  {
+   "code": "en-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-IN"
+  },
+  {
+   "code": "en-KE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-KE"
+  },
+  {
+   "code": "en-NG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-NG"
+  },
+  {
+   "code": "en-NZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-NZ"
+  },
+  {
+   "code": "en-PH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-PH"
+  },
+  {
+   "code": "en-SG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-SG"
+  },
+  {
+   "code": "en-TZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-TZ"
+  },
+  {
+   "code": "en-US",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "en-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "en-ZA"
+  },
+  {
+   "code": "es-AR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-AR"
+  },
+  {
+   "code": "es-BO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-BO"
+  },
+  {
+   "code": "es-CL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-CL"
+  },
+  {
+   "code": "es-CO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-CO"
+  },
+  {
+   "code": "es-CR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-CR"
+  },
+  {
+   "code": "es-CU",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-CU"
+  },
+  {
+   "code": "es-DO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-DO"
+  },
+  {
+   "code": "es-EC",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-EC"
+  },
+  {
+   "code": "es-ES",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-ES"
+  },
+  {
+   "code": "es-GQ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-GQ"
+  },
+  {
+   "code": "es-GT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-GT"
+  },
+  {
+   "code": "es-HN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-HN"
+  },
+  {
+   "code": "es-MX",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-MX"
+  },
+  {
+   "code": "es-NI",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-NI"
+  },
+  {
+   "code": "es-PA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-PA"
+  },
+  {
+   "code": "es-PE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-PE"
+  },
+  {
+   "code": "es-PR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-PR"
+  },
+  {
+   "code": "es-PY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-PY"
+  },
+  {
+   "code": "es-SV",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-SV"
+  },
+  {
+   "code": "es-US",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-US"
+  },
+  {
+   "code": "es-UY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-UY"
+  },
+  {
+   "code": "es-VE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "es-VE"
+  },
+  {
+   "code": "et-EE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "et-EE"
+  },
+  {
+   "code": "eu-ES",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "eu-ES"
+  },
+  {
+   "code": "fa-IR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fa-IR"
+  },
+  {
+   "code": "fi-FI",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fi-FI"
+  },
+  {
+   "code": "fil-PH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fil-PH"
+  },
+  {
+   "code": "fr-BE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fr-BE"
+  },
+  {
+   "code": "fr-CA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "fr-CH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fr-CH"
+  },
+  {
+   "code": "fr-FR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "ga-IE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ga-IE"
+  },
+  {
+   "code": "gl-ES",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "gl-ES"
+  },
+  {
+   "code": "gu-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "gu-IN"
+  },
+  {
+   "code": "he-IL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "he-IL"
+  },
+  {
+   "code": "hi-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "hi-IN"
+  },
+  {
+   "code": "hr-HR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "hr-HR"
+  },
+  {
+   "code": "hu-HU",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "hu-HU"
+  },
+  {
+   "code": "hy-AM",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "hy-AM"
+  },
+  {
+   "code": "id-ID",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "id-ID"
+  },
+  {
+   "code": "is-IS",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "is-IS"
+  },
+  {
+   "code": "it-CH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "it-CH"
+  },
+  {
+   "code": "it-IT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "it-IT"
+  },
+  {
+   "code": "ja-JP",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ja-JP"
+  },
+  {
+   "code": "jv-ID",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "jv-ID"
+  },
+  {
+   "code": "ka-GE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ka-GE"
+  },
+  {
+   "code": "kk-KZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "kk-KZ"
+  },
+  {
+   "code": "km-KH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "km-KH"
+  },
+  {
+   "code": "kn-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "kn-IN"
+  },
+  {
+   "code": "ko-KR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ko-KR"
+  },
+  {
+   "code": "lo-LA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "lo-LA"
+  },
+  {
+   "code": "lt-LT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "lt-LT"
+  },
+  {
+   "code": "lv-LV",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "lv-LV"
+  },
+  {
+   "code": "mk-MK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mk-MK"
+  },
+  {
+   "code": "ml-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ml-IN"
+  },
+  {
+   "code": "mn-MN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mn-MN"
+  },
+  {
+   "code": "mr-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mr-IN"
+  },
+  {
+   "code": "ms-MY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ms-MY"
+  },
+  {
+   "code": "mt-MT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mt-MT"
+  },
+  {
+   "code": "my-MM",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "my-MM"
+  },
+  {
+   "code": "nb-NO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "nb-NO"
+  },
+  {
+   "code": "ne-NP",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ne-NP"
+  },
+  {
+   "code": "nl-BE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "nl-BE"
+  },
+  {
+   "code": "nl-NL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "nl-NL"
+  },
+  {
+   "code": "or-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "or-IN"
+  },
+  {
+   "code": "pa-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "pa-IN"
+  },
+  {
+   "code": "pl-PL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "pl-PL"
+  },
+  {
+   "code": "ps-AF",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ps-AF"
+  },
+  {
+   "code": "pt-BR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pt-PT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "ro-RO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ro-RO"
+  },
+  {
+   "code": "ru-RU",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ru-RU"
+  },
+  {
+   "code": "si-LK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "si-LK"
+  },
+  {
+   "code": "sk-SK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sk-SK"
+  },
+  {
+   "code": "sl-SI",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sl-SI"
+  },
+  {
+   "code": "so-SO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "so-SO"
+  },
+  {
+   "code": "sq-AL",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sq-AL"
+  },
+  {
+   "code": "sr-ME",
+   "modes": [
+    "real-time",
+    "batch"
+   ],
+   "tag": "sr-ME"
+  },
+  {
+   "code": "sr-RS",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sr-RS"
+  },
+  {
+   "code": "sr-XK",
+   "modes": [
+    "real-time",
+    "batch"
+   ],
+   "tag": "sr-XK"
+  },
+  {
+   "code": "sv-SE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sv-SE"
+  },
+  {
+   "code": "sw-KE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sw-KE"
+  },
+  {
+   "code": "sw-TZ",
+   "modes": [
+    "real-time",
+    "batch"
+   ],
+   "tag": "sw-TZ"
+  },
+  {
+   "code": "ta-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ta-IN"
+  },
+  {
+   "code": "te-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "te-IN"
+  },
+  {
+   "code": "th-TH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "th-TH"
+  },
+  {
+   "code": "tr-TR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "tr-TR"
+  },
+  {
+   "code": "uk-UA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "uk-UA"
+  },
+  {
+   "code": "ur-IN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ur-IN"
+  },
+  {
+   "code": "uz-UZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "uz-UZ"
+  },
+  {
+   "code": "vi-VN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "vi-VN"
+  },
+  {
+   "code": "wuu-CN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "wuu-CN"
+  },
+  {
+   "code": "yue-CN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "yue-CN"
+  },
+  {
+   "code": "zh-CN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "zh-CN-shandong",
+   "modes": [
+    "real-time",
+    "batch"
+   ],
+   "tag": "zh-CN-shandong"
+  },
+  {
+   "code": "zh-CN-sichuan",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "zh-CN-sichuan"
+  },
+  {
+   "code": "zh-HK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "zh-HK"
+  },
+  {
+   "code": "zh-TW",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "zh-TW"
+  },
+  {
+   "code": "zu-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "zu-ZA"
+  },
+  {
+   "code": "ast-ES",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ast-ES"
+  },
+  {
+   "code": "be-BY",
+   "modes": [
+    "fast"
+   ],
+   "tag": "be-BY"
+  },
+  {
+   "code": "ceb-PH",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ceb-PH"
+  },
+  {
+   "code": "ckb-IQ",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ckb-IQ"
+  },
+  {
+   "code": "ff-SN",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ff-SN"
+  },
+  {
+   "code": "fj-FJ",
+   "modes": [
+    "fast"
+   ],
+   "tag": "fj-FJ"
+  },
+  {
+   "code": "ha-NG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ha-NG"
+  },
+  {
+   "code": "ht-HT",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ht-HT"
+  },
+  {
+   "code": "ig-NG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ig-NG"
+  },
+  {
+   "code": "kam-KE",
+   "modes": [
+    "fast"
+   ],
+   "tag": "kam-KE"
+  },
+  {
+   "code": "kea-CV",
+   "modes": [
+    "fast"
+   ],
+   "tag": "kea-CV"
+  },
+  {
+   "code": "lb-LU",
+   "modes": [
+    "fast"
+   ],
+   "tag": "lb-LU"
+  },
+  {
+   "code": "lg-UG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "lg-UG"
+  },
+  {
+   "code": "ln-CD",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ln-CD"
+  },
+  {
+   "code": "luo-KE",
+   "modes": [
+    "fast"
+   ],
+   "tag": "luo-KE"
+  },
+  {
+   "code": "mg-MG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "mg-MG"
+  },
+  {
+   "code": "mi-NZ",
+   "modes": [
+    "fast"
+   ],
+   "tag": "mi-NZ"
+  },
+  {
+   "code": "nso-ZA",
+   "modes": [
+    "fast"
+   ],
+   "tag": "nso-ZA"
+  },
+  {
+   "code": "ny-MW",
+   "modes": [
+    "fast"
+   ],
+   "tag": "ny-MW"
+  },
+  {
+   "code": "oc-FR",
+   "modes": [
+    "fast"
+   ],
+   "tag": "oc-FR"
+  },
+  {
+   "code": "om-ET",
+   "modes": [
+    "fast"
+   ],
+   "tag": "om-ET"
+  },
+  {
+   "code": "sd-PK",
+   "modes": [
+    "fast"
+   ],
+   "tag": "sd-PK"
+  },
+  {
+   "code": "sn-ZW",
+   "modes": [
+    "fast"
+   ],
+   "tag": "sn-ZW"
+  },
+  {
+   "code": "su-ID",
+   "modes": [
+    "fast"
+   ],
+   "tag": "su-ID"
+  },
+  {
+   "code": "tg-TJ",
+   "modes": [
+    "fast"
+   ],
+   "tag": "tg-TJ"
+  },
+  {
+   "code": "tk-TM",
+   "modes": [
+    "fast"
+   ],
+   "tag": "tk-TM"
+  },
+  {
+   "code": "tn-ZA",
+   "modes": [
+    "fast"
+   ],
+   "tag": "tn-ZA"
+  },
+  {
+   "code": "tpi-PG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "tpi-PG"
+  },
+  {
+   "code": "umb-AO",
+   "modes": [
+    "fast"
+   ],
+   "tag": "umb-AO"
+  },
+  {
+   "code": "wo-SN",
+   "modes": [
+    "fast"
+   ],
+   "tag": "wo-SN"
+  },
+  {
+   "code": "xh-ZA",
+   "modes": [
+    "fast"
+   ],
+   "tag": "xh-ZA"
+  },
+  {
+   "code": "yo-NG",
+   "modes": [
+    "fast"
+   ],
+   "tag": "yo-NG"
+  }
+ ]
+}

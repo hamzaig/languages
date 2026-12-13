@@ -1,0 +1,1053 @@
+{
+ "id": "deepl",
+ "name": "DeepL API",
+ "provider": "DeepL",
+ "category": "translation",
+ "docs": "https://developers.deepl.com/docs/getting-started/supported-languages",
+ "api": "https://developers.deepl.com/.well-known/search?q=supported%20languages%20list%20Arabic%20Bengali",
+ "method": "api",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "ACE",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ace"
+  },
+  {
+   "code": "AF",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "SQ",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "sq"
+  },
+  {
+   "code": "AR",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "AN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "an"
+  },
+  {
+   "code": "HY",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "hy"
+  },
+  {
+   "code": "AS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "as"
+  },
+  {
+   "code": "AY",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ay"
+  },
+  {
+   "code": "AZ",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "BA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ba"
+  },
+  {
+   "code": "EU",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "BE",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "BN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "BHO",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "bho"
+  },
+  {
+   "code": "BS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "BR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "br"
+  },
+  {
+   "code": "BG",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "MY",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "my"
+  },
+  {
+   "code": "YUE",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "yue"
+  },
+  {
+   "code": "CA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "CEB",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ceb"
+  },
+  {
+   "code": "ZH-HANS",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "ZH-HANT",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "ZH",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "zh"
+  },
+  {
+   "code": "HR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "CS",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "DA",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "PRS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "fa-AF"
+  },
+  {
+   "code": "NL",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "EN",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "EN-US",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "en-US"
+  },
+  {
+   "code": "EN-GB",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "en-GB"
+  },
+  {
+   "code": "EO",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "eo"
+  },
+  {
+   "code": "ET",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "FI",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "FR",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "FR-CA",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "fr-CA"
+  },
+  {
+   "code": "FR-FR",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "fr-FR"
+  },
+  {
+   "code": "GL",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "KA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "DE",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "DE-DE",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "de-DE"
+  },
+  {
+   "code": "DE-CH",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "de-CH"
+  },
+  {
+   "code": "EL",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "GN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "gn"
+  },
+  {
+   "code": "GU",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "HT",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ht"
+  },
+  {
+   "code": "HA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ha"
+  },
+  {
+   "code": "HE",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "HI",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "HU",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "IS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "IG",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ig"
+  },
+  {
+   "code": "ID",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "GA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ga"
+  },
+  {
+   "code": "IT",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "JA",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "JV",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "jv"
+  },
+  {
+   "code": "PAM",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "pam"
+  },
+  {
+   "code": "KK",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "kk"
+  },
+  {
+   "code": "GOM",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "kok"
+  },
+  {
+   "code": "KO",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "KMR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ku"
+  },
+  {
+   "code": "CKB",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ckb"
+  },
+  {
+   "code": "KY",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ky"
+  },
+  {
+   "code": "LA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "la"
+  },
+  {
+   "code": "LV",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "LN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ln"
+  },
+  {
+   "code": "LT",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "LMO",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "lmo"
+  },
+  {
+   "code": "LB",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "lb"
+  },
+  {
+   "code": "MK",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "MAI",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mai"
+  },
+  {
+   "code": "MG",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mg"
+  },
+  {
+   "code": "MS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "ML",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "MT",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mt"
+  },
+  {
+   "code": "MI",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mi"
+  },
+  {
+   "code": "MR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "MN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "NE",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "NB",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "nb"
+  },
+  {
+   "code": "OC",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "oc"
+  },
+  {
+   "code": "OM",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "om"
+  },
+  {
+   "code": "PAG",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "pag"
+  },
+  {
+   "code": "PS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "FA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "PL",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "PT-BR",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "pt-BR"
+  },
+  {
+   "code": "PT-PT",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "pt-PT"
+  },
+  {
+   "code": "PT",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "styleRules"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "PA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "QU",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "qu"
+  },
+  {
+   "code": "RO",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "RU",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "SA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "sa"
+  },
+  {
+   "code": "SR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "ST",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "st"
+  },
+  {
+   "code": "SCN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "scn"
+  },
+  {
+   "code": "SK",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "SL",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "ES",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "textImprovement",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "ES-ES",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "es-ES"
+  },
+  {
+   "code": "ES-419",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "targetOnly": true,
+   "tag": "es-419"
+  },
+  {
+   "code": "SU",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "su"
+  },
+  {
+   "code": "SW",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "SV",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "TL",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "TG",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "tg"
+  },
+  {
+   "code": "TA",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "TT",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "tt"
+  },
+  {
+   "code": "TE",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "TH",
+   "features": [
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "TS",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ts"
+  },
+  {
+   "code": "TN",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "tn"
+  },
+  {
+   "code": "TR",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "TK",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "tk"
+  },
+  {
+   "code": "UK",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "UR",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "UZ",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "VI",
+   "features": [
+    "glossaries",
+    "tagHandling",
+    "translationMemory",
+    "styleRules"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "CY",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "WO",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "wo"
+  },
+  {
+   "code": "XH",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "xh"
+  },
+  {
+   "code": "YI",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "yi"
+  },
+  {
+   "code": "ZU",
+   "features": [
+    "tagHandling"
+   ],
+   "tag": "zu"
+  }
+ ]
+}

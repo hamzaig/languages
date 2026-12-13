@@ -1,0 +1,1589 @@
+{
+ "id": "google-stt",
+ "name": "Google Cloud Speech-to-Text",
+ "provider": "Google",
+ "category": "stt",
+ "docs": "https://cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "af-ZA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "af-ZA"
+  },
+  {
+   "code": "sq-AL",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sq-AL"
+  },
+  {
+   "code": "am-ET",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "am-ET"
+  },
+  {
+   "code": "ar-EG",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-EG"
+  },
+  {
+   "code": "hy-AM",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "hy-AM"
+  },
+  {
+   "code": "rup-BG",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "rup-BG"
+  },
+  {
+   "code": "as-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "as-IN"
+  },
+  {
+   "code": "ast-ES",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ast-ES"
+  },
+  {
+   "code": "az-AZ",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "az-AZ"
+  },
+  {
+   "code": "eu-ES",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "eu-ES"
+  },
+  {
+   "code": "be-BY",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "be-BY"
+  },
+  {
+   "code": "bn-BD",
+   "models": [
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "bn-BD"
+  },
+  {
+   "code": "bn-IN",
+   "models": [
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "bn-IN"
+  },
+  {
+   "code": "bs-BA",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "bs-BA"
+  },
+  {
+   "code": "bg-BG",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "bg-BG"
+  },
+  {
+   "code": "my-MM",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "my-MM"
+  },
+  {
+   "code": "ca-ES",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ca-ES"
+  },
+  {
+   "code": "ceb-PH",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "ceb-PH"
+  },
+  {
+   "code": "ckb-IQ",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "ckb-IQ"
+  },
+  {
+   "code": "cmn-Hans-CN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "zh-Hans-CN"
+  },
+  {
+   "code": "yue-Hant-HK",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "yue-Hant-HK"
+  },
+  {
+   "code": "cmn-Hant-TW",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "zh-Hant-TW"
+  },
+  {
+   "code": "hr-HR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "hr-HR"
+  },
+  {
+   "code": "cs-CZ",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "cs-CZ"
+  },
+  {
+   "code": "da-DK",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "da-DK"
+  },
+  {
+   "code": "nl-NL",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "nl-NL"
+  },
+  {
+   "code": "en-AU",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-IN"
+  },
+  {
+   "code": "en-GB",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-US",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "medical_conversation",
+    "medical_dictation",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "et-EE",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "et-EE"
+  },
+  {
+   "code": "fil-PH",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "fil-PH"
+  },
+  {
+   "code": "fi-FI",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "fi-FI"
+  },
+  {
+   "code": "fr-CA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "fr-FR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "fr-FR"
+  },
+  {
+   "code": "ff-SN",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "ff-SN"
+  },
+  {
+   "code": "gl-ES",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "gl-ES"
+  },
+  {
+   "code": "lg-UG",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "lg-UG"
+  },
+  {
+   "code": "ka-GE",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ka-GE"
+  },
+  {
+   "code": "de-DE",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "el-GR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "el-GR"
+  },
+  {
+   "code": "gu-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "gu-IN"
+  },
+  {
+   "code": "ha-NG",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ha-NG"
+  },
+  {
+   "code": "iw-IL",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "he-IL"
+  },
+  {
+   "code": "hi-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "hi-IN"
+  },
+  {
+   "code": "hu-HU",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "hu-HU"
+  },
+  {
+   "code": "is-IS",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "is-IS"
+  },
+  {
+   "code": "ig-NG",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "ig-NG"
+  },
+  {
+   "code": "id-ID",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "id-ID"
+  },
+  {
+   "code": "ga-IE",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "ga-IE"
+  },
+  {
+   "code": "it-IT",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "it-IT"
+  },
+  {
+   "code": "ja-JP",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "ja-JP"
+  },
+  {
+   "code": "jv-ID",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "jv-ID"
+  },
+  {
+   "code": "kea-CV",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "kea-CV"
+  },
+  {
+   "code": "kam-KE",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "kam-KE"
+  },
+  {
+   "code": "kn-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "kn-IN"
+  },
+  {
+   "code": "kk-KZ",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "kk-KZ"
+  },
+  {
+   "code": "km-KH",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "km-KH"
+  },
+  {
+   "code": "ko-KR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "ko-KR"
+  },
+  {
+   "code": "ky-KG",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ky-KG"
+  },
+  {
+   "code": "lo-LA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "lo-LA"
+  },
+  {
+   "code": "lv-LV",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "lv-LV"
+  },
+  {
+   "code": "ln-CD",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "ln-CD"
+  },
+  {
+   "code": "lt-LT",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "lt-LT"
+  },
+  {
+   "code": "luo-KE",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "luo-KE"
+  },
+  {
+   "code": "lb-LU",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "lb-LU"
+  },
+  {
+   "code": "mk-MK",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "mk-MK"
+  },
+  {
+   "code": "ms-MY",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ms-MY"
+  },
+  {
+   "code": "ml-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ml-IN"
+  },
+  {
+   "code": "mt-MT",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "mt-MT"
+  },
+  {
+   "code": "mi-NZ",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "mi-NZ"
+  },
+  {
+   "code": "mr-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "mr-IN"
+  },
+  {
+   "code": "mn-MN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "mn-MN"
+  },
+  {
+   "code": "ne-NP",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ne-NP"
+  },
+  {
+   "code": "no-NO",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "no-NO"
+  },
+  {
+   "code": "ny-MW",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "ny-MW"
+  },
+  {
+   "code": "oc-FR",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "oc-FR"
+  },
+  {
+   "code": "or-IN",
+   "models": [
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "or-IN"
+  },
+  {
+   "code": "om-ET",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "om-ET"
+  },
+  {
+   "code": "ps-AF",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "ps-AF"
+  },
+  {
+   "code": "fa-IR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "fa-IR"
+  },
+  {
+   "code": "pl-PL",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "pl-PL"
+  },
+  {
+   "code": "pt-BR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pt-PT",
+   "models": [
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "pa-Guru-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "pa-Guru-IN"
+  },
+  {
+   "code": "ro-RO",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ro-RO"
+  },
+  {
+   "code": "ru-RU",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ru-RU"
+  },
+  {
+   "code": "nso-ZA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "nso-ZA"
+  },
+  {
+   "code": "sr-RS",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sr-RS"
+  },
+  {
+   "code": "sn-ZW",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "sn-ZW"
+  },
+  {
+   "code": "sd-IN",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "sd-IN"
+  },
+  {
+   "code": "si-LK",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "si-LK"
+  },
+  {
+   "code": "sk-SK",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sk-SK"
+  },
+  {
+   "code": "sl-SI",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sl-SI"
+  },
+  {
+   "code": "so-SO",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "so-SO"
+  },
+  {
+   "code": "es-419",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "es-419"
+  },
+  {
+   "code": "es-ES",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-ES"
+  },
+  {
+   "code": "es-US",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_telephony",
+    "chirp_3",
+    "long",
+    "short",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-US"
+  },
+  {
+   "code": "su-ID",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "su-ID"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "sw-KE",
+   "models": [
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "sw-KE"
+  },
+  {
+   "code": "sv-SE",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "sv-SE"
+  },
+  {
+   "code": "tg-TJ",
+   "models": [
+    "chirp",
+    "chirp_2"
+   ],
+   "tag": "tg-TJ"
+  },
+  {
+   "code": "ta-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ta-IN"
+  },
+  {
+   "code": "te-IN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "te-IN"
+  },
+  {
+   "code": "th-TH",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "th-TH"
+  },
+  {
+   "code": "tr-TR",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "tr-TR"
+  },
+  {
+   "code": "uk-UA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "uk-UA"
+  },
+  {
+   "code": "umb-AO",
+   "models": [
+    "chirp_2"
+   ],
+   "tag": "umb-AO"
+  },
+  {
+   "code": "ur-PK",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "ur-PK"
+  },
+  {
+   "code": "uz-UZ",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "uz-UZ"
+  },
+  {
+   "code": "vi-VN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "vi-VN"
+  },
+  {
+   "code": "cy-GB",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "cy-GB"
+  },
+  {
+   "code": "wo-SN",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "wo-SN"
+  },
+  {
+   "code": "xh-ZA",
+   "models": [
+    "chirp_2",
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "xh-ZA"
+  },
+  {
+   "code": "yo-NG",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "yo-NG"
+  },
+  {
+   "code": "zu-ZA",
+   "models": [
+    "chirp",
+    "chirp_2",
+    "chirp_3"
+   ],
+   "tag": "zu-ZA"
+  },
+  {
+   "code": "ar-DZ",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-DZ"
+  },
+  {
+   "code": "ar-BH",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-BH"
+  },
+  {
+   "code": "ar-IQ",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-IQ"
+  },
+  {
+   "code": "ar-IL",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-IL"
+  },
+  {
+   "code": "ar-JO",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-JO"
+  },
+  {
+   "code": "ar-KW",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-KW"
+  },
+  {
+   "code": "ar-LB",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-LB"
+  },
+  {
+   "code": "ar-MR",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-MR"
+  },
+  {
+   "code": "ar-MA",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-MA"
+  },
+  {
+   "code": "ar-OM",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-OM"
+  },
+  {
+   "code": "ar-XA",
+   "models": [
+    "chirp_3"
+   ],
+   "tag": "ar-XA"
+  },
+  {
+   "code": "ar-QA",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-QA"
+  },
+  {
+   "code": "ar-SA",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-SA"
+  },
+  {
+   "code": "ar-PS",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-PS"
+  },
+  {
+   "code": "ar-SY",
+   "models": [
+    "chirp_3"
+   ],
+   "tag": "ar-SY"
+  },
+  {
+   "code": "ar-TN",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-TN"
+  },
+  {
+   "code": "ar-AE",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-AE"
+  },
+  {
+   "code": "ar-YE",
+   "models": [
+    "chirp_3",
+    "long",
+    "short"
+   ],
+   "tag": "ar-YE"
+  },
+  {
+   "code": "nl-BE",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "nl-BE"
+  },
+  {
+   "code": "en-HK",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-HK"
+  },
+  {
+   "code": "en-IE",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-IE"
+  },
+  {
+   "code": "en-NZ",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-NZ"
+  },
+  {
+   "code": "en-PK",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-PK"
+  },
+  {
+   "code": "en-PH",
+   "models": [
+    "chirp_3"
+   ],
+   "tag": "en-PH"
+  },
+  {
+   "code": "en-SG",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "en-SG"
+  },
+  {
+   "code": "fr-BE",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "fr-BE"
+  },
+  {
+   "code": "fr-CH",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "fr-CH"
+  },
+  {
+   "code": "de-AT",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "de-AT"
+  },
+  {
+   "code": "de-CH",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "it-CH",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "it-CH"
+  },
+  {
+   "code": "rw-RW",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "rw-RW"
+  },
+  {
+   "code": "st-ZA",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "st-ZA"
+  },
+  {
+   "code": "es-AR",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-AR"
+  },
+  {
+   "code": "es-BO",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-BO"
+  },
+  {
+   "code": "es-CL",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-CL"
+  },
+  {
+   "code": "es-CO",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-CO"
+  },
+  {
+   "code": "es-CR",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-CR"
+  },
+  {
+   "code": "es-DO",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-DO"
+  },
+  {
+   "code": "es-EC",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-EC"
+  },
+  {
+   "code": "es-SV",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-SV"
+  },
+  {
+   "code": "es-GT",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-GT"
+  },
+  {
+   "code": "es-HN",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-HN"
+  },
+  {
+   "code": "es-MX",
+   "models": [
+    "chirp_3",
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-MX"
+  },
+  {
+   "code": "es-NI",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-NI"
+  },
+  {
+   "code": "es-PA",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-PA"
+  },
+  {
+   "code": "es-PE",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-PE"
+  },
+  {
+   "code": "es-PR",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-PR"
+  },
+  {
+   "code": "es-UY",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-UY"
+  },
+  {
+   "code": "es-VE",
+   "models": [
+    "telephony",
+    "telephony_short"
+   ],
+   "tag": "es-VE"
+  },
+  {
+   "code": "ss-Latn-ZA",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "ss-Latn-ZA"
+  },
+  {
+   "code": "ts-ZA",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "ts-ZA"
+  },
+  {
+   "code": "tn-Latn-ZA",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "tn-Latn-ZA"
+  },
+  {
+   "code": "ve-ZA",
+   "models": [
+    "long",
+    "short"
+   ],
+   "tag": "ve-ZA"
+  }
+ ]
+}

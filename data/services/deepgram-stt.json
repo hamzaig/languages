@@ -1,0 +1,1263 @@
+{
+ "id": "deepgram-stt",
+ "name": "Deepgram Speech-to-Text",
+ "provider": "Deepgram",
+ "category": "stt",
+ "docs": "https://developers.deepgram.com/docs/models-languages-overview",
+ "method": "docs",
+ "updatedAt": "2026-12-13",
+ "languages": [
+  {
+   "code": "en",
+   "models": [
+    "flux-general-en",
+    "flux-general-multi",
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova-2-meeting",
+    "nova-2-phonecall",
+    "nova-2-finance",
+    "nova-2-conversationalai",
+    "nova-2-voicemail",
+    "nova-2-video",
+    "nova-2-medical",
+    "nova-2-drivethru",
+    "nova-2-automotive",
+    "nova-2-atc",
+    "nova",
+    "nova-phonecall",
+    "nova-medical",
+    "enhanced",
+    "enhanced-meeting",
+    "enhanced-phonecall",
+    "enhanced-finance",
+    "base",
+    "base-meeting",
+    "base-phonecall",
+    "base-finance",
+    "base-conversationalai",
+    "base-voicemail",
+    "base-video"
+   ],
+   "tag": "en"
+  },
+  {
+   "code": "es",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "nova",
+    "enhanced",
+    "base"
+   ],
+   "tag": "es"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "de",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "it",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "af",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "be",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "zh-HK",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "zh-HK"
+  },
+  {
+   "code": "zh",
+   "models": [
+    "nova-3",
+    "base"
+   ],
+   "tag": "zh"
+  },
+  {
+   "code": "zh-CN",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "zh-Hans",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "zh-Hans"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "en-US",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova-2-meeting",
+    "nova-2-phonecall",
+    "nova-2-finance",
+    "nova-2-conversationalai",
+    "nova-2-voicemail",
+    "nova-2-video",
+    "nova-2-medical",
+    "nova-2-drivethru",
+    "nova-2-automotive",
+    "nova-2-atc",
+    "nova",
+    "nova-phonecall",
+    "nova-medical",
+    "enhanced",
+    "enhanced-meeting",
+    "enhanced-phonecall",
+    "enhanced-finance",
+    "base",
+    "base-meeting",
+    "base-phonecall",
+    "base-finance",
+    "base-conversationalai",
+    "base-voicemail",
+    "base-video"
+   ],
+   "tag": "en-US"
+  },
+  {
+   "code": "en-GB",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova"
+   ],
+   "tag": "en-GB"
+  },
+  {
+   "code": "en-AU",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova"
+   ],
+   "tag": "en-AU"
+  },
+  {
+   "code": "en-NZ",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova"
+   ],
+   "tag": "en-NZ"
+  },
+  {
+   "code": "en-IN",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma",
+    "nova-2",
+    "nova"
+   ],
+   "tag": "en-IN"
+  },
+  {
+   "code": "en-CA",
+   "models": [
+    "nova-3",
+    "nova-3-medical",
+    "nova-3-pharma"
+   ],
+   "tag": "en-CA"
+  },
+  {
+   "code": "et",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "nl-BE",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "nl-BE"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "el",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "he",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "id",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "no",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sl"
+  },
+  {
+   "code": "sv",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "sv"
+  },
+  {
+   "code": "tl",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "fil"
+  },
+  {
+   "code": "ta",
+   "models": [
+    "nova-3",
+    "enhanced"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "te"
+  },
+  {
+   "code": "th",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "th"
+  },
+  {
+   "code": "tr",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "vi"
+  },
+  {
+   "code": "xh",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "xh"
+  },
+  {
+   "code": "zu",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "zu"
+  },
+  {
+   "code": "ab",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ab"
+  },
+  {
+   "code": "ady",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ady"
+  },
+  {
+   "code": "af-ZA",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "af-ZA"
+  },
+  {
+   "code": "ak",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ak"
+  },
+  {
+   "code": "sq",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sq"
+  },
+  {
+   "code": "am",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "am"
+  },
+  {
+   "code": "ar-AE",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-AE"
+  },
+  {
+   "code": "ar-SA",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-SA"
+  },
+  {
+   "code": "ar-QA",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-QA"
+  },
+  {
+   "code": "ar-KW",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-KW"
+  },
+  {
+   "code": "ar-SY",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-SY"
+  },
+  {
+   "code": "ar-LB",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-LB"
+  },
+  {
+   "code": "ar-PS",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-PS"
+  },
+  {
+   "code": "ar-JO",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-JO"
+  },
+  {
+   "code": "ar-EG",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-EG"
+  },
+  {
+   "code": "ar-SD",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-SD"
+  },
+  {
+   "code": "ar-TD",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-TD"
+  },
+  {
+   "code": "ar-MA",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-MA"
+  },
+  {
+   "code": "ar-DZ",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-DZ"
+  },
+  {
+   "code": "ar-TN",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-TN"
+  },
+  {
+   "code": "ar-IQ",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-IQ"
+  },
+  {
+   "code": "ar-IR",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ar-IR"
+  },
+  {
+   "code": "hy",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "hy"
+  },
+  {
+   "code": "as",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "as"
+  },
+  {
+   "code": "as-IN",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "as-IN"
+  },
+  {
+   "code": "az",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "az"
+  },
+  {
+   "code": "eu",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "eu"
+  },
+  {
+   "code": "brx",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "brx"
+  },
+  {
+   "code": "ckb",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ckb"
+  },
+  {
+   "code": "zh-TW",
+   "models": [
+    "nova-3",
+    "base"
+   ],
+   "tag": "zh-TW"
+  },
+  {
+   "code": "zh-Hant",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "zh-Hant"
+  },
+  {
+   "code": "cs-CZ",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "cs-CZ"
+  },
+  {
+   "code": "da-DK",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "da-DK"
+  },
+  {
+   "code": "dv",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "dv"
+  },
+  {
+   "code": "mhr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "chm"
+  },
+  {
+   "code": "fr-CA",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "fr-CA"
+  },
+  {
+   "code": "ka",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ka"
+  },
+  {
+   "code": "ka-GE",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ka-GE"
+  },
+  {
+   "code": "de-DE",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "de-DE"
+  },
+  {
+   "code": "de-AT",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "de-AT"
+  },
+  {
+   "code": "de-CH",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "de-CH"
+  },
+  {
+   "code": "gu-IN",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "gu-IN"
+  },
+  {
+   "code": "ha",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ha"
+  },
+  {
+   "code": "is",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "is"
+  },
+  {
+   "code": "is-IS",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "is-IS"
+  },
+  {
+   "code": "kbd",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kbd"
+  },
+  {
+   "code": "kab",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kab"
+  },
+  {
+   "code": "kln",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kln"
+  },
+  {
+   "code": "ks",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ks"
+  },
+  {
+   "code": "kk",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kk"
+  },
+  {
+   "code": "kk-KZ",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kk-KZ"
+  },
+  {
+   "code": "rw",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "rw"
+  },
+  {
+   "code": "kok",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "kok"
+  },
+  {
+   "code": "ko-KR",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ko-KR"
+  },
+  {
+   "code": "ky",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ky"
+  },
+  {
+   "code": "lg",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "lg"
+  },
+  {
+   "code": "luo",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "luo"
+  },
+  {
+   "code": "ml",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ml"
+  },
+  {
+   "code": "mn",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "mn"
+  },
+  {
+   "code": "ne",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ne"
+  },
+  {
+   "code": "kmr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ku"
+  },
+  {
+   "code": "or",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "or"
+  },
+  {
+   "code": "ps",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ps"
+  },
+  {
+   "code": "ps-AF",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ps-AF"
+  },
+  {
+   "code": "pt-BR",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pt-BR"
+  },
+  {
+   "code": "pt-PT",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pt-PT"
+  },
+  {
+   "code": "pa",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "pa"
+  },
+  {
+   "code": "pa-IN",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "pa-IN"
+  },
+  {
+   "code": "sat",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sat"
+  },
+  {
+   "code": "sd",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sd"
+  },
+  {
+   "code": "si",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "si"
+  },
+  {
+   "code": "nr",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "nr"
+  },
+  {
+   "code": "es-419",
+   "models": [
+    "nova-3",
+    "nova-2",
+    "nova",
+    "enhanced",
+    "base"
+   ],
+   "tag": "es-419"
+  },
+  {
+   "code": "sw",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "sw"
+  },
+  {
+   "code": "sv-SE",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "sv-SE"
+  },
+  {
+   "code": "dav",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "dav"
+  },
+  {
+   "code": "th-TH",
+   "models": [
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "th-TH"
+  },
+  {
+   "code": "tn",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "tn"
+  },
+  {
+   "code": "tr-TR",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "tr-TR"
+  },
+  {
+   "code": "ur",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ur"
+  },
+  {
+   "code": "ug",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ug"
+  },
+  {
+   "code": "uz",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "uz"
+  },
+  {
+   "code": "uz-UZ",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "uz-UZ"
+  },
+  {
+   "code": "ve",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "ve"
+  },
+  {
+   "code": "cy",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "cy"
+  },
+  {
+   "code": "fy",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "fy"
+  },
+  {
+   "code": "yo",
+   "models": [
+    "nova-3"
+   ],
+   "tag": "yo"
+  },
+  {
+   "code": "en-IE",
+   "models": [
+    "nova-3-medical",
+    "nova-3-pharma"
+   ],
+   "tag": "en-IE"
+  },
+  {
+   "code": "es-LATAM",
+   "models": [
+    "enhanced",
+    "base"
+   ],
+   "tag": "es-419"
+  },
+  {
+   "code": "taq",
+   "models": [
+    "enhanced",
+    "base"
+   ],
+   "tag": "taq"
+  },
+  {
+   "code": "hi-Latn",
+   "models": [
+    "base"
+   ],
+   "tag": "hi-Latn"
+  }
+ ]
+}
