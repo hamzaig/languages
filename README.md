@@ -1,5 +1,8 @@
 # Language Details Package
 
+> **v2 is out:** a much smaller core for frontends, up-to-date language lists for 39 translation, speech and OCR services, ESM + TypeScript.
+> See the [v2 README and migration guide](https://github.com/hamzaig/languages/tree/v2#migrating-from-v1). v1 keeps working and does not need any change.
+
 Created By [Chat GPT Translator](https://www.gpttranslator.co)
 
 **Language Details** is a comprehensive npm package that offers detailed information about various languages. It includes locale codes, simple language codes, and indicates whether these languages are supported by popular translation and speech services like Google Translate, AWS Translate, Microsoft Translator, and more.
@@ -10,10 +13,10 @@ Install the package using your preferred package manager:
 
 ```bash
 # Using npm
-npm install language-details
+npm install languages-details
 
 # Using yarn
-yarn add language-details
+yarn add languages-details
 ```
 
 ## Features
@@ -32,7 +35,7 @@ Below are examples showcasing the main functionalities of the package:
 ### Example 1: Check if a Language Code is Valid
 
 ```javascript
-const languageDetails = require("language-details");
+const languageDetails = require("languages-details");
 
 // Validate language code
 const isValid = languageDetails.isValid("af");
@@ -43,15 +46,13 @@ console.log(isValid); // Output: Afrikaans (af) is a valid language code.
 
 This function supports both exact and base language code matching. For instance, if a specific regional code is not available, it will fall back to the base language.
 
-````javascript
+```javascript
 const languageNameExact = languageDetails.getLanguageName("af");
 console.log(languageNameExact); // Output: Afrikaans
 
 const languageNameRegional = languageDetails.getLanguageName("es-419");
 console.log(languageNameRegional); // Output: Spanish
-
-
-This example demonstrates both exact code matching (`"af" -> Afrikaans`) and base code matching (`"es-419" -> Spanish`), showcasing the enhanced functionality of your `getLanguageName` function. Let me know if this aligns with your requirements!
+```
 
 
 ### Example 3: Check Translation and Speech Service Availability
@@ -77,7 +78,7 @@ console.log(translationAvailability);
     awsPolly: false,
   },
 ];
-````
+```
 
 ### Example 4: Check Translation and Speech Service Availability using Locale
 
@@ -104,14 +105,14 @@ console.log(translationAvailability);
 ];
 ```
 
-### Example 4: Retrieve Writing Style of a Language
+### Example 5: Retrieve Writing Style of a Language
 
 ```javascript
 const writingStyle = languageDetails.getLanguageWritingStyle("ar");
 console.log(writingStyle); // Output: RTL
 ```
 
-### Example 5: Get All Languages
+### Example 6: Get All Languages
 
 ```javascript
 const allLanguages = languageDetails.getAllLanguages();
@@ -196,8 +197,8 @@ npm test
 
 ## Contributing
 
-We welcome contributions! If you'd like to help improve this package, feel free to submit issues or pull requests via our [GitHub repository](#). Please ensure all code contributions are accompanied by relevant unit tests.
+We welcome contributions! If you'd like to help improve this package, feel free to submit issues or pull requests via our [GitHub repository](https://github.com/hamzaig/languages). Please ensure all code contributions are accompanied by relevant unit tests.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
+This project is licensed under the ISC License (see `package.json`).
