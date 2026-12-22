@@ -78,3 +78,19 @@ test("CommonJS build matches ESM", () => {
   assert.equal(C.getLanguageName("ur"), "Urdu");
   assert.equal(C.isValid("xyz"), false);
 });
+
+test("parseAcceptLanguage", () => {
+  assert.deepEqual(L.parseAcceptLanguage("en;q=0.5, ur-PK, *;q=0.1, fr;q=0"), ["ur-PK", "en"]);
+  assert.deepEqual(L.parseAcceptLanguage(undefined), []);
+});
+
+test("matchLanguage", () => {
+  assert.equal(L.matchLanguage("ur-PK,en;q=0.8", ["en", "ur"]), "ur");
+  assert.equal(L.matchLanguage("en;q=0.2,de;q=0.9", ["en", "de"]), "de");
+  assert.equal(L.matchLanguage(["fr-CA", "en"], ["en_US", "fr_FR"]), "fr_FR");
+  assert.equal(L.matchLanguage("pt-BR", ["pt-PT", "pt-BR"]), "pt-BR");
+  assert.equal(L.matchLanguage("zh-TW", ["zh-CN"]), null);
+  assert.equal(L.matchLanguage("zh-HK", ["zh-Hans", "zh-Hant"]), "zh-Hant");
+  assert.equal(L.matchLanguage("ja", ["en"], "en"), "en");
+  assert.equal(L.matchLanguage(null, ["en"], "en"), "en");
+});

@@ -1,6 +1,6 @@
 {
   "name": "languages-details",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Language codes, names, native names, RTL/LTR, ISO 639, CLDR plural rules, and up-to-date language support for 39 translation, speech-to-text, text-to-speech, OCR and LLM services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). Tree-shakeable: the core is small; service data loads only when you import it.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -50,8 +50,14 @@
     "./data/*": "./data/*",
     "./package.json": "./package.json"
   },
+  "bin": {
+    "languages-details": "bin/cli.js"
+  },
   "sideEffects": false,
   "files": [
+    "bin",
+    "NOTICE",
+    "CHANGELOG.md",
     "dist",
     "data/core.json",
     "data/i18n.json",
@@ -60,6 +66,7 @@
   "scripts": {
     "sync": "node scripts/sync.mjs; node scripts/build-data.mjs && node scripts/readme.mjs",
     "build": "node scripts/build.mjs",
+    "site": "node scripts/build.mjs && node scripts/site.mjs",
     "test": "node scripts/build.mjs && node --test",
     "prepublishOnly": "npm test"
   },
@@ -72,10 +79,16 @@
   },
   "keywords": [
     "languages",
-    "language codes",
+    "language",
+    "language-codes",
+    "language-names",
     "locale",
     "bcp47",
-    "iso 639",
+    "iso-639",
+    "iso-639-1",
+    "accept-language",
+    "language-matcher",
+    "cli",
     "iso639-3",
     "rtl",
     "native name",
@@ -98,5 +111,5 @@
   "bugs": {
     "url": "https://github.com/hamzaig/languages/issues"
   },
-  "homepage": "https://github.com/hamzaig/languages#readme"
+  "homepage": "https://hamzaig.github.io/languages/"
 }

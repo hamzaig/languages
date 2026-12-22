@@ -3,3 +3,4 @@ dist/
 data/iso639-3.raw.json
 *.tgz
 .DS_Store
+_site/

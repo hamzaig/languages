@@ -5,7 +5,7 @@
  "category": "stt",
  "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-22",
  "languages": [
   {
    "code": "af-ZA",
@@ -197,6 +197,15 @@
    "tag": "as-IN"
   },
   {
+   "code": "ast-ES",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ast-ES"
+  },
+  {
    "code": "az-AZ",
    "modes": [
     "real-time",
@@ -204,6 +213,15 @@
     "fast"
    ],
    "tag": "az-AZ"
+  },
+  {
+   "code": "be-BY",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "be-BY"
   },
   {
    "code": "bg-BG",
@@ -249,6 +267,24 @@
     "fast"
    ],
    "tag": "ca-ES"
+  },
+  {
+   "code": "ceb-PH",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ceb-PH"
+  },
+  {
+   "code": "ckb-IQ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ckb-IQ"
   },
   {
    "code": "cs-CZ",
@@ -674,6 +710,15 @@
    "tag": "fa-IR"
   },
   {
+   "code": "ff-SN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ff-SN"
+  },
+  {
    "code": "fi-FI",
    "modes": [
     "real-time",
@@ -690,6 +735,15 @@
     "fast"
    ],
    "tag": "fil-PH"
+  },
+  {
+   "code": "fj-FJ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "fj-FJ"
   },
   {
    "code": "fr-BE",
@@ -755,6 +809,15 @@
    "tag": "gu-IN"
   },
   {
+   "code": "ha-NG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ha-NG"
+  },
+  {
    "code": "he-IL",
    "modes": [
     "real-time",
@@ -782,6 +845,15 @@
    "tag": "hr-HR"
   },
   {
+   "code": "ht-HT",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ht-HT"
+  },
+  {
    "code": "hu-HU",
    "modes": [
     "real-time",
@@ -807,6 +879,15 @@
     "fast"
    ],
    "tag": "id-ID"
+  },
+  {
+   "code": "ig-NG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ig-NG"
   },
   {
    "code": "is-IS",
@@ -863,6 +944,24 @@
    "tag": "ka-GE"
   },
   {
+   "code": "kam-KE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "kam-KE"
+  },
+  {
+   "code": "kea-CV",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "kea-CV"
+  },
+  {
    "code": "kk-KZ",
    "modes": [
     "real-time",
@@ -899,6 +998,33 @@
    "tag": "ko-KR"
   },
   {
+   "code": "lb-LU",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "lb-LU"
+  },
+  {
+   "code": "lg-UG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "lg-UG"
+  },
+  {
+   "code": "ln-CD",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ln-CD"
+  },
+  {
    "code": "lo-LA",
    "modes": [
     "real-time",
@@ -917,6 +1043,15 @@
    "tag": "lt-LT"
   },
   {
+   "code": "luo-KE",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "luo-KE"
+  },
+  {
    "code": "lv-LV",
    "modes": [
     "real-time",
@@ -924,6 +1059,24 @@
     "fast"
    ],
    "tag": "lv-LV"
+  },
+  {
+   "code": "mg-MG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mg-MG"
+  },
+  {
+   "code": "mi-NZ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "mi-NZ"
   },
   {
    "code": "mk-MK",
@@ -1025,6 +1178,42 @@
    "tag": "nl-NL"
   },
   {
+   "code": "nso-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "nso-ZA"
+  },
+  {
+   "code": "ny-MW",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "ny-MW"
+  },
+  {
+   "code": "oc-FR",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "oc-FR"
+  },
+  {
+   "code": "om-ET",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "om-ET"
+  },
+  {
    "code": "or-IN",
    "modes": [
     "real-time",
@@ -1097,6 +1286,15 @@
    "tag": "ru-RU"
   },
   {
+   "code": "sd-PK",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sd-PK"
+  },
+  {
    "code": "si-LK",
    "modes": [
     "real-time",
@@ -1122,6 +1320,15 @@
     "fast"
    ],
    "tag": "sl-SI"
+  },
+  {
+   "code": "sn-ZW",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "sn-ZW"
   },
   {
    "code": "so-SO",
@@ -1165,6 +1372,15 @@
     "batch"
    ],
    "tag": "sr-XK"
+  },
+  {
+   "code": "su-ID",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "su-ID"
   },
   {
    "code": "sv-SE",
@@ -1211,6 +1427,15 @@
    "tag": "te-IN"
   },
   {
+   "code": "tg-TJ",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "tg-TJ"
+  },
+  {
    "code": "th-TH",
    "modes": [
     "real-time",
@@ -1218,6 +1443,33 @@
     "fast"
    ],
    "tag": "th-TH"
+  },
+  {
+   "code": "tk-TM",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "tk-TM"
+  },
+  {
+   "code": "tn-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "tn-ZA"
+  },
+  {
+   "code": "tpi-PG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "tpi-PG"
   },
   {
    "code": "tr-TR",
@@ -1236,6 +1488,15 @@
     "fast"
    ],
    "tag": "uk-UA"
+  },
+  {
+   "code": "umb-AO",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "umb-AO"
   },
   {
    "code": "ur-IN",
@@ -1265,6 +1526,15 @@
    "tag": "vi-VN"
   },
   {
+   "code": "wo-SN",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "wo-SN"
+  },
+  {
    "code": "wuu-CN",
    "modes": [
     "real-time",
@@ -1272,6 +1542,24 @@
     "fast"
    ],
    "tag": "wuu-CN"
+  },
+  {
+   "code": "xh-ZA",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "xh-ZA"
+  },
+  {
+   "code": "yo-NG",
+   "modes": [
+    "real-time",
+    "batch",
+    "fast"
+   ],
+   "tag": "yo-NG"
   },
   {
    "code": "yue-CN",
@@ -1334,230 +1622,6 @@
     "fast"
    ],
    "tag": "zu-ZA"
-  },
-  {
-   "code": "ast-ES",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ast-ES"
-  },
-  {
-   "code": "be-BY",
-   "modes": [
-    "fast"
-   ],
-   "tag": "be-BY"
-  },
-  {
-   "code": "ceb-PH",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ceb-PH"
-  },
-  {
-   "code": "ckb-IQ",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ckb-IQ"
-  },
-  {
-   "code": "ff-SN",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ff-SN"
-  },
-  {
-   "code": "fj-FJ",
-   "modes": [
-    "fast"
-   ],
-   "tag": "fj-FJ"
-  },
-  {
-   "code": "ha-NG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ha-NG"
-  },
-  {
-   "code": "ht-HT",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ht-HT"
-  },
-  {
-   "code": "ig-NG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ig-NG"
-  },
-  {
-   "code": "kam-KE",
-   "modes": [
-    "fast"
-   ],
-   "tag": "kam-KE"
-  },
-  {
-   "code": "kea-CV",
-   "modes": [
-    "fast"
-   ],
-   "tag": "kea-CV"
-  },
-  {
-   "code": "lb-LU",
-   "modes": [
-    "fast"
-   ],
-   "tag": "lb-LU"
-  },
-  {
-   "code": "lg-UG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "lg-UG"
-  },
-  {
-   "code": "ln-CD",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ln-CD"
-  },
-  {
-   "code": "luo-KE",
-   "modes": [
-    "fast"
-   ],
-   "tag": "luo-KE"
-  },
-  {
-   "code": "mg-MG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "mg-MG"
-  },
-  {
-   "code": "mi-NZ",
-   "modes": [
-    "fast"
-   ],
-   "tag": "mi-NZ"
-  },
-  {
-   "code": "nso-ZA",
-   "modes": [
-    "fast"
-   ],
-   "tag": "nso-ZA"
-  },
-  {
-   "code": "ny-MW",
-   "modes": [
-    "fast"
-   ],
-   "tag": "ny-MW"
-  },
-  {
-   "code": "oc-FR",
-   "modes": [
-    "fast"
-   ],
-   "tag": "oc-FR"
-  },
-  {
-   "code": "om-ET",
-   "modes": [
-    "fast"
-   ],
-   "tag": "om-ET"
-  },
-  {
-   "code": "sd-PK",
-   "modes": [
-    "fast"
-   ],
-   "tag": "sd-PK"
-  },
-  {
-   "code": "sn-ZW",
-   "modes": [
-    "fast"
-   ],
-   "tag": "sn-ZW"
-  },
-  {
-   "code": "su-ID",
-   "modes": [
-    "fast"
-   ],
-   "tag": "su-ID"
-  },
-  {
-   "code": "tg-TJ",
-   "modes": [
-    "fast"
-   ],
-   "tag": "tg-TJ"
-  },
-  {
-   "code": "tk-TM",
-   "modes": [
-    "fast"
-   ],
-   "tag": "tk-TM"
-  },
-  {
-   "code": "tn-ZA",
-   "modes": [
-    "fast"
-   ],
-   "tag": "tn-ZA"
-  },
-  {
-   "code": "tpi-PG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "tpi-PG"
-  },
-  {
-   "code": "umb-AO",
-   "modes": [
-    "fast"
-   ],
-   "tag": "umb-AO"
-  },
-  {
-   "code": "wo-SN",
-   "modes": [
-    "fast"
-   ],
-   "tag": "wo-SN"
-  },
-  {
-   "code": "xh-ZA",
-   "modes": [
-    "fast"
-   ],
-   "tag": "xh-ZA"
-  },
-  {
-   "code": "yo-NG",
-   "modes": [
-    "fast"
-   ],
-   "tag": "yo-NG"
   }
  ]
 }

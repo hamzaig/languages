@@ -5,18 +5,18 @@
  "category": "tts",
  "docs": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-22",
  "languages": [
   {
    "code": "af-ZA",
    "voices": [
     {
-     "name": "af-ZA-AdriNeural3",
+     "name": "af-ZA-AdriNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "af-ZA-WillemNeural3",
+     "name": "af-ZA-WillemNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -27,12 +27,12 @@
    "code": "am-ET",
    "voices": [
     {
-     "name": "am-ET-MekdesNeural3",
+     "name": "am-ET-MekdesNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "am-ET-AmehaNeural3",
+     "name": "am-ET-AmehaNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -299,12 +299,12 @@
    "code": "as-IN",
    "voices": [
     {
-     "name": "as-IN-YashicaNeural3",
+     "name": "as-IN-YashicaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "as-IN-PriyomNeural3",
+     "name": "as-IN-PriyomNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -315,12 +315,12 @@
    "code": "az-AZ",
    "voices": [
     {
-     "name": "az-AZ-BanuNeural3",
+     "name": "az-AZ-BanuNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "az-AZ-BabekNeural3",
+     "name": "az-AZ-BabekNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -347,12 +347,12 @@
    "code": "bn-BD",
    "voices": [
     {
-     "name": "bn-BD-NabanitaNeural3",
+     "name": "bn-BD-NabanitaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "bn-BD-PradeepNeural3",
+     "name": "bn-BD-PradeepNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -363,12 +363,12 @@
    "code": "bn-IN",
    "voices": [
     {
-     "name": "bn-IN-TanishaaNeural3",
+     "name": "bn-IN-TanishaaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "bn-IN-BashkarNeural3",
+     "name": "bn-IN-BashkarNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -379,12 +379,12 @@
    "code": "bs-BA",
    "voices": [
     {
-     "name": "bs-BA-VesnaNeural3",
+     "name": "bs-BA-VesnaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "bs-BA-GoranNeural3",
+     "name": "bs-BA-GoranNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -432,12 +432,12 @@
    "code": "cy-GB",
    "voices": [
     {
-     "name": "cy-GB-NiaNeural3",
+     "name": "cy-GB-NiaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "cy-GB-AledNeural3",
+     "name": "cy-GB-AledNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -496,12 +496,12 @@
    "code": "de-DE",
    "voices": [
     {
-     "name": "de-DE-SeraphinaMultilingualNeural2",
+     "name": "de-DE-SeraphinaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "de-DE-FlorianMultilingualNeural2",
+     "name": "de-DE-FlorianMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -598,7 +598,7 @@
    "code": "en-AU",
    "voices": [
     {
-     "name": "en-AU-WilliamMultilingualNeural2",
+     "name": "en-AU-WilliamMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -695,12 +695,12 @@
    "code": "en-GB",
    "voices": [
     {
-     "name": "en-GB-AdaMultilingualNeural2",
+     "name": "en-GB-AdaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-GB-OllieMultilingualNeural2",
+     "name": "en-GB-OllieMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -980,37 +980,67 @@
    "code": "en-US",
    "voices": [
     {
-     "name": "en-US-AvaMultilingualNeural2",
+     "name": "en-US-AvaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-AndrewMultilingualNeural2",
+     "name": "en-US-AndrewMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-AmandaMultilingualNeural2",
+     "name": "en-US-AmandaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-AdamMultilingualNeural2",
+     "name": "en-US-AdamMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-EmmaMultilingualNeural2",
+     "name": "en-US-EmmaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-PhoebeMultilingualNeural2",
+     "name": "en-US-PhoebeMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-BrianMultilingualNeural2",
+     "name": "en-US-AlloyTurboMultilingualNeural",
+     "gender": "male",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-EchoTurboMultilingualNeural",
+     "gender": "male",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-FableTurboMultilingualNeural",
+     "gender": "neutral",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-OnyxTurboMultilingualNeural",
+     "gender": "male",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-NovaTurboMultilingualNeural",
+     "gender": "female",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-ShimmerTurboMultilingualNeural",
+     "gender": "female",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-BrianMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -1090,17 +1120,17 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-CoraMultilingualNeural2",
+     "name": "en-US-CoraMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-ChristopherMultilingualNeural2",
+     "name": "en-US-ChristopherMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-BrandonMultilingualNeural2",
+     "name": "en-US-BrandonMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -1140,17 +1170,17 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-DavisMultilingualNeural2",
+     "name": "en-US-DavisMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-DerekMultilingualNeural2",
+     "name": "en-US-DerekMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-DustinMultilingualNeural2",
+     "name": "en-US-DustinMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -1165,7 +1195,7 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-EvelynMultilingualNeural2",
+     "name": "en-US-EvelynMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -1175,17 +1205,17 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-JennyMultilingualNeural2",
+     "name": "en-US-JennyMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-LewisMultilingualNeural2",
+     "name": "en-US-LewisMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-LolaMultilingualNeural2",
+     "name": "en-US-LolaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -1200,7 +1230,7 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-NancyMultilingualNeural2",
+     "name": "en-US-NancyMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -1210,22 +1240,22 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-RyanMultilingualNeural2",
+     "name": "en-US-RyanMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-SamuelMultilingualNeural2",
+     "name": "en-US-SamuelMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-SerenaMultilingualNeural2",
+     "name": "en-US-SerenaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "en-US-SteffanMultilingualNeural2",
+     "name": "en-US-SteffanMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -1235,7 +1265,12 @@
      "type": "Standard"
     },
     {
-     "name": "en-US-BlueNeural1",
+     "name": "en-US-AshTurboMultilingualNeural",
+     "gender": "male",
+     "type": "Multilingual"
+    },
+    {
+     "name": "en-US-BlueNeural",
      "gender": "neutral",
      "type": "Standard"
     }
@@ -1400,22 +1435,22 @@
      "type": "Standard"
     },
     {
-     "name": "es-ES-ArabellaMultilingualNeural2",
+     "name": "es-ES-ArabellaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "es-ES-IsidoraMultilingualNeural2",
+     "name": "es-ES-IsidoraMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "es-ES-TristanMultilingualNeural2",
+     "name": "es-ES-TristanMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "es-ES-XimenaMultilingualNeural2",
+     "name": "es-ES-XimenaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -1554,12 +1589,12 @@
      "type": "Standard"
     },
     {
-     "name": "es-MX-DaliaMultilingualNeural2",
+     "name": "es-MX-DaliaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "es-MX-JorgeMultilingualNeural2",
+     "name": "es-MX-JorgeMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -1774,12 +1809,12 @@
    "code": "et-EE",
    "voices": [
     {
-     "name": "et-EE-AnuNeural3",
+     "name": "et-EE-AnuNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "et-EE-KertNeural3",
+     "name": "et-EE-KertNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -1790,12 +1825,12 @@
    "code": "eu-ES",
    "voices": [
     {
-     "name": "eu-ES-AinhoaNeural3",
+     "name": "eu-ES-AinhoaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "eu-ES-AnderNeural3",
+     "name": "eu-ES-AnderNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -1806,12 +1841,12 @@
    "code": "fa-IR",
    "voices": [
     {
-     "name": "fa-IR-DilaraNeural3",
+     "name": "fa-IR-DilaraNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "fa-IR-FaridNeural3",
+     "name": "fa-IR-FaridNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -1843,12 +1878,12 @@
    "code": "fil-PH",
    "voices": [
     {
-     "name": "fil-PH-BlessicaNeural3",
+     "name": "fil-PH-BlessicaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "fil-PH-AngeloNeural3",
+     "name": "fil-PH-AngeloNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -1927,17 +1962,17 @@
      "type": "Standard"
     },
     {
-     "name": "fr-FR-VivienneMultilingualNeural2",
+     "name": "fr-FR-VivienneMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "fr-FR-RemyMultilingualNeural2",
+     "name": "fr-FR-RemyMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "fr-FR-LucienMultilingualNeural2",
+     "name": "fr-FR-LucienMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -2003,12 +2038,12 @@
    "code": "ga-IE",
    "voices": [
     {
-     "name": "ga-IE-OrlaNeural3",
+     "name": "ga-IE-OrlaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "ga-IE-ColmNeural3",
+     "name": "ga-IE-ColmNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2019,12 +2054,12 @@
    "code": "gl-ES",
    "voices": [
     {
-     "name": "gl-ES-SabelaNeural3",
+     "name": "gl-ES-SabelaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "gl-ES-RoiNeural3",
+     "name": "gl-ES-RoiNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2150,12 +2185,12 @@
    "code": "hy-AM",
    "voices": [
     {
-     "name": "hy-AM-AnahitNeural3",
+     "name": "hy-AM-AnahitNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "hy-AM-HaykNeural3",
+     "name": "hy-AM-HaykNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2182,12 +2217,12 @@
    "code": "is-IS",
    "voices": [
     {
-     "name": "is-IS-GudrunNeural3",
+     "name": "is-IS-GudrunNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "is-IS-GunnarNeural3",
+     "name": "is-IS-GunnarNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2213,22 +2248,22 @@
      "type": "Standard"
     },
     {
-     "name": "it-IT-AlessioMultilingualNeural2",
+     "name": "it-IT-AlessioMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "it-IT-IsabellaMultilingualNeural2",
+     "name": "it-IT-IsabellaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "it-IT-GiuseppeMultilingualNeural2",
+     "name": "it-IT-GiuseppeMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "it-IT-MarcelloMultilingualNeural2",
+     "name": "it-IT-MarcelloMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -2299,12 +2334,12 @@
    "code": "iu-CANS-CA",
    "voices": [
     {
-     "name": "iu-Cans-CA-SiqiniqNeural3",
+     "name": "iu-Cans-CA-SiqiniqNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "iu-Cans-CA-TaqqiqNeural3",
+     "name": "iu-Cans-CA-TaqqiqNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2315,12 +2350,12 @@
    "code": "iu-LATN-CA",
    "voices": [
     {
-     "name": "iu-Latn-CA-SiqiniqNeural3",
+     "name": "iu-Latn-CA-SiqiniqNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "iu-Latn-CA-TaqqiqNeural3",
+     "name": "iu-Latn-CA-TaqqiqNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2364,6 +2399,11 @@
      "name": "ja-JP-ShioriNeural",
      "gender": "female",
      "type": "Standard"
+    },
+    {
+     "name": "ja-JP-MasaruMultilingualNeural",
+     "gender": "male",
+     "type": "Multilingual"
     }
    ],
    "tag": "ja-JP"
@@ -2372,12 +2412,12 @@
    "code": "jv-ID",
    "voices": [
     {
-     "name": "jv-ID-SitiNeural3",
+     "name": "jv-ID-SitiNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "jv-ID-DimasNeural3",
+     "name": "jv-ID-DimasNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2388,12 +2428,12 @@
    "code": "ka-GE",
    "voices": [
     {
-     "name": "ka-GE-EkaNeural3",
+     "name": "ka-GE-EkaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "ka-GE-GiorgiNeural3",
+     "name": "ka-GE-GiorgiNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2404,12 +2444,12 @@
    "code": "kk-KZ",
    "voices": [
     {
-     "name": "kk-KZ-AigulNeural3",
+     "name": "kk-KZ-AigulNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "kk-KZ-DauletNeural3",
+     "name": "kk-KZ-DauletNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2420,12 +2460,12 @@
    "code": "km-KH",
    "voices": [
     {
-     "name": "km-KH-SreymomNeural3",
+     "name": "km-KH-SreymomNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "km-KH-PisethNeural3",
+     "name": "km-KH-PisethNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2436,12 +2476,12 @@
    "code": "kn-IN",
    "voices": [
     {
-     "name": "kn-IN-SapnaNeural3",
+     "name": "kn-IN-SapnaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "kn-IN-GaganNeural3",
+     "name": "kn-IN-GaganNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2462,7 +2502,7 @@
      "type": "Standard"
     },
     {
-     "name": "ko-KR-HyunsuMultilingualNeural2",
+     "name": "ko-KR-HyunsuMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -2508,12 +2548,12 @@
    "code": "lo-LA",
    "voices": [
     {
-     "name": "lo-LA-KeomanyNeural3",
+     "name": "lo-LA-KeomanyNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "lo-LA-ChanthavongNeural3",
+     "name": "lo-LA-ChanthavongNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2524,12 +2564,12 @@
    "code": "lt-LT",
    "voices": [
     {
-     "name": "lt-LT-OnaNeural3",
+     "name": "lt-LT-OnaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "lt-LT-LeonasNeural3",
+     "name": "lt-LT-LeonasNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2540,12 +2580,12 @@
    "code": "lv-LV",
    "voices": [
     {
-     "name": "lv-LV-EveritaNeural3",
+     "name": "lv-LV-EveritaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "lv-LV-NilsNeural3",
+     "name": "lv-LV-NilsNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2556,12 +2596,12 @@
    "code": "mk-MK",
    "voices": [
     {
-     "name": "mk-MK-MarijaNeural3",
+     "name": "mk-MK-MarijaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "mk-MK-AleksandarNeural3",
+     "name": "mk-MK-AleksandarNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2572,12 +2612,12 @@
    "code": "ml-IN",
    "voices": [
     {
-     "name": "ml-IN-SobhanaNeural3",
+     "name": "ml-IN-SobhanaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "ml-IN-MidhunNeural3",
+     "name": "ml-IN-MidhunNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2588,12 +2628,12 @@
    "code": "mn-MN",
    "voices": [
     {
-     "name": "mn-MN-YesuiNeural3",
+     "name": "mn-MN-YesuiNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "mn-MN-BataaNeural3",
+     "name": "mn-MN-BataaNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2636,12 +2676,12 @@
    "code": "mt-MT",
    "voices": [
     {
-     "name": "mt-MT-GraceNeural3",
+     "name": "mt-MT-GraceNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "mt-MT-JosephNeural3",
+     "name": "mt-MT-JosephNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2652,12 +2692,12 @@
    "code": "my-MM",
    "voices": [
     {
-     "name": "my-MM-NilarNeural3",
+     "name": "my-MM-NilarNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "my-MM-ThihaNeural3",
+     "name": "my-MM-ThihaNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2689,12 +2729,12 @@
    "code": "ne-NP",
    "voices": [
     {
-     "name": "ne-NP-HemkalaNeural3",
+     "name": "ne-NP-HemkalaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "ne-NP-SagarNeural3",
+     "name": "ne-NP-SagarNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2742,12 +2782,12 @@
    "code": "or-IN",
    "voices": [
     {
-     "name": "or-IN-SubhasiniNeural3",
+     "name": "or-IN-SubhasiniNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "or-IN-SukantNeural3",
+     "name": "or-IN-SukantNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2758,12 +2798,12 @@
    "code": "pa-IN",
    "voices": [
     {
-     "name": "pa-IN-OjasNeural3",
+     "name": "pa-IN-OjasNeural",
      "gender": "male",
      "type": "Standard"
     },
     {
-     "name": "pa-IN-VaaniNeural3",
+     "name": "pa-IN-VaaniNeural",
      "gender": "female",
      "type": "Standard"
     }
@@ -2795,12 +2835,12 @@
    "code": "ps-AF",
    "voices": [
     {
-     "name": "ps-AF-LatifaNeural3",
+     "name": "ps-AF-LatifaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "ps-AF-GulNawazNeural3",
+     "name": "ps-AF-GulNawazNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -2821,12 +2861,12 @@
      "type": "Standard"
     },
     {
-     "name": "pt-BR-MacerioMultilingualNeural2",
+     "name": "pt-BR-MacerioMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
     {
-     "name": "pt-BR-ThalitaMultilingualNeural2",
+     "name": "pt-BR-ThalitaMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -2960,12 +3000,12 @@
    "code": "si-LK",
    "voices": [
     {
-     "name": "si-LK-ThiliniNeural3",
+     "name": "si-LK-ThiliniNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "si-LK-SameeraNeural3",
+     "name": "si-LK-SameeraNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3008,12 +3048,12 @@
    "code": "so-SO",
    "voices": [
     {
-     "name": "so-SO-UbaxNeural3",
+     "name": "so-SO-UbaxNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "so-SO-MuuseNeural3",
+     "name": "so-SO-MuuseNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3024,12 +3064,12 @@
    "code": "sq-AL",
    "voices": [
     {
-     "name": "sq-AL-AnilaNeural3",
+     "name": "sq-AL-AnilaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "sq-AL-IlirNeural3",
+     "name": "sq-AL-IlirNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3040,12 +3080,12 @@
    "code": "sr-LATN-RS",
    "voices": [
     {
-     "name": "sr-Latn-RS-NicholasNeural3",
+     "name": "sr-Latn-RS-NicholasNeural",
      "gender": "male",
      "type": "Standard"
     },
     {
-     "name": "sr-Latn-RS-SophieNeural3",
+     "name": "sr-Latn-RS-SophieNeural",
      "gender": "female",
      "type": "Standard"
     }
@@ -3056,12 +3096,12 @@
    "code": "sr-RS",
    "voices": [
     {
-     "name": "sr-RS-SophieNeural3",
+     "name": "sr-RS-SophieNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "sr-RS-NicholasNeural3",
+     "name": "sr-RS-NicholasNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3072,12 +3112,12 @@
    "code": "su-ID",
    "voices": [
     {
-     "name": "su-ID-TutiNeural3",
+     "name": "su-ID-TutiNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "su-ID-JajangNeural3",
+     "name": "su-ID-JajangNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3109,12 +3149,12 @@
    "code": "sw-KE",
    "voices": [
     {
-     "name": "sw-KE-ZuriNeural3",
+     "name": "sw-KE-ZuriNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "sw-KE-RafikiNeural3",
+     "name": "sw-KE-RafikiNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3306,12 +3346,12 @@
    "code": "uz-UZ",
    "voices": [
     {
-     "name": "uz-UZ-MadinaNeural3",
+     "name": "uz-UZ-MadinaNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "uz-UZ-SardorNeural3",
+     "name": "uz-UZ-SardorNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3338,12 +3378,12 @@
    "code": "wuu-CN",
    "voices": [
     {
-     "name": "wuu-CN-XiaotongNeural3",
+     "name": "wuu-CN-XiaotongNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "wuu-CN-YunzheNeural3",
+     "name": "wuu-CN-YunzheNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3354,12 +3394,12 @@
    "code": "yue-CN",
    "voices": [
     {
-     "name": "yue-CN-XiaoMinNeural3",
+     "name": "yue-CN-XiaoMinNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "yue-CN-YunSongNeural3",
+     "name": "yue-CN-YunSongNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3400,7 +3440,7 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-XiaochenMultilingualNeural2",
+     "name": "zh-CN-XiaochenMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -3435,17 +3475,17 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-XiaoshuangMultilingualNeural2",
+     "name": "zh-CN-XiaoshuangMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "zh-CN-XiaoxiaoDialectsNeural6",
+     "name": "zh-CN-XiaoxiaoDialectsNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "zh-CN-XiaoxiaoMultilingualNeural2",
+     "name": "zh-CN-XiaoxiaoMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -3455,12 +3495,12 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-XiaoyouMultilingualNeural2",
+     "name": "zh-CN-XiaoyouMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
     {
-     "name": "zh-CN-XiaoyuMultilingualNeural2",
+     "name": "zh-CN-XiaoyuMultilingualNeural",
      "gender": "female",
      "type": "Multilingual"
     },
@@ -3470,7 +3510,7 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-YunfanMultilingualNeural2",
+     "name": "zh-CN-YunfanMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -3495,7 +3535,7 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-YunxiaoMultilingualNeural2",
+     "name": "zh-CN-YunxiaoMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -3505,7 +3545,7 @@
      "type": "Standard"
     },
     {
-     "name": "zh-CN-YunyiMultilingualNeural2",
+     "name": "zh-CN-YunyiMultilingualNeural",
      "gender": "male",
      "type": "Multilingual"
     },
@@ -3519,14 +3559,20 @@
   },
   {
    "code": "zh-CN-GUANGXI",
-   "voices": [],
+   "voices": [
+    {
+     "name": "zh-CN-guangxi-YunqiNeural",
+     "gender": "male",
+     "type": "Standard"
+    }
+   ],
    "tag": "zh-CN-guangxi"
   },
   {
    "code": "zh-CN-henan",
    "voices": [
     {
-     "name": "zh-CN-henan-YundengNeural3",
+     "name": "zh-CN-henan-YundengNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3535,19 +3581,36 @@
   },
   {
    "code": "zh-CN-liaoning",
-   "voices": [],
+   "voices": [
+    {
+     "name": "zh-CN-liaoning-XiaobeiNeural",
+     "gender": "female",
+     "type": "Standard"
+    },
+    {
+     "name": "zh-CN-liaoning-YunbiaoNeural",
+     "gender": "male",
+     "type": "Standard"
+    }
+   ],
    "tag": "zh-CN-liaoning"
   },
   {
    "code": "zh-CN-shaanxi",
-   "voices": [],
+   "voices": [
+    {
+     "name": "zh-CN-shaanxi-XiaoniNeural",
+     "gender": "female",
+     "type": "Standard"
+    }
+   ],
    "tag": "zh-CN-shaanxi"
   },
   {
    "code": "zh-CN-shandong",
    "voices": [
     {
-     "name": "zh-CN-shandong-YunxiangNeural3",
+     "name": "zh-CN-shandong-YunxiangNeural",
      "gender": "male",
      "type": "Standard"
     }
@@ -3556,7 +3619,13 @@
   },
   {
    "code": "zh-CN-sichuan",
-   "voices": [],
+   "voices": [
+    {
+     "name": "zh-CN-sichuan-YunxiNeural",
+     "gender": "male",
+     "type": "Standard"
+    }
+   ],
    "tag": "zh-CN-sichuan"
   },
   {
@@ -3605,12 +3674,12 @@
    "code": "zu-ZA",
    "voices": [
     {
-     "name": "zu-ZA-ThandoNeural3",
+     "name": "zu-ZA-ThandoNeural",
      "gender": "female",
      "type": "Standard"
     },
     {
-     "name": "zu-ZA-ThembaNeural3",
+     "name": "zu-ZA-ThembaNeural",
      "gender": "male",
      "type": "Standard"
     }

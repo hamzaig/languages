@@ -6,7 +6,7 @@ import googleTranslate from "../dist/services/google-translate.js";
 import deepl from "../dist/services/deepl.js";
 import googleTts from "../dist/services/google-tts.js";
 import papago from "../dist/services/papago.js";
-import { getSupport, findServices, getServices, getService } from "../dist/support.js";
+import { getSupport, findServices, findCommonServices, getServices, getService } from "../dist/support.js";
 import { getLocaleInfo, getPluralCategories } from "../dist/i18n.js";
 import { getIso639 } from "../dist/iso639-3.js";
 
@@ -78,4 +78,17 @@ test("CommonJS service modules", () => {
   assert.equal(d.getCode("de"), "DE");
   const { googleTranslate: g } = require("../dist/translation.cjs");
   assert.equal(g.getCode("zh"), "zh-CN");
+});
+
+test("Azure voice names carry no footnote digits", () => {
+  const names = getService("azure-tts").languages.flatMap((l) => l.voices.map((v) => v.name));
+  assert.ok(names.includes("af-ZA-AdriNeural"));
+  assert.deepEqual(names.filter((n) => /Neural\d+$/.test(n)), []);
+});
+
+test("findCommonServices needs every language", () => {
+  const ids = findCommonServices(["ko", "ur"], { category: "translation" }).map((s) => s.id);
+  assert.ok(ids.includes("google-translate"));
+  assert.ok(!ids.includes("papago"));
+  assert.deepEqual(findCommonServices([]), []);
 });

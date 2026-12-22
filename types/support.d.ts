@@ -11,3 +11,8 @@ export declare function findServices(
   code: string,
   options?: SupportOptions,
 ): { id: string; name: string; provider: string; category: Category; code: string }[];
+/** Services that support every given language; `codes` maps each input to that provider's code. */
+export declare function findCommonServices(
+  codes: readonly string[],
+  options?: SupportOptions,
+): { id: string; name: string; provider: string; category: Category; codes: Record<string, string> }[];

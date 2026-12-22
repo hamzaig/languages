@@ -1,0 +1,16 @@
+name: Add a service
+description: Ask for a translation, speech, OCR or LLM service that is missing
+labels: [enhancement]
+body:
+  - type: input
+    id: service
+    attributes:
+      label: Service name
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to its official language list
+    validations:
+      required: true

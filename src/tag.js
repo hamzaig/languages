@@ -30,3 +30,23 @@ export function expand(tag) {
   }
   return v;
 }
+
+/**
+ * The item whose tag fits best: same language and script required, then the same region,
+ * then a region-less item, then the language's most likely region. null when nothing fits.
+ */
+export function closest(tag, items, tagOf) {
+  const want = expand(tag);
+  let best = null;
+  let bestScore = -1;
+  for (const item of items) {
+    const have = expand(tagOf(item));
+    if (have.language !== want.language || have.script !== want.script) continue;
+    const score = have.region && have.region === want.region ? 3 : !have.region ? 2 : have.region === want.likelyRegion ? 1 : 0;
+    if (score > bestScore) {
+      best = item;
+      bestScore = score;
+    }
+  }
+  return best;
+}

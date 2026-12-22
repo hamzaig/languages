@@ -44,9 +44,9 @@ function stripScripts(html) {
   return html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, "");
 }
 
-/** Plain text of an HTML fragment, whitespace collapsed. */
+/** Plain text of an HTML fragment, whitespace collapsed. Footnote markers (<sup>3</sup>) are dropped so they never end up glued to a code or voice name. */
 export function textOf(html) {
-  return decode(stripScripts(html).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, ""))
+  return decode(stripScripts(html).replace(/<sup[^>]*>[\s\S]*?<\/sup>/gi, "").replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, ""))
     .replace(/\s+/g, " ")
     .trim();
 }

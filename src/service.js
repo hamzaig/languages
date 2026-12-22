@@ -1,4 +1,4 @@
-import { normalize, expand } from "./tag.js";
+import { normalize, closest } from "./tag.js";
 
 /**
  * Wraps one provider's language list with lookup helpers.
@@ -16,19 +16,7 @@ export function createService(meta, languages) {
     if (!tag) return null;
     const hit = exact.get(tag.toLowerCase());
     if (hit) return hit;
-    const want = expand(tag);
-    let best = null;
-    let bestScore = -1;
-    for (const l of languages) {
-      const have = expand(l.tag);
-      if (have.language !== want.language || have.script !== want.script) continue;
-      const score = have.region && have.region === want.region ? 3 : !have.region ? 2 : have.region === want.likelyRegion ? 1 : 0;
-      if (score > bestScore) {
-        best = l;
-        bestScore = score;
-      }
-    }
-    return best;
+    return closest(tag, languages, (l) => l.tag);
   }
 
   return Object.freeze({

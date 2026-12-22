@@ -1,4 +1,4 @@
-import { normalize, expand } from "./tag.js";
+import { normalize, expand, closest } from "./tag.js";
 import { CORE } from "./data/core.js";
 
 export { normalize };
@@ -132,4 +132,34 @@ export function searchLanguages(query) {
     if (rank >= 0) hits.push([rank, l]);
   }
   return hits.sort((a, b) => a[0] - b[0]).map((h) => h[1]);
+}
+
+/** Tags of an Accept-Language header, most wanted first: "en;q=0.5, ur-PK" -> ["ur-PK", "en"]. */
+export function parseAcceptLanguage(header) {
+  const out = [];
+  for (const part of String(header ?? "").split(",")) {
+    const [range, ...params] = part.split(";").map((s) => s.trim());
+    const tag = normalize(range);
+    if (!tag) continue; // "*" and malformed ranges
+    const qParam = params.find((p) => /^q\s*=/i.test(p));
+    const q = qParam ? Number(qParam.split("=")[1]) : 1;
+    if (q > 0) out.push([q, tag]);
+  }
+  return out.sort((x, y) => y[0] - x[0]).map((x) => x[1]);
+}
+
+/**
+ * Picks the language to serve: matchLanguage("ur-PK,en;q=0.8", ["en", "ur"]) -> "ur".
+ * `requested` is a tag, an Accept-Language header or an array of tags (navigator.languages).
+ * Returns the entry of `available` as you wrote it, or `fallback`.
+ * Never crosses scripts: zh-TW does not match a site that only has zh-CN.
+ */
+export function matchLanguage(requested, available, fallback = null) {
+  const wanted = Array.isArray(requested) ? requested.map(normalize).filter(Boolean) : parseAcceptLanguage(requested);
+  const items = available.map((raw) => ({ raw, tag: normalize(raw) })).filter((i) => i.tag);
+  for (const tag of wanted) {
+    const hit = items.find((i) => i.tag === tag) ?? closest(tag, items, (i) => i.tag);
+    if (hit) return hit.raw;
+  }
+  return fallback;
 }

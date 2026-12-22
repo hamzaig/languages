@@ -1,0 +1,21 @@
+name: Wrong or outdated data
+description: A code, language or voice does not match the provider
+labels: [data]
+body:
+  - type: input
+    id: service
+    attributes:
+      label: Service
+      placeholder: azure-tts
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the provider's docs

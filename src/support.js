@@ -37,3 +37,19 @@ export function findServices(code, options = {}) {
   }
   return out;
 }
+
+/**
+ * Services that support every one of the given languages:
+ * findCommonServices(["ur", "ar"], { category: "tts" }) -> [{ id, name, provider, category, codes: { ur: "ur-PK", ar: "ar-EG" } }].
+ */
+export function findCommonServices(codes, options = {}) {
+  const out = [];
+  if (!codes.length) return out;
+  for (const s of getServices(options.category)) {
+    const found = codes.map((c) => [c, s.getCode(c)]);
+    if (found.every(([, c]) => c !== null)) {
+      out.push({ id: s.id, name: s.name, provider: s.provider, category: s.category, codes: Object.fromEntries(found) });
+    }
+  }
+  return out;
+}

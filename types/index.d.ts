@@ -39,3 +39,18 @@ export declare function getLanguageWritingStyle(code: string): "LTR" | "RTL" | n
 export declare function getCountries(code: string): readonly string[];
 export declare function getAllLanguages(): readonly Language[];
 export declare function searchLanguages(query: string): Language[];
+/** "en;q=0.5, ur-PK" -> ["ur-PK", "en"] */
+export declare function parseAcceptLanguage(header: string | null | undefined): string[];
+/**
+ * Best entry of `available` for a tag, an Accept-Language header or a list such as navigator.languages.
+ * matchLanguage("ur-PK,en;q=0.8", ["en", "ur"]) -> "ur". Returns `fallback` (default null) when nothing fits.
+ */
+export declare function matchLanguage<T extends string>(
+  requested: string | readonly string[] | null | undefined,
+  available: readonly T[],
+): T | null;
+export declare function matchLanguage<T extends string, F>(
+  requested: string | readonly string[] | null | undefined,
+  available: readonly T[],
+  fallback: F,
+): T | F;

@@ -1,15 +1,36 @@
 # languages-details
 
-Language codes, names, native names, text direction (RTL/LTR), ISO 639 codes and CLDR locale rules, plus **up-to-date language support for 39 translation, speech-to-text, text-to-speech, OCR and LLM services**: Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram, AssemblyAI and more.
+[![npm version](https://img.shields.io/npm/v/languages-details)](https://www.npmjs.com/package/languages-details)
+[![npm downloads](https://img.shields.io/npm/dm/languages-details)](https://www.npmjs.com/package/languages-details)
+[![tests](https://github.com/hamzaig/languages/actions/workflows/test.yml/badge.svg)](https://github.com/hamzaig/languages/actions/workflows/test.yml)
+[![license](https://img.shields.io/npm/l/languages-details)](LICENSE)
 
-- **Small by default.** The core is about 10 KB gzipped. A service's data is bundled only when you import that service.
-- **Correct codes for each provider.** `googleTranslate.getCode("he")` returns `"iw"`, `deepl.getCode("zh-TW")` returns `"ZH-HANT"`, and `googleTranslate.getCode("zh")` returns `"zh-CN"`.
-- **Kept fresh.** Every list is read from the provider's official API or docs, and a monthly job opens a pull request when anything changes.
+**Which translation, speech, OCR and LLM services support a language, and what code does each one expect?** One package answers that for 39 services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). It also gives you names, native names, RTL/LTR, ISO 639 codes and plural rules for 400+ languages.
+
+**[Try it in the browser](https://hamzaig.github.io/languages/)**, or in a terminal without installing anything:
+
+```console
+$ npx languages-details ur ar --category tts
+Urdu · اردو  ur  urd  Arab  RTL
+Arabic · العربية  ar  ara  Arab  RTL
+
+Text-to-speech 8 of 9
+                                    ur     ar
+  Amazon Polly                      -      arb
+  Azure AI Speech (Text-to-Speech)  ur-PK  ar-EG
+  ...
+```
+
+- **The right code for each API.** Hebrew is `iw` for Google Translate. Traditional Chinese is `zh-TW` for Google and `ZH-HANT` for DeepL. You pass a normal tag and get the code to send.
+- **Small by default.** The core is about 12 KB gzipped. A service's data is bundled only when you import that service.
+- **Checked against the source.** Every list is read from the provider's official API or docs, and a monthly job re-reads them.
 - ESM and CommonJS, TypeScript types, no dependencies, Node 18+ and all modern browsers.
 
 ```bash
 npm install languages-details
 ```
+
+If this saves you a trip through 39 docs pages, a ⭐ on [GitHub](https://github.com/hamzaig/languages) helps other people find it.
 
 ## Core
 
@@ -42,6 +63,19 @@ getLanguage("urd");            // ISO 639-2/639-3 codes work too
 ```
 
 `getAllLanguages()` returns 400+ languages: every language at least one supported service offers, plus every real language from v1.
+
+### Pick the language to serve
+
+`matchLanguage()` takes an `Accept-Language` header, one tag, or a list such as `navigator.languages`:
+
+```js
+import { matchLanguage, parseAcceptLanguage } from "languages-details";
+
+matchLanguage("ur-PK,en;q=0.8", ["en", "ur"]);        // "ur"
+matchLanguage(navigator.languages, ["en", "fr"], "en"); // falls back to "en"
+matchLanguage("zh-TW", ["zh-CN"]);                    // null: never the wrong script
+parseAcceptLanguage("en;q=0.5, ur-PK");               // ["ur-PK", "en"]
+```
 
 ## Services
 
@@ -76,13 +110,20 @@ import { googleTranslate, deepl, services } from "languages-details/translation"
 ### Across all services
 
 ```js
-import { getSupport, findServices, getServices, getService } from "languages-details/support";
+import { getSupport, findServices, findCommonServices, getServices, getService } from "languages-details/support";
 
 getSupport("ur", { category: "translation" });
 // { "google-translate": "ur", "deepl": "UR", "papago": false, "baidu-translate": "urd", ... }
 
 findServices("ur-PK", { category: "tts" });
 // [{ id: "azure-tts", name: "Azure AI Speech (Text-to-Speech)", code: "ur-PK", ... }, ...]
+```
+
+Your product speaks several languages? Find the services that cover all of them:
+
+```js
+findCommonServices(["ur", "ar", "en"], { category: "tts" });
+// [{ id: "azure-tts", name: "...", codes: { ur: "ur-PK", ar: "ar-EG", en: "en-US" } }, ...]
 ```
 
 `languages-details/support` loads every service (about 53 KB gzipped). That is fine on a server. In a browser, import single services instead.
@@ -107,7 +148,7 @@ findServices("ur-PK", { category: "tts" });
 | Translation | [Yandex Translate](https://yandex.cloud/en/docs/translate/concepts/supported-languages) | `languages-details/services/yandex-translate` | 114 | 2026-12-13 |
 | Speech-to-text | [Amazon Transcribe](https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html) | `languages-details/services/aws-transcribe` | 113 | 2026-12-13 |
 | Speech-to-text | [AssemblyAI](https://www.assemblyai.com/docs/speech-to-text/pre-recorded-audio/supported-languages) | `languages-details/services/assemblyai` | 106 | 2026-12-13 |
-| Speech-to-text | [Azure AI Speech (Speech-to-Text)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt) | `languages-details/services/azure-stt` | 180 | 2026-12-13 |
+| Speech-to-text | [Azure AI Speech (Speech-to-Text)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=stt) | `languages-details/services/azure-stt` | 180 | 2026-12-22 |
 | Speech-to-text | [Deepgram Speech-to-Text](https://developers.deepgram.com/docs/models-languages-overview) | `languages-details/services/deepgram-stt` | 154 | 2026-12-13 |
 | Speech-to-text | [ElevenLabs Scribe (Speech-to-Text)](https://elevenlabs.io/docs/capabilities/speech-to-text) | `languages-details/services/elevenlabs-stt` | 100 | 2026-12-13 |
 | Speech-to-text | [Gladia](https://docs.gladia.io/chapters/language/supported-languages) | `languages-details/services/gladia` | 100 | 2026-12-13 |
@@ -118,7 +159,7 @@ findServices("ur-PK", { category: "tts" });
 | Speech-to-text | [Soniox](https://soniox.com/docs/stt/concepts/supported-languages) | `languages-details/services/soniox` | 63 | 2026-12-13 |
 | Speech-to-text | [Speechmatics](https://docs.speechmatics.com/introduction/supported-languages) | `languages-details/services/speechmatics` | 56 | 2026-12-13 |
 | Text-to-speech | [Amazon Polly](https://docs.aws.amazon.com/polly/latest/dg/available-voices.html) | `languages-details/services/aws-polly` | 42 (125 voices) | 2026-12-13 |
-| Text-to-speech | [Azure AI Speech (Text-to-Speech)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts) | `languages-details/services/azure-tts` | 154 (538 voices) | 2026-12-13 |
+| Text-to-speech | [Azure AI Speech (Text-to-Speech)](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts) | `languages-details/services/azure-tts` | 154 (551 voices) | 2026-12-22 |
 | Text-to-speech | [Cartesia Sonic](https://docs.cartesia.ai/build-with-cartesia/tts-models) | `languages-details/services/cartesia` | 44 | 2026-12-13 |
 | Text-to-speech | [Deepgram Aura (Text-to-Speech)](https://developers.deepgram.com/docs/tts-models) | `languages-details/services/deepgram-aura` | 15 (102 voices) | 2026-12-13 |
 | Text-to-speech | [ElevenLabs Text-to-Speech](https://elevenlabs.io/docs/models) | `languages-details/services/elevenlabs-tts` | 129 | 2026-12-13 |
@@ -134,6 +175,18 @@ findServices("ur-PK", { category: "tts" });
 <!-- SERVICES:END -->
 
 **Not included yet:** Tencent Cloud TMT, SYSTRAN and Lingvanex publish their language lists only behind an API key. The sync script already supports them (`SYSTRAN_API_KEY`, `LINGVANEX_API_KEY`, `TENCENT_LANGUAGES_JSON`), and they will appear as soon as someone runs it with a key.
+
+## Command line
+
+```bash
+npx languages-details urdu                          # details and support, by name or code
+npx languages-details ur ar en --category tts --all # only services that support all three
+npx languages-details voices ur-PK azure-tts        # voice names
+npx languages-details search span
+npx languages-details services
+```
+
+Add `--json` to any command to use the output in a script.
 
 ## Locale info (CLDR)
 
@@ -196,6 +249,10 @@ npm test
 Each provider is a small module in [`scripts/services/`](scripts/services). Adding a provider means adding one object with `id`, `name`, `category`, `docs` and a `load()` that returns `[{ code, name? }]`. Codes are normalised to BCP 47 automatically. A provider whose parser breaks keeps its previous data, and the run fails loudly instead of shipping an empty list.
 
 A [GitHub Action](.github/workflows/sync.yml) runs the sync on the 1st of every month and opens a pull request with the changes. Nothing is published automatically.
+
+## Contributing
+
+Wrong code, missing language or a service you need? [Open an issue](https://github.com/hamzaig/languages/issues/new/choose) or see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in the [changelog](CHANGELOG.md).
 
 ## License
 
