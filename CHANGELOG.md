@@ -5,6 +5,7 @@
 ### Fixed
 
 - **147 Azure text-to-speech voice names were wrong.** A footnote number from Microsoft's docs was glued to the name (`af-ZA-AdriNeural3` instead of `af-ZA-AdriNeural`). If you use `azureTts.getVoices()`, please upgrade.
+- `gom` (Goan Konkani) now resolves to `kok` on Node 18 too.
 - Azure speech-to-text: real-time and batch modes updated from Microsoft's current list.
 
 ### Added

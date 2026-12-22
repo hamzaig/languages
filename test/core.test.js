@@ -67,6 +67,12 @@ test("language objects are complete and frozen", () => {
   assert.ok(ur.countries.includes("PK"));
 });
 
+test("gom resolves to Konkani on every runtime", () => {
+  assert.equal(L.normalize("gom"), "kok");
+  assert.equal(L.normalize("gom-Latn"), "kok-Latn");
+  assert.equal(L.getLanguageName("gom"), "Konkani");
+});
+
 test("search", () => {
   assert.equal(L.searchLanguages("Urdu")[0].code, "ur");
   assert.equal(L.searchLanguages("español")[0].code, "es");

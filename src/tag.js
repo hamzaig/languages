@@ -9,7 +9,8 @@ export function normalize(code) {
   const c = code.trim().replace(/_/g, "-");
   if (!c) return null;
   try {
-    return Intl.getCanonicalLocales(c)[0];
+    // Older runtimes (Node 18) do not know that "gom" was merged into "kok".
+    return Intl.getCanonicalLocales(c)[0].replace(/^gom(?=-|$)/, "kok");
   } catch {
     return null;
   }
