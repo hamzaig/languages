@@ -128,3 +128,13 @@ test("speech is matched without the script, text is not", () => {
   assert.equal(codeOf("elevenlabs-tts", "ur-Latn"), null);
   assert.equal(codeOf("google-translate", "sr-Latn"), null);
 });
+
+test("DeepL marks codes that only work as a target", () => {
+  assert.equal(deepl.getLanguage("pt-BR").targetOnly, true);
+  assert.equal(deepl.getLanguage("pt").targetOnly, undefined);
+  // Every target-only variant has a base language to use as the source.
+  for (const l of deepl.languages.filter((x) => x.targetOnly)) {
+    const source = deepl.getLanguage(l.tag.split("-")[0]);
+    assert.ok(source && !source.targetOnly, l.code);
+  }
+});

@@ -3,7 +3,7 @@ export interface Language {
   readonly code: string;
   /** English name, e.g. "Urdu". */
   readonly name: string;
-  /** Name in the language itself, e.g. "اردو". Missing when CLDR has no data. */
+  /** Name in the language itself, e.g. "اردو". Missing when no reliable source has it. */
   readonly nativeName?: string;
   readonly iso639_1?: string;
   readonly iso639_2b?: string;

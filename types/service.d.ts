@@ -19,6 +19,13 @@ export interface ServiceLanguage {
   readonly voices?: readonly Voice[];
   /** Provider models that support it, when the provider documents that. */
   readonly models?: readonly string[];
+  /**
+   * DeepL only: true for codes that work as `target_lang` but not as `source_lang`, e.g. "EN-US", "PT-BR", "ZH-HANT".
+   * For the source, use the base language: deepl.getCode("pt") -> "PT".
+   */
+  readonly targetOnly?: boolean;
+  /** DeepL only: "glossaries", "tagHandling", "textImprovement", "translationMemory", "styleRules". */
+  readonly features?: readonly string[];
   readonly [extra: string]: unknown;
 }
 

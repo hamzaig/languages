@@ -73,6 +73,23 @@ test("gom resolves to Konkani on every runtime", () => {
   assert.equal(L.getLanguageName("gom"), "Konkani");
 });
 
+test("every ISO 639-1 code is in the core", async () => {
+  const rows = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/iso639-3.json", import.meta.url), "utf8"));
+  const codes = rows.map((r) => r.iso639_1).filter(Boolean);
+  assert.ok(codes.length >= 183);
+  assert.deepEqual(codes.filter((c) => !L.isValid(c)), []);
+  assert.equal(L.getLanguageName("ii"), "Sichuan Yi");
+  assert.equal(L.getDirection("ae"), "rtl");
+});
+
+test("native names beyond CLDR", async () => {
+  const { names } = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/static/native-names.json", import.meta.url), "utf8"));
+  assert.deepEqual(Object.keys(names).filter((c) => !L.getNativeName(c)), []);
+  assert.equal(L.getNativeName("ht"), "Kreyòl ayisyen");
+  assert.equal(L.getNativeName("co"), "corsu");
+  assert.equal(L.searchLanguages("corsu")[0].code, "co");
+});
+
 test("search", () => {
   assert.equal(L.searchLanguages("Urdu")[0].code, "ur");
   assert.equal(L.searchLanguages("español")[0].code, "es");

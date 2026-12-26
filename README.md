@@ -22,7 +22,7 @@ Text-to-speech 8 of 9
 ```
 
 - **The right code for each API.** Hebrew is `iw` for Google Translate. Traditional Chinese is `zh-TW` for Google and `ZH-HANT` for DeepL. You pass a normal tag and get the code to send.
-- **Small by default.** The core is about 12 KB gzipped. A service's data is bundled only when you import that service.
+- **Small by default.** The core is about 14 KB gzipped. A service's data is bundled only when you import that service.
 - **Checked against the source.** Every list is read from the provider's official API or docs, and a monthly job re-reads them.
 - ESM and CommonJS, TypeScript types, no dependencies, Node 18+ and all modern browsers.
 
@@ -101,6 +101,16 @@ Matching follows BCP 47. An exact match wins. Otherwise the same language **and 
 Speech is looser, because audio has no script. Speech-to-text falls back to the same language in any script, so `zh-TW` gives `zh` for Whisper (the transcript may be in Simplified Chinese). In text-to-speech, Chinese tags can use a plain `zh` entry. In both, `yue` and `zh-HK` stand in for each other.
 
 Each service object has `id`, `name`, `provider`, `category`, `docs` (the official source), `method` (`api`, `docs` or `static`), `updatedAt`, `languages`, and the methods `supports()`, `getCode()`, `getLanguage()` and `getVoices()`.
+
+### DeepL: source and target codes
+
+DeepL's regional and script variants (`EN-US`, `PT-BR`, `ZH-HANT` and others) are valid only as `target_lang`. They carry `targetOnly: true`. For `source_lang`, use the base language:
+
+```js
+deepl.getCode("pt-BR");                 // "PT-BR"  (target_lang)
+deepl.getLanguage("pt-BR").targetOnly;  // true
+deepl.getCode("pt");                    // "PT"     (source_lang)
+```
 
 ### By category
 
@@ -243,8 +253,8 @@ What differs:
 
 - An unknown code gives `null`, not `""`.
 - Some English names follow Unicode CLDR: `bn` is "Bangla", `or` is "Odia". `tl` resolves to `fil` (Filipino).
-- `getNativeName()` is `null` for some smaller languages.
-- Seven rarely used codes are not in the core: `ae`, `av`, `cu`, `ho`, `ii`, `ik` and `pi`. `getIso639()` from `languages-details/iso639-3` has them.
+- `getNativeName()` is `null` for some smaller languages, `ae` and `pi` among them.
+- All its codes are here, but `isValid()` is not limited to them: it accepts every language in the package.
 
 ## Migrating from v1
 

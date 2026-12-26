@@ -43,6 +43,12 @@ for (const c of read("static/v1-codes.json").codes) {
   if (t) coreLangs.add(base(t));
 }
 
+// Every two-letter ISO 639-1 code, whether or not a service supports it.
+for (const { part1 } of iso) {
+  const t = part1 && toTag(part1);
+  if (t) coreLangs.add(base(t));
+}
+
 const CLDR = "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-core/supplemental/";
 const territoryInfo = (await getJSON(CLDR + "territoryInfo.json")).supplemental.territoryInfo;
 const countriesOf = new Map(); // lang -> [[region, speakers]]
@@ -59,9 +65,13 @@ for (const [region, info] of Object.entries(territoryInfo)) {
 
 const en = new Intl.DisplayNames(["en"], { type: "language", fallback: "none" });
 const regionNames = new Intl.DisplayNames(["en"], { type: "region", fallback: "none" });
-const RTL_SCRIPTS = new Set(["Arab", "Hebr", "Thaa", "Syrc", "Nkoo", "Adlm", "Rohg", "Mand", "Samr", "Mend", "Yezi"]);
+const RTL_SCRIPTS = new Set(["Arab", "Hebr", "Thaa", "Syrc", "Nkoo", "Adlm", "Rohg", "Mand", "Samr", "Mend", "Yezi", "Avst"]);
 
+const extraNames = read("static/native-names.json").names;
 function nativeName(lang) {
+  return cldrName(lang) ?? extraNames[lang];
+}
+function cldrName(lang) {
   try {
     const n = new Intl.DisplayNames([lang], { type: "language", fallback: "none" }).of(lang);
     // ICU falls back to the root/English locale for languages it has no data for.

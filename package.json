@@ -1,6 +1,6 @@
 {
   "name": "languages-details",
-  "version": "2.1.2",
+  "version": "2.2.0",
   "description": "Language codes, names and native names (ISO 639, BCP 47, RTL), plus the exact code each of 39 translation, speech, OCR and LLM APIs expects. TypeScript, no dependencies.",
   "type": "module",
   "main": "./dist/index.cjs",

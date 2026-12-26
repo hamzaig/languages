@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0
+
+- The core now has every ISO 639-1 code: added `ae`, `av`, `cu`, `ho`, `ii`, `ik` and `pi`.
+- 107 more languages have a native name, such as Aragonese, Corsican, Haitian Creole, Navajo and Samoan. Names were added only when two sources agree or the provider lists the language itself.
+- DeepL: `targetOnly` and `features` are now in the TypeScript types and the README explains source and target codes.
+- Avestan script is right-to-left.
+
 ## 2.1.2
 
 - `searchLanguages()` puts an exact name first: "Malay" gave Malayalam and "Norwegian" gave Norwegian Bokmål. It also knows Chichewa, Twi, Ossetian and a few more names.

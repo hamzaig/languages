@@ -3,7 +3,7 @@ import { CORE } from "./data/core.js";
 
 export { normalize };
 
-const RTL_SCRIPTS = ["Arab", "Hebr", "Thaa", "Syrc", "Nkoo", "Adlm", "Rohg", "Mand", "Samr", "Mend", "Yezi"];
+const RTL_SCRIPTS = ["Arab", "Hebr", "Thaa", "Syrc", "Nkoo", "Adlm", "Rohg", "Mand", "Samr", "Mend", "Yezi", "Avst"];
 
 let list;
 let byCode;
@@ -123,12 +123,15 @@ export function getAllLanguages() {
 // Common names that differ from the CLDR name.
 const ALIASES = {
   ak: ["twi"],
+  av: ["avar"],
   bn: ["bengali"],
   ca: ["valencian"],
   ckb: ["sorani"],
+  cu: ["old church slavonic", "church slavonic"],
   es: ["castilian"],
   fa: ["farsi"],
   fil: ["tagalog"],
+  ii: ["nuosu"],
   kj: ["kwanyama"],
   ku: ["kurmanji"],
   ky: ["kirghiz"],

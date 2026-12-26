@@ -1333,6 +1333,24 @@
   ],
   "dateFormat": "d/M/y"
  },
+ "ii": {
+  "plural": [
+   "other"
+  ],
+  "ordinal": [
+   "other"
+  ],
+  "decimal": ".",
+  "group": ",",
+  "numberingSystem": "latn",
+  "hourCycle": "h23",
+  "firstDayOfWeek": 1,
+  "weekend": [
+   6,
+   7
+  ],
+  "dateFormat": "y-M-d"
+ },
  "io": {
   "plural": [
    "one",

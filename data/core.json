@@ -2,6 +2,7 @@
  {
   "code": "aa",
   "name": "Afar",
+  "nativeName": "Qafar af",
   "iso639_1": "aa",
   "iso639_2b": "aar",
   "iso639_2t": "aar",
@@ -16,6 +17,7 @@
  {
   "code": "ab",
   "name": "Abkhazian",
+  "nativeName": "аԥсшәа",
   "iso639_1": "ab",
   "iso639_2b": "abk",
   "iso639_2t": "abk",
@@ -41,6 +43,7 @@
  {
   "code": "ace",
   "name": "Acehnese",
+  "nativeName": "bahsa Acèh",
   "iso639_2b": "ace",
   "iso639_2t": "ace",
   "iso639_3": "ace",
@@ -75,6 +78,7 @@
  {
   "code": "ady",
   "name": "Adyghe",
+  "nativeName": "адыгабзэ",
   "iso639_2b": "ady",
   "iso639_2t": "ady",
   "iso639_3": "ady",
@@ -86,8 +90,20 @@
   ]
  },
  {
+  "code": "ae",
+  "name": "Avestan",
+  "iso639_1": "ae",
+  "iso639_2b": "ave",
+  "iso639_2t": "ave",
+  "iso639_3": "ave",
+  "script": "Avst",
+  "direction": "rtl",
+  "defaultLocale": "ae-IR"
+ },
+ {
   "code": "aeb",
   "name": "Tunisian Arabic",
+  "nativeName": "تونسي",
   "iso639_3": "aeb",
   "script": "Arab",
   "scripts": [
@@ -171,6 +187,7 @@
  {
   "code": "an",
   "name": "Aragonese",
+  "nativeName": "aragonés",
   "iso639_1": "an",
   "iso639_2b": "arg",
   "iso639_2t": "arg",
@@ -182,6 +199,7 @@
  {
   "code": "ang",
   "name": "Old English",
+  "nativeName": "Ænglisc sprǣc",
   "iso639_2b": "ang",
   "iso639_2t": "ang",
   "iso639_3": "ang",
@@ -192,6 +210,7 @@
  {
   "code": "anp",
   "name": "Angika",
+  "nativeName": "अंगिका",
   "iso639_2b": "anp",
   "iso639_2t": "anp",
   "iso639_3": "anp",
@@ -264,6 +283,7 @@
  {
   "code": "arn",
   "name": "Mapuche",
+  "nativeName": "mapudungun",
   "iso639_2b": "arn",
   "iso639_2t": "arn",
   "iso639_3": "arn",
@@ -324,8 +344,24 @@
   ]
  },
  {
+  "code": "av",
+  "name": "Avaric",
+  "nativeName": "авар мацӀ",
+  "iso639_1": "av",
+  "iso639_2b": "ava",
+  "iso639_2t": "ava",
+  "iso639_3": "ava",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "av-RU",
+  "countries": [
+   "RU"
+  ]
+ },
+ {
   "code": "awa",
   "name": "Awadhi",
+  "nativeName": "अवधी",
   "iso639_2b": "awa",
   "iso639_2t": "awa",
   "iso639_3": "awa",
@@ -339,6 +375,7 @@
  {
   "code": "ay",
   "name": "Aymara",
+  "nativeName": "Aymar aru",
   "iso639_1": "ay",
   "iso639_2b": "aym",
   "iso639_2t": "aym",
@@ -381,6 +418,7 @@
  {
   "code": "azb",
   "name": "South Azerbaijani",
+  "nativeName": "تۆرکجه",
   "iso639_3": "azb",
   "script": "Arab",
   "scripts": [
@@ -423,6 +461,7 @@
  {
   "code": "ban",
   "name": "Balinese",
+  "nativeName": "Basa Bali",
   "iso639_2b": "ban",
   "iso639_2t": "ban",
   "iso639_3": "ban",
@@ -505,6 +544,7 @@
  {
   "code": "bew",
   "name": "Betawi",
+  "nativeName": "basa Betawi",
   "iso639_3": "bew",
   "script": "Latn",
   "direction": "ltr",
@@ -596,6 +636,7 @@
  {
   "code": "bi",
   "name": "Bislama",
+  "nativeName": "Bislama",
   "iso639_1": "bi",
   "iso639_2b": "bis",
   "iso639_2t": "bis",
@@ -620,6 +661,7 @@
  {
   "code": "bjn",
   "name": "Banjar",
+  "nativeName": "Basa Banjar",
   "iso639_3": "bjn",
   "script": "Latn",
   "scripts": [
@@ -781,6 +823,7 @@
  {
   "code": "bug",
   "name": "Buginese",
+  "nativeName": "basa Ogi",
   "iso639_2b": "bug",
   "iso639_2t": "bug",
   "iso639_3": "bug",
@@ -826,6 +869,7 @@
  {
   "code": "cbk",
   "name": "Chavacano",
+  "nativeName": "Chavacano",
   "iso639_3": "cbk",
   "script": "Latn",
   "direction": "ltr",
@@ -881,6 +925,7 @@
  {
   "code": "ch",
   "name": "Chamorro",
+  "nativeName": "Chamoru",
   "iso639_1": "ch",
   "iso639_2b": "cha",
   "iso639_2t": "cha",
@@ -909,6 +954,7 @@
  {
   "code": "cho",
   "name": "Choctaw",
+  "nativeName": "Chahta anumpa",
   "iso639_2b": "cho",
   "iso639_2t": "cho",
   "iso639_3": "cho",
@@ -968,6 +1014,7 @@
  {
   "code": "co",
   "name": "Corsican",
+  "nativeName": "corsu",
   "iso639_1": "co",
   "iso639_2b": "cos",
   "iso639_2t": "cos",
@@ -979,6 +1026,7 @@
  {
   "code": "cr",
   "name": "Cree",
+  "nativeName": "ᓀᐦᐃᔭᐍᐏᐣ",
   "iso639_1": "cr",
   "iso639_2b": "cre",
   "iso639_2t": "cre",
@@ -990,6 +1038,7 @@
  {
   "code": "crh",
   "name": "Crimean Tatar",
+  "nativeName": "Къырымтатар тили",
   "iso639_2b": "crh",
   "iso639_2t": "crh",
   "iso639_3": "crh",
@@ -1036,6 +1085,7 @@
  {
   "code": "csb",
   "name": "Kashubian",
+  "nativeName": "kaszëbsczi jãzëk",
   "iso639_2b": "csb",
   "iso639_2t": "csb",
   "iso639_3": "csb",
@@ -1045,6 +1095,18 @@
   "countries": [
    "PL"
   ]
+ },
+ {
+  "code": "cu",
+  "name": "Church Slavic",
+  "nativeName": "ѩзыкъ словѣньскъ",
+  "iso639_1": "cu",
+  "iso639_2b": "chu",
+  "iso639_2t": "chu",
+  "iso639_3": "chu",
+  "script": "Cyrl",
+  "direction": "ltr",
+  "defaultLocale": "cu-RU"
  },
  {
   "code": "cv",
@@ -1166,6 +1228,7 @@
  {
   "code": "din",
   "name": "Dinka",
+  "nativeName": "Thuɔŋjäŋ",
   "iso639_2b": "din",
   "iso639_2t": "din",
   "iso639_3": "din",
@@ -1209,6 +1272,7 @@
  {
   "code": "dtp",
   "name": "Central Dusun",
+  "nativeName": "boros Kadazandusun",
   "iso639_3": "dtp",
   "script": "Latn",
   "direction": "ltr",
@@ -1228,6 +1292,7 @@
  {
   "code": "dv",
   "name": "Divehi",
+  "nativeName": "ދިވެހިބަސް",
   "iso639_1": "dv",
   "iso639_2b": "div",
   "iso639_2t": "div",
@@ -1606,6 +1671,7 @@
  {
   "code": "fj",
   "name": "Fijian",
+  "nativeName": "Na Vosa Vakaviti",
   "iso639_1": "fj",
   "iso639_2b": "fij",
   "iso639_2t": "fij",
@@ -1644,6 +1710,7 @@
  {
   "code": "fon",
   "name": "Fon",
+  "nativeName": "fɔ̀ngbè",
   "iso639_2b": "fon",
   "iso639_2t": "fon",
   "iso639_3": "fon",
@@ -1723,6 +1790,7 @@
  {
   "code": "frp",
   "name": "Arpitan",
+  "nativeName": "arpetan",
   "iso639_3": "frp",
   "script": "Latn",
   "direction": "ltr",
@@ -1818,6 +1886,7 @@
  {
   "code": "gag",
   "name": "Gagauz",
+  "nativeName": "Gagauz dili",
   "iso639_3": "gag",
   "script": "Latn",
   "direction": "ltr",
@@ -1862,6 +1931,7 @@
  {
   "code": "gez",
   "name": "Geez",
+  "nativeName": "ግዕዝ",
   "iso639_2b": "gez",
   "iso639_2t": "gez",
   "iso639_3": "gez",
@@ -1916,6 +1986,7 @@
  {
   "code": "gn",
   "name": "Guarani",
+  "nativeName": "Avañe'ẽ",
   "iso639_1": "gn",
   "iso639_2b": "grn",
   "iso639_2t": "grn",
@@ -1971,6 +2042,7 @@
  {
   "code": "grc",
   "name": "Ancient Greek",
+  "nativeName": "Ἀρχαία Ἑλληνική",
   "iso639_2b": "grc",
   "iso639_2t": "grc",
   "iso639_3": "grc",
@@ -2151,6 +2223,7 @@
  {
   "code": "hne",
   "name": "Chhattisgarhi",
+  "nativeName": "छत्तीसगढ़ी",
   "iso639_3": "hne",
   "script": "Deva",
   "scripts": [
@@ -2166,6 +2239,21 @@
   "script": "Latn",
   "direction": "ltr",
   "defaultLocale": "hni-CN"
+ },
+ {
+  "code": "ho",
+  "name": "Hiri Motu",
+  "nativeName": "Hiri Motu",
+  "iso639_1": "ho",
+  "iso639_2b": "hmo",
+  "iso639_2t": "hmo",
+  "iso639_3": "hmo",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ho-PG",
+  "countries": [
+   "PG"
+  ]
  },
  {
   "code": "hoc",
@@ -2222,6 +2310,7 @@
  {
   "code": "ht",
   "name": "Haitian Creole",
+  "nativeName": "Kreyòl ayisyen",
   "iso639_1": "ht",
   "iso639_2b": "hat",
   "iso639_2t": "hat",
@@ -2300,6 +2389,7 @@
  {
   "code": "hz",
   "name": "Herero",
+  "nativeName": "Otjiherero",
   "iso639_1": "hz",
   "iso639_2b": "her",
   "iso639_2t": "her",
@@ -2326,6 +2416,7 @@
  {
   "code": "iba",
   "name": "Iban",
+  "nativeName": "jaku Iban",
   "iso639_2b": "iba",
   "iso639_2t": "iba",
   "iso639_3": "iba",
@@ -2388,8 +2479,33 @@
   ]
  },
  {
+  "code": "ii",
+  "name": "Sichuan Yi",
+  "nativeName": "ꆈꌠꉙ",
+  "iso639_1": "ii",
+  "iso639_2b": "iii",
+  "iso639_2t": "iii",
+  "iso639_3": "iii",
+  "script": "Yiii",
+  "direction": "ltr",
+  "defaultLocale": "ii-CN"
+ },
+ {
+  "code": "ik",
+  "name": "Inupiaq",
+  "nativeName": "Iñupiatun",
+  "iso639_1": "ik",
+  "iso639_2b": "ipk",
+  "iso639_2t": "ipk",
+  "iso639_3": "ipk",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "ik-US"
+ },
+ {
   "code": "ikt",
   "name": "Western Canadian Inuktitut",
+  "nativeName": "Inuinnaqtun",
   "iso639_3": "ikt",
   "script": "Latn",
   "direction": "ltr",
@@ -2398,6 +2514,7 @@
  {
   "code": "ilo",
   "name": "Iloko",
+  "nativeName": "Ilokano",
   "iso639_2b": "ilo",
   "iso639_2t": "ilo",
   "iso639_3": "ilo",
@@ -2414,6 +2531,7 @@
  {
   "code": "inh",
   "name": "Ingush",
+  "nativeName": "гӏалгӏай мотт",
   "iso639_2b": "inh",
   "iso639_2t": "inh",
   "iso639_3": "inh",
@@ -2427,6 +2545,7 @@
  {
   "code": "io",
   "name": "Ido",
+  "nativeName": "Ido",
   "iso639_1": "io",
   "iso639_2b": "ido",
   "iso639_2t": "ido",
@@ -2488,6 +2607,7 @@
  {
   "code": "iu",
   "name": "Inuktitut",
+  "nativeName": "ᐃᓄᒃᑎᑐᑦ",
   "iso639_1": "iu",
   "iso639_2b": "iku",
   "iso639_2t": "iku",
@@ -2530,6 +2650,7 @@
  {
   "code": "jam",
   "name": "Jamaican Creole English",
+  "nativeName": "Patwa",
   "iso639_3": "jam",
   "script": "Latn",
   "direction": "ltr",
@@ -2541,6 +2662,7 @@
  {
   "code": "jbo",
   "name": "Lojban",
+  "nativeName": "la .lojban.",
   "iso639_2b": "jbo",
   "iso639_2t": "jbo",
   "iso639_3": "jbo",
@@ -2601,6 +2723,7 @@
  {
   "code": "kaa",
   "name": "Kara-Kalpak",
+  "nativeName": "Қарақалпақ тили",
   "iso639_2b": "kaa",
   "iso639_2t": "kaa",
   "iso639_3": "kaa",
@@ -2667,6 +2790,7 @@
  {
   "code": "kbd",
   "name": "Kabardian",
+  "nativeName": "адыгэбзэ",
   "iso639_2b": "kbd",
   "iso639_2t": "kbd",
   "iso639_3": "kbd",
@@ -2680,6 +2804,7 @@
  {
   "code": "kbp",
   "name": "Kabiyè",
+  "nativeName": "Kabɩyɛ",
   "iso639_3": "kbp",
   "script": "Latn",
   "scripts": [
@@ -2746,6 +2871,7 @@
  {
   "code": "kg",
   "name": "Kongo",
+  "nativeName": "Kikongo",
   "iso639_1": "kg",
   "iso639_2b": "kon",
   "iso639_2t": "kon",
@@ -2763,6 +2889,7 @@
  {
   "code": "kha",
   "name": "Khasi",
+  "nativeName": "Ka Ktien Khasi",
   "iso639_2b": "kha",
   "iso639_2t": "kha",
   "iso639_3": "kha",
@@ -2808,6 +2935,7 @@
  {
   "code": "kjh",
   "name": "Khakas",
+  "nativeName": "Хакас тілі",
   "iso639_3": "kjh",
   "script": "Cyrl",
   "direction": "ltr",
@@ -2999,6 +3127,7 @@
  {
   "code": "kr",
   "name": "Kanuri",
+  "nativeName": "Kanuri",
   "iso639_1": "kr",
   "iso639_2b": "kau",
   "iso639_2t": "kau",
@@ -3014,6 +3143,7 @@
  {
   "code": "krc",
   "name": "Karachay-Balkar",
+  "nativeName": "къарачай-малкъар тил",
   "iso639_2b": "krc",
   "iso639_2t": "krc",
   "iso639_3": "krc",
@@ -3027,6 +3157,7 @@
  {
   "code": "kri",
   "name": "Krio",
+  "nativeName": "Krio",
   "iso639_3": "kri",
   "script": "Latn",
   "direction": "ltr",
@@ -3108,6 +3239,7 @@
  {
   "code": "kum",
   "name": "Kumyk",
+  "nativeName": "къумукъ тил",
   "iso639_2b": "kum",
   "iso639_2t": "kum",
   "iso639_3": "kum",
@@ -3121,6 +3253,7 @@
  {
   "code": "kv",
   "name": "Komi",
+  "nativeName": "коми кыв",
   "iso639_1": "kv",
   "iso639_2b": "kom",
   "iso639_2t": "kom",
@@ -3168,6 +3301,7 @@
  {
   "code": "la",
   "name": "Latin",
+  "nativeName": "lingua Latina",
   "iso639_1": "la",
   "iso639_2b": "lat",
   "iso639_2t": "lat",
@@ -3203,6 +3337,7 @@
  {
   "code": "lfn",
   "name": "Lingua Franca Nova",
+  "nativeName": "lingua franca nova",
   "iso639_3": "lfn",
   "script": "Latn",
   "direction": "ltr",
@@ -3233,6 +3368,7 @@
  {
   "code": "li",
   "name": "Limburgish",
+  "nativeName": "Limburgs",
   "iso639_1": "li",
   "iso639_2b": "lim",
   "iso639_2t": "lim",
@@ -3373,6 +3509,7 @@
  {
   "code": "ltg",
   "name": "Latgalian",
+  "nativeName": "latgaļu volūda",
   "iso639_3": "ltg",
   "script": "Latn",
   "scripts": [
@@ -3399,6 +3536,7 @@
  {
   "code": "lua",
   "name": "Luba-Lulua",
+  "nativeName": "Tshiluba",
   "iso639_2b": "lua",
   "iso639_2t": "lua",
   "iso639_3": "lua",
@@ -3435,6 +3573,7 @@
  {
   "code": "lus",
   "name": "Mizo",
+  "nativeName": "Mizo ṭawng",
   "iso639_2b": "lus",
   "iso639_2t": "lus",
   "iso639_3": "lus",
@@ -3481,6 +3620,7 @@
  {
   "code": "lzh",
   "name": "Literary Chinese",
+  "nativeName": "文言文",
   "iso639_3": "lzh",
   "script": "Hant",
   "direction": "ltr",
@@ -3489,6 +3629,7 @@
  {
   "code": "mad",
   "name": "Madurese",
+  "nativeName": "Bhâsa Madhurâ",
   "iso639_2b": "mad",
   "iso639_2t": "mad",
   "iso639_3": "mad",
@@ -3502,6 +3643,7 @@
  {
   "code": "mag",
   "name": "Magahi",
+  "nativeName": "मगही",
   "iso639_2b": "mag",
   "iso639_2t": "mag",
   "iso639_3": "mag",
@@ -3533,6 +3675,7 @@
  {
   "code": "mak",
   "name": "Makasar",
+  "nativeName": "Basa Mangkasaraʼ",
   "iso639_2b": "mak",
   "iso639_2t": "mak",
   "iso639_3": "mak",
@@ -3557,6 +3700,7 @@
  {
   "code": "mdf",
   "name": "Moksha",
+  "nativeName": "мокшень кяль",
   "iso639_2b": "mdf",
   "iso639_2t": "mdf",
   "iso639_3": "mdf",
@@ -3616,6 +3760,7 @@
  {
   "code": "mh",
   "name": "Marshallese",
+  "nativeName": "Kajin M̧ajeļ",
   "iso639_1": "mh",
   "iso639_2b": "mah",
   "iso639_2t": "mah",
@@ -3651,6 +3796,7 @@
  {
   "code": "min",
   "name": "Minangkabau",
+  "nativeName": "bahaso Minangkabau",
   "iso639_2b": "min",
   "iso639_2t": "min",
   "iso639_3": "min",
@@ -3763,6 +3909,7 @@
  {
   "code": "mos",
   "name": "Mossi",
+  "nativeName": "mòoré",
   "iso639_2b": "mos",
   "iso639_2t": "mos",
   "iso639_3": "mos",
@@ -3862,6 +4009,7 @@
  {
   "code": "mus",
   "name": "Muscogee",
+  "nativeName": "Mvskoke",
   "iso639_2b": "mus",
   "iso639_2t": "mus",
   "iso639_3": "mus",
@@ -3901,6 +4049,7 @@
  {
   "code": "myv",
   "name": "Erzya",
+  "nativeName": "эрзянь кель",
   "iso639_2b": "myv",
   "iso639_2t": "myv",
   "iso639_3": "myv",
@@ -3914,6 +4063,7 @@
  {
   "code": "na",
   "name": "Nauru",
+  "nativeName": "Dorerin Naoero",
   "iso639_1": "na",
   "iso639_2b": "nau",
   "iso639_2t": "nau",
@@ -3928,6 +4078,7 @@
  {
   "code": "nap",
   "name": "Neapolitan",
+  "nativeName": "Lengua napulitana",
   "iso639_2b": "nap",
   "iso639_2t": "nap",
   "iso639_3": "nap",
@@ -4053,6 +4204,7 @@
  {
   "code": "niu",
   "name": "Niuean",
+  "nativeName": "ko e vagahau Niuē",
   "iso639_2b": "niu",
   "iso639_2t": "niu",
   "iso639_3": "niu",
@@ -4132,6 +4284,7 @@
  {
   "code": "nog",
   "name": "Nogai",
+  "nativeName": "ногайша",
   "iso639_2b": "nog",
   "iso639_2t": "nog",
   "iso639_3": "nog",
@@ -4166,6 +4319,7 @@
  {
   "code": "nr",
   "name": "South Ndebele",
+  "nativeName": "isiNdebele",
   "iso639_1": "nr",
   "iso639_2b": "nbl",
   "iso639_2t": "nbl",
@@ -4215,6 +4369,7 @@
  {
   "code": "nv",
   "name": "Navajo",
+  "nativeName": "Diné bizaad",
   "iso639_1": "nv",
   "iso639_2b": "nav",
   "iso639_2t": "nav",
@@ -4226,6 +4381,7 @@
  {
   "code": "ny",
   "name": "Nyanja",
+  "nativeName": "Chicheŵa",
   "iso639_1": "ny",
   "iso639_2b": "nya",
   "iso639_2t": "nya",
@@ -4292,6 +4448,7 @@
  {
   "code": "oj",
   "name": "Ojibwa",
+  "nativeName": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
   "iso639_1": "oj",
   "iso639_2b": "oji",
   "iso639_2t": "oji",
@@ -4360,6 +4517,7 @@
  {
   "code": "otq",
   "name": "Querétaro Otomi",
+  "nativeName": "Hñähñu",
   "iso639_3": "otq",
   "script": "Latn",
   "direction": "ltr",
@@ -4391,6 +4549,7 @@
  {
   "code": "pag",
   "name": "Pangasinan",
+  "nativeName": "Pangasinan",
   "iso639_2b": "pag",
   "iso639_2t": "pag",
   "iso639_3": "pag",
@@ -4407,6 +4566,7 @@
  {
   "code": "pam",
   "name": "Pampanga",
+  "nativeName": "Kapampángan",
   "iso639_2b": "pam",
   "iso639_2t": "pam",
   "iso639_3": "pam",
@@ -4417,6 +4577,7 @@
  {
   "code": "pap",
   "name": "Papiamento",
+  "nativeName": "Papiamentu",
   "iso639_2b": "pap",
   "iso639_2t": "pap",
   "iso639_3": "pap",
@@ -4442,6 +4603,17 @@
   ],
   "direction": "rtl",
   "defaultLocale": "pbt-AF"
+ },
+ {
+  "code": "pi",
+  "name": "Pali",
+  "iso639_1": "pi",
+  "iso639_2b": "pli",
+  "iso639_2t": "pli",
+  "iso639_3": "pli",
+  "script": "Latn",
+  "direction": "ltr",
+  "defaultLocale": "pi-GB"
  },
  {
   "code": "pl",
@@ -4682,6 +4854,7 @@
  {
   "code": "rue",
   "name": "Rusyn",
+  "nativeName": "русиньскый язык",
   "iso639_3": "rue",
   "script": "Cyrl",
   "direction": "ltr",
@@ -4690,6 +4863,7 @@
  {
   "code": "rup",
   "name": "Aromanian",
+  "nativeName": "armãneashti",
   "iso639_2b": "rup",
   "iso639_2t": "rup",
   "iso639_3": "rup",
@@ -4724,6 +4898,7 @@
  {
   "code": "ryu",
   "name": "Central Okinawan",
+  "nativeName": "うちなーぐち",
   "iso639_3": "ryu",
   "script": "Kana",
   "direction": "ltr",
@@ -4828,6 +5003,7 @@
  {
   "code": "sco",
   "name": "Scots",
+  "nativeName": "Scots",
   "iso639_2b": "sco",
   "iso639_2t": "sco",
   "iso639_3": "sco",
@@ -4977,6 +5153,7 @@
  {
   "code": "sm",
   "name": "Samoan",
+  "nativeName": "Gagana Sāmoa",
   "iso639_1": "sm",
   "iso639_2b": "smo",
   "iso639_2t": "smo",
@@ -4996,6 +5173,7 @@
  {
   "code": "sma",
   "name": "Southern Sami",
+  "nativeName": "åarjelsaemien gïele",
   "iso639_2b": "sma",
   "iso639_2t": "sma",
   "iso639_3": "sma",
@@ -5006,6 +5184,7 @@
  {
   "code": "smj",
   "name": "Lule Sami",
+  "nativeName": "julevsámegiella",
   "iso639_2b": "smj",
   "iso639_2t": "smj",
   "iso639_3": "smj",
@@ -5027,6 +5206,7 @@
  {
   "code": "sms",
   "name": "Skolt Sami",
+  "nativeName": "nuõʹrttsääʹmǩiõll",
   "iso639_2b": "sms",
   "iso639_2t": "sms",
   "iso639_3": "sms",
@@ -5144,6 +5324,7 @@
  {
   "code": "ss",
   "name": "Swati",
+  "nativeName": "siSwati",
   "iso639_1": "ss",
   "iso639_2b": "ssw",
   "iso639_2t": "ssw",
@@ -5370,6 +5551,7 @@
  {
   "code": "tet",
   "name": "Tetum",
+  "nativeName": "Tetun",
   "iso639_2b": "tet",
   "iso639_2t": "tet",
   "iso639_3": "tet",
@@ -5545,6 +5727,7 @@
  {
   "code": "tpi",
   "name": "Tok Pisin",
+  "nativeName": "Tok Pisin",
   "iso639_2b": "tpi",
   "iso639_2t": "tpi",
   "iso639_3": "tpi",
@@ -5587,6 +5770,7 @@
  {
   "code": "ts",
   "name": "Tsonga",
+  "nativeName": "Xitsonga",
   "iso639_1": "ts",
   "iso639_2b": "tso",
   "iso639_2t": "tso",
@@ -5629,6 +5813,7 @@
  {
   "code": "tum",
   "name": "Tumbuka",
+  "nativeName": "Chitumbuka",
   "iso639_2b": "tum",
   "iso639_2t": "tum",
   "iso639_3": "tum",
@@ -5658,6 +5843,7 @@
  {
   "code": "tw",
   "name": "Akan",
+  "nativeName": "Twi",
   "iso639_1": "tw",
   "iso639_2b": "twi",
   "iso639_2t": "twi",
@@ -5669,6 +5855,7 @@
  {
   "code": "ty",
   "name": "Tahitian",
+  "nativeName": "reo Tahiti",
   "iso639_1": "ty",
   "iso639_2b": "tah",
   "iso639_2t": "tah",
@@ -5712,6 +5899,7 @@
  {
   "code": "udm",
   "name": "Udmurt",
+  "nativeName": "удмурт кыл",
   "iso639_2b": "udm",
   "iso639_2t": "udm",
   "iso639_3": "udm",
@@ -5769,6 +5957,7 @@
  {
   "code": "umb",
   "name": "Umbundu",
+  "nativeName": "Úmbúndú",
   "iso639_2b": "umb",
   "iso639_2t": "umb",
   "iso639_3": "umb",
@@ -5852,6 +6041,7 @@
  {
   "code": "ve",
   "name": "Venda",
+  "nativeName": "Tshivenḓa",
   "iso639_1": "ve",
   "iso639_2b": "ven",
   "iso639_2t": "ven",
@@ -5908,6 +6098,7 @@
  {
   "code": "vo",
   "name": "Volapük",
+  "nativeName": "Volapük",
   "iso639_1": "vo",
   "iso639_2b": "vol",
   "iso639_2t": "vol",
@@ -5919,6 +6110,7 @@
  {
   "code": "vot",
   "name": "Votic",
+  "nativeName": "vad̕d̕a tšeeli",
   "iso639_2b": "vot",
   "iso639_2t": "vot",
   "iso639_3": "vot",
@@ -5938,6 +6130,7 @@
  {
   "code": "wa",
   "name": "Walloon",
+  "nativeName": "walon",
   "iso639_1": "wa",
   "iso639_2b": "wln",
   "iso639_2t": "wln",
@@ -5998,6 +6191,7 @@
  {
   "code": "wuu",
   "name": "Wu Chinese",
+  "nativeName": "吴语",
   "iso639_3": "wuu",
   "script": "Hans",
   "direction": "ltr",
@@ -6087,6 +6281,7 @@
  {
   "code": "yua",
   "name": "Yucateco",
+  "nativeName": "màaya t'àan",
   "iso639_3": "yua",
   "script": "Latn",
   "direction": "ltr",
