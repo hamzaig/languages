@@ -5,7 +5,7 @@
 [![tests](https://github.com/hamzaig/languages/actions/workflows/test.yml/badge.svg)](https://github.com/hamzaig/languages/actions/workflows/test.yml)
 [![license](https://img.shields.io/npm/l/languages-details)](LICENSE)
 
-**Which translation, speech, OCR and LLM services support a language, and what code does each one expect?** One package answers that for 39 services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). It also gives you names, native names, RTL/LTR, ISO 639 codes and plural rules for 400+ languages.
+**Which translation, speech, OCR and LLM services support a language, and what code does each one expect?** One package answers that for 39 services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). It also gives you language codes (ISO 639-1, 639-2, 639-3 and BCP 47), names, native names, RTL/LTR and plural rules for 400+ languages.
 
 **[Try it in the browser](https://hamzaig.github.io/languages/)**, or in a terminal without installing anything:
 
@@ -225,6 +225,26 @@ const googleTts = await res.json(); // { id, name, docs, updatedAt, languages: [
 - `data/services/<id>.json`: one file per service (the ids are in the table above)
 
 Pin a version (`@2.0.0`) in production. `@2` always serves the latest 2.x.
+
+## Coming from iso-639-1
+
+[`iso-639-1`](https://www.npmjs.com/package/iso-639-1) is a good choice if you only need the names of two-letter codes: it is about a third of the size of this core. Switch when you also need regional tags such as `pt-BR`, three-letter codes, text direction, or the code a translation or speech API expects.
+
+| `iso-639-1` | `languages-details` |
+|---|---|
+| `ISO6391.getName("ur")` | `getLanguageName("ur")` |
+| `ISO6391.getNativeName("ur")` | `getNativeName("ur")` |
+| `ISO6391.getCode("Urdu")` | `searchLanguages("Urdu")[0]?.code` (also finds partial names) |
+| `ISO6391.validate("ur")` | `isValid("ur")` (also accepts `ur-PK` and `urd`) |
+| `ISO6391.getLanguages(["en", "ur"])` | `["en", "ur"].map(getLanguage)` |
+| `ISO6391.getAllCodes()` | `getAllLanguages().filter((l) => l.iso639_1).map((l) => l.code)` |
+
+What differs:
+
+- An unknown code gives `null`, not `""`.
+- Some English names follow Unicode CLDR: `bn` is "Bangla", `or` is "Odia". `tl` resolves to `fil` (Filipino).
+- `getNativeName()` is `null` for some smaller languages.
+- Seven rarely used codes are not in the core: `ae`, `av`, `cu`, `ho`, `ii`, `ik` and `pi`. `getIso639()` from `languages-details/iso639-3` has them.
 
 ## Migrating from v1
 

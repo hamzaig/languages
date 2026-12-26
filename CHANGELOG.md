@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.2
+
+- `searchLanguages()` puts an exact name first: "Malay" gave Malayalam and "Norwegian" gave Norwegian Bokmål. It also knows Chichewa, Twi, Ossetian and a few more names.
+- README: how to switch from `iso-639-1`. Shorter npm description and clearer keywords.
+
 ## 2.1.1
 
 ### Fixed

@@ -122,17 +122,24 @@ export function getAllLanguages() {
 
 // Common names that differ from the CLDR name.
 const ALIASES = {
+  ak: ["twi"],
   bn: ["bengali"],
   ca: ["valencian"],
   ckb: ["sorani"],
   es: ["castilian"],
   fa: ["farsi"],
   fil: ["tagalog"],
+  kj: ["kwanyama"],
   ku: ["kurmanji"],
   ky: ["kirghiz"],
   my: ["myanmar"],
+  nd: ["northern ndebele"],
   nl: ["flemish"],
+  nr: ["southern ndebele"],
+  ny: ["chichewa", "chewa"],
+  oj: ["ojibwe"],
   or: ["oriya"],
+  os: ["ossetian"],
   pa: ["panjabi"],
   ps: ["pushto"],
   ro: ["moldovan"],
@@ -145,7 +152,7 @@ const fold = (s) => s.normalize("NFD").replace(/\p{Script=Inherited}/gu, "").toL
 
 /**
  * Languages whose English, native or common name ("Farsi", "Mandarin") contains the query.
- * Case and accents are ignored. Prefix matches come first.
+ * Case and accents are ignored. Exact matches come first, then prefix matches.
  */
 export function searchLanguages(query) {
   load();
@@ -155,7 +162,7 @@ export function searchLanguages(query) {
   for (const l of list) {
     const names = [l.name, l.nativeName].filter(Boolean).map(fold);
     const aliases = ALIASES[l.code] ?? [];
-    const rank = l.code === q || aliases.includes(q) ? 0 : names.some((n) => n.startsWith(q)) ? 1 : names.some((n) => n.includes(q)) || aliases.some((n) => n.startsWith(q)) ? 2 : -1;
+    const rank = l.code === q || names.includes(q) || aliases.includes(q) ? 0 : names.some((n) => n.startsWith(q)) ? 1 : names.some((n) => n.includes(q)) || aliases.some((n) => n.startsWith(q)) ? 2 : -1;
     if (rank >= 0) hits.push([rank, l]);
   }
   return hits.sort((a, b) => a[0] - b[0]).map((h) => h[1]);

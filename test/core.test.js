@@ -77,7 +77,7 @@ test("search", () => {
   assert.equal(L.searchLanguages("Urdu")[0].code, "ur");
   assert.equal(L.searchLanguages("español")[0].code, "es");
   assert.deepEqual(L.searchLanguages(""), []);
-  for (const [q, code] of [["farsi", "fa"], ["Mandarin", "zh"], ["tagalog", "fil"], ["flemish", "nl"], ["bengali", "bn"], ["espanol", "es"], ["turkce", "tr"], ["हिन्दी", "hi"]]) {
+  for (const [q, code] of [["farsi", "fa"], ["Mandarin", "zh"], ["tagalog", "fil"], ["flemish", "nl"], ["bengali", "bn"], ["espanol", "es"], ["turkce", "tr"], ["हिन्दी", "hi"], ["Malay", "ms"], ["Norwegian", "no"], ["Chichewa", "ny"]]) {
     assert.equal(L.searchLanguages(q)[0]?.code, code, q);
   }
 });
