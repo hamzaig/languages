@@ -96,7 +96,9 @@ googleTranslate.languages;           // [{ code: "af", tag: "af", models: ["nmt"
 googleTranslate.updatedAt;           // "2026-12-13"
 ```
 
-Matching follows BCP 47. An exact match wins. Otherwise the same language **and script** is required, so `zh-TW` never resolves to Simplified Chinese. After that, the same region is preferred, then a region-less entry, then the language's most likely region.
+Matching follows BCP 47. An exact match wins. Otherwise the same language **and script** is required, so `zh-TW` never resolves to Simplified Chinese. After that, the same region is preferred, then a region-less entry, then the language's most likely region. `no` and `nb` stand in for each other.
+
+Speech is looser, because audio has no script. Speech-to-text falls back to the same language in any script, so `zh-TW` gives `zh` for Whisper (the transcript may be in Simplified Chinese). In text-to-speech, Chinese tags can use a plain `zh` entry. In both, `yue` and `zh-HK` stand in for each other.
 
 Each service object has `id`, `name`, `provider`, `category`, `docs` (the official source), `method` (`api`, `docs` or `static`), `updatedAt`, `languages`, and the methods `supports()`, `getCode()`, `getLanguage()` and `getVoices()`.
 

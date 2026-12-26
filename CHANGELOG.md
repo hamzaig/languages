@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.1
+
+### Fixed
+
+- **Norwegian:** `no` and `nb` now find each other. `deepl.getCode("no")` returned `null` although DeepL lists `NB`. `matchLanguage()` does the same.
+- **Cantonese speech:** `yue` and `zh-HK` now find each other in speech services, whichever one the provider lists. `zh-HK` no longer returns a Mandarin code in Google Speech-to-Text and Amazon Transcribe.
+- **Speech-to-text ignores the script when nothing closer fits:** `zh-TW` works with Whisper and others that only list `zh`. The transcript may come back in another script. In text-to-speech, Chinese tags can use a provider's plain `zh` entry. Translation and OCR still never cross scripts.
+- **Search** ignores accents (`espanol`, `turkce`) and knows common names such as Farsi, Mandarin, Tagalog, Flemish and Bengali. The command line and demo site use it too.
+
 ## 2.1.0
 
 ### Fixed

@@ -42,9 +42,10 @@ test("getCode returns the provider's own code", () => {
   assert.equal(papago.supports("ko"), true);
 });
 
-test("script mismatch never matches", () => {
+test("script mismatch never matches (translation, OCR, LLM)", () => {
   // Serbian Cyrillic must not resolve to a Latin-only entry and vice versa.
   for (const s of getServices()) {
+    if (["stt", "tts"].includes(s.category)) continue; // speech: see the last test
     const e = s.getLanguage("zh-Hant");
     if (e) assert.notEqual(new Intl.Locale(e.tag).maximize().script, "Hans", `${s.id} -> ${e.tag}`);
   }
@@ -91,4 +92,39 @@ test("findCommonServices needs every language", () => {
   assert.ok(ids.includes("google-translate"));
   assert.ok(!ids.includes("papago"));
   assert.deepEqual(findCommonServices([]), []);
+});
+
+const codeOf = (id, tag) => getService(id).getCode(tag);
+
+test("Norwegian: no and nb stand in for each other", () => {
+  assert.equal(codeOf("deepl", "no"), "NB");
+  assert.equal(codeOf("nllb-200", "no"), "nob_Latn");
+  assert.equal(codeOf("azure-tts", "no-NO"), "nb-NO");
+  assert.equal(codeOf("google-translate", "nb"), "no");
+  assert.equal(codeOf("openai-whisper", "nb-NO"), "no");
+  // Both listed: each keeps its own code.
+  assert.equal(codeOf("baidu-translate", "no"), "nor");
+  assert.equal(codeOf("baidu-translate", "nb"), "nob");
+});
+
+test("Cantonese speech: yue and zh-HK stand in for each other", () => {
+  assert.equal(codeOf("azure-tts", "yue"), "zh-HK");
+  assert.equal(codeOf("deepgram-stt", "yue"), "zh-HK");
+  assert.equal(codeOf("aws-polly", "yue"), "yue-CN");
+  assert.equal(codeOf("openai-whisper", "zh-HK"), "yue");
+  assert.equal(codeOf("google-stt", "zh-HK"), "yue-Hant-HK");
+  assert.equal(codeOf("aws-transcribe", "zh-HK"), "zh-HK");
+  // No Cantonese: not Mandarin instead. Text is written Chinese, so it keeps its own rule.
+  assert.equal(codeOf("gladia", "zh-HK"), null);
+  assert.equal(codeOf("google-translate", "zh-HK"), "zh-TW");
+  assert.equal(codeOf("papago", "yue"), null);
+});
+
+test("speech is matched without the script, text is not", () => {
+  assert.equal(codeOf("openai-whisper", "zh-TW"), "zh");
+  assert.equal(codeOf("openai-whisper", "sr-Latn"), "sr");
+  assert.equal(codeOf("elevenlabs-tts", "zh-TW"), "zh");
+  assert.equal(codeOf("aws-polly", "zh-TW"), null);
+  assert.equal(codeOf("elevenlabs-tts", "ur-Latn"), null);
+  assert.equal(codeOf("google-translate", "sr-Latn"), null);
 });

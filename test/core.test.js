@@ -77,6 +77,9 @@ test("search", () => {
   assert.equal(L.searchLanguages("Urdu")[0].code, "ur");
   assert.equal(L.searchLanguages("español")[0].code, "es");
   assert.deepEqual(L.searchLanguages(""), []);
+  for (const [q, code] of [["farsi", "fa"], ["Mandarin", "zh"], ["tagalog", "fil"], ["flemish", "nl"], ["bengali", "bn"], ["espanol", "es"], ["turkce", "tr"], ["हिन्दी", "hi"]]) {
+    assert.equal(L.searchLanguages(q)[0]?.code, code, q);
+  }
 });
 
 test("CommonJS build matches ESM", () => {
@@ -97,6 +100,9 @@ test("matchLanguage", () => {
   assert.equal(L.matchLanguage("pt-BR", ["pt-PT", "pt-BR"]), "pt-BR");
   assert.equal(L.matchLanguage("zh-TW", ["zh-CN"]), null);
   assert.equal(L.matchLanguage("zh-HK", ["zh-Hans", "zh-Hant"]), "zh-Hant");
+  assert.equal(L.matchLanguage("no", ["en", "nb"]), "nb");
+  assert.equal(L.matchLanguage("nb-NO", ["en", "no"]), "no");
+  assert.equal(L.matchLanguage("nn", ["en", "nb"]), null);
   assert.equal(L.matchLanguage("ja", ["en"], "en"), "en");
   assert.equal(L.matchLanguage(null, ["en"], "en"), "en");
 });

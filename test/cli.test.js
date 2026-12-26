@@ -13,6 +13,12 @@ test("shows a language by name", () => {
   assert.match(r.stdout, /Google Cloud Translation +ur/);
 });
 
+test("finds a language by its common name", () => {
+  const r = run("farsi");
+  assert.equal(r.status, 0);
+  assert.match(r.stdout, /^Persian/);
+});
+
 test("--json, --category and --all", () => {
   const r = JSON.parse(run("ko", "ur", "-c", "translation", "--all", "--json").stdout);
   assert.deepEqual(r.languages.map((l) => l.tag), ["ko", "ur"]);

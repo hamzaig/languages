@@ -35,14 +35,22 @@ export function expand(tag) {
 /**
  * The item whose tag fits best: same language and script required, then the same region,
  * then a region-less item, then the language's most likely region. null when nothing fits.
+ * "no" and "nb" (Norwegian Bokmål) stand in for each other when only one of them is listed.
+ * `anyScript` drops the script requirement.
  */
-export function closest(tag, items, tagOf) {
+export function closest(tag, items, tagOf, anyScript = false) {
+  const hit = pick(tag, items, tagOf, anyScript);
+  if (hit || !/^(no|nb)(-|$)/.test(tag)) return hit;
+  return pick((tag.startsWith("no") ? "nb" : "no") + tag.slice(2), items, tagOf, anyScript);
+}
+
+function pick(tag, items, tagOf, anyScript) {
   const want = expand(tag);
   let best = null;
   let bestScore = -1;
   for (const item of items) {
     const have = expand(tagOf(item));
-    if (have.language !== want.language || have.script !== want.script) continue;
+    if (have.language !== want.language || (!anyScript && have.script !== want.script)) continue;
     const score = have.region && have.region === want.region ? 3 : !have.region ? 2 : have.region === want.likelyRegion ? 1 : 0;
     if (score > bestScore) {
       best = item;

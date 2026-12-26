@@ -1,6 +1,6 @@
 {
   "name": "languages-details",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Language codes, names, native names, RTL/LTR, ISO 639, CLDR plural rules, and up-to-date language support for 39 translation, speech-to-text, text-to-speech, OCR and LLM services (Google, Azure, AWS, DeepL, OpenAI, ElevenLabs, Deepgram and more). Tree-shakeable: the core is small; service data loads only when you import it.",
   "type": "module",
   "main": "./dist/index.cjs",

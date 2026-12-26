@@ -120,7 +120,7 @@ findCommonServices(["ur", "ar", "en"], { category: "tts" });</code></pre>
 
 <h2>Where the data comes from</h2>
 <p>Each list is read from the provider's own API or documentation, linked from the service name above. The newest check was on <time datetime="${updated}">${updated}</time>. It covers ${services.length} services and ${voices.toLocaleString("en")} named voices. A listed language is not a promise of quality, so test with your own text or audio before you commit to a service.</p>
-<p>If you ask for Urdu in Pakistan and a service only has Urdu for India, you get that one, because it is the same language in the same script. Traditional and Simplified Chinese are never swapped. Found a mistake or a missing service? <a href="${REPO}/issues">Open an issue</a>. If the package saves you time, <a href="${REPO}">star it on GitHub</a> so others can find it.</p>
+<p>If you ask for Urdu in Pakistan and a service only has Urdu for India, you get that one, because it is the same language in the same script. For translation and OCR, Traditional and Simplified Chinese are never swapped. Found a mistake or a missing service? <a href="${REPO}/issues">Open an issue</a>. If the package saves you time, <a href="${REPO}">star it on GitHub</a> so others can find it.</p>
 
 <h2>All ${languages.length} languages</h2>
 <details><summary>Show how many services support each language</summary>
