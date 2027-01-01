@@ -6,7 +6,7 @@
  "docs": "https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md",
  "api": "https://huggingface.co/rhasspy/piper-voices/raw/main/voices.json",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "af_ZA",
@@ -37,6 +37,20 @@
    "tag": "ar-JO"
   },
   {
+   "code": "as_IN",
+   "voices": [
+    {
+     "name": "as_IN-rasa_female-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "as_IN-rasa_male-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "as-IN"
+  },
+  {
    "code": "bg_BG",
    "voices": [
     {
@@ -55,6 +69,20 @@
     }
    ],
    "tag": "bn-BD"
+  },
+  {
+   "code": "bn_IN",
+   "voices": [
+    {
+     "name": "bn_IN-rasa_female-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "bn_IN-rasa_male-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "bn-IN"
   },
   {
    "code": "ca_ES",
@@ -228,6 +256,10 @@
      "quality": "low"
     },
     {
+     "name": "en_GB-southern_english_female-medium",
+     "quality": "medium"
+    },
+    {
      "name": "en_GB-vctk-medium",
      "quality": "medium"
     }
@@ -254,8 +286,8 @@
      "quality": "medium"
     },
     {
-     "name": "en_US-danny-low",
-     "quality": "low"
+     "name": "en_US-danny-medium",
+     "quality": "medium"
     },
     {
      "name": "en_US-hfc_female-medium",
@@ -370,20 +402,12 @@
    "code": "es_ES",
    "voices": [
     {
-     "name": "es_ES-carlfm-x_low",
-     "quality": "x_low"
+     "name": "es_ES-carlfm-medium",
+     "quality": "medium"
     },
     {
      "name": "es_ES-davefx-medium",
      "quality": "medium"
-    },
-    {
-     "name": "es_ES-mls_10246-low",
-     "quality": "low"
-    },
-    {
-     "name": "es_ES-mls_9972-low",
-     "quality": "low"
     },
     {
      "name": "es_ES-sharvard-medium",
@@ -482,16 +506,12 @@
    "code": "fr_FR",
    "voices": [
     {
-     "name": "fr_FR-gilles-low",
-     "quality": "low"
+     "name": "fr_FR-gilles-medium",
+     "quality": "medium"
     },
     {
      "name": "fr_FR-mls-medium",
      "quality": "medium"
-    },
-    {
-     "name": "fr_FR-mls_1840-low",
-     "quality": "low"
     },
     {
      "name": "fr_FR-siwis-low",
@@ -541,6 +561,14 @@
     },
     {
      "name": "hi_IN-priyamvada-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "hi_IN-rasa_female-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "hi_IN-rasa_male-medium",
      "quality": "medium"
     },
     {
@@ -604,6 +632,10 @@
      "quality": "medium"
     },
     {
+     "name": "is_IS-talromur-medium",
+     "quality": "medium"
+    },
+    {
      "name": "is_IS-ugla-medium",
      "quality": "medium"
     }
@@ -637,6 +669,10 @@
    "voices": [
     {
      "name": "ja_JP-hi_fi_captain-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "ja_JP-kokoro-medium",
      "quality": "medium"
     }
    ],
@@ -742,6 +778,10 @@
      "quality": "medium"
     },
     {
+     "name": "ml_IN-google-medium",
+     "quality": "medium"
+    },
+    {
      "name": "ml_IN-meera-medium",
      "quality": "medium"
     }
@@ -814,14 +854,6 @@
      "quality": "medium"
     },
     {
-     "name": "nl_NL-mls_5809-low",
-     "quality": "low"
-    },
-    {
-     "name": "nl_NL-mls_7432-low",
-     "quality": "low"
-    },
-    {
      "name": "nl_NL-pim-medium",
      "quality": "medium"
     },
@@ -847,12 +879,22 @@
    "tag": "no-NO"
   },
   {
-   "code": "pl_PL",
+   "code": "or_IN",
    "voices": [
     {
-     "name": "pl_PL-bass-high",
-     "quality": "high"
+     "name": "or_IN-rasa_female-medium",
+     "quality": "medium"
     },
+    {
+     "name": "or_IN-rasa_male-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "or-IN"
+  },
+  {
+   "code": "pl_PL",
+   "voices": [
     {
      "name": "pl_PL-darkman-medium",
      "quality": "medium"
@@ -864,10 +906,6 @@
     {
      "name": "pl_PL-mc_speech-medium",
      "quality": "medium"
-    },
-    {
-     "name": "pl_PL-mls_6892-low",
-     "quality": "low"
     }
    ],
    "tag": "pl-PL"
@@ -880,8 +918,8 @@
      "quality": "medium"
     },
     {
-     "name": "pt_BR-edresson-low",
-     "quality": "low"
+     "name": "pt_BR-edresson-medium",
+     "quality": "medium"
     },
     {
      "name": "pt_BR-faber-medium",
@@ -927,6 +965,10 @@
     },
     {
      "name": "ru_RU-irina-medium",
+     "quality": "medium"
+    },
+    {
+     "name": "ru_RU-natasha-medium",
      "quality": "medium"
     },
     {
@@ -987,6 +1029,16 @@
    "tag": "sr-RS"
   },
   {
+   "code": "st_ZA",
+   "voices": [
+    {
+     "name": "st_ZA-google-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "st-ZA"
+  },
+  {
    "code": "sv_SE",
    "voices": [
     {
@@ -1028,6 +1080,10 @@
    "code": "te_IN",
    "voices": [
     {
+     "name": "te_IN-google-medium",
+     "quality": "medium"
+    },
+    {
      "name": "te_IN-maya-medium",
      "quality": "medium"
     },
@@ -1053,6 +1109,16 @@
    "tag": "th-TH"
   },
   {
+   "code": "tn_ZA",
+   "voices": [
+    {
+     "name": "tn_ZA-google-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "tn-ZA"
+  },
+  {
    "code": "tr_TR",
    "voices": [
     {
@@ -1061,6 +1127,16 @@
     }
    ],
    "tag": "tr-TR"
+  },
+  {
+   "code": "tt_RU",
+   "voices": [
+    {
+     "name": "tt_RU-issai_female-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "tt-RU"
   },
   {
    "code": "uk_UA",
@@ -1107,16 +1183,6 @@
    "tag": "ur-PK"
   },
   {
-   "code": "uz_UZ",
-   "voices": [
-    {
-     "name": "uz_UZ-cv30fd02-medium",
-     "quality": "medium"
-    }
-   ],
-   "tag": "uz-UZ"
-  },
-  {
    "code": "vi_VN",
    "voices": [
     {
@@ -1133,6 +1199,16 @@
     }
    ],
    "tag": "vi-VN"
+  },
+  {
+   "code": "xh_ZA",
+   "voices": [
+    {
+     "name": "xh_ZA-google-medium",
+     "quality": "medium"
+    }
+   ],
+   "tag": "xh-ZA"
   },
   {
    "code": "zh_CN",

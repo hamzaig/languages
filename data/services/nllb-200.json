@@ -6,7 +6,7 @@
  "docs": "https://huggingface.co/facebook/nllb-200-distilled-600M",
  "source": "https://raw.githubusercontent.com/huggingface/transformers/main/src/transformers/models/nllb/tokenization_nllb.py",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "ace_Arab",

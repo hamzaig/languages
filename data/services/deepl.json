@@ -6,7 +6,7 @@
  "docs": "https://developers.deepl.com/docs/getting-started/supported-languages",
  "api": "https://developers.deepl.com/.well-known/search?q=supported%20languages%20list%20Arabic%20Bengali",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "ACE",

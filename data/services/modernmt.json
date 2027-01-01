@@ -6,7 +6,7 @@
  "docs": "https://www.modernmt.com/api/#languages",
  "api": "https://api.modernmt.com/translate/languages",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "azb",

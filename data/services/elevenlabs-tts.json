@@ -5,7 +5,7 @@
  "category": "tts",
  "docs": "https://elevenlabs.io/docs/models",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "ace",
@@ -622,16 +622,6 @@
    "tag": "lv"
   },
   {
-   "code": "ln",
-   "models": [
-    "v4",
-    "v4 Turbo",
-    "v3",
-    "v3 Conversational"
-   ],
-   "tag": "ln"
-  },
-  {
    "code": "lt",
    "models": [
     "v4",
@@ -1206,6 +1196,14 @@
     "v3 Conversational"
    ],
    "tag": "ny"
+  },
+  {
+   "code": "ln",
+   "models": [
+    "v3",
+    "v3 Conversational"
+   ],
+   "tag": "ln"
   }
  ]
 }

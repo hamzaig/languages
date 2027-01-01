@@ -6,7 +6,7 @@
  "docs": "https://platform.openai.com/docs/guides/speech-to-text#supported-languages",
  "source": "https://raw.githubusercontent.com/openai/whisper/main/whisper/tokenizer.py",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "en",

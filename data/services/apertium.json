@@ -6,7 +6,7 @@
  "docs": "https://wiki.apertium.org/wiki/List_of_language_pairs",
  "api": "https://apertium.org/apy/listPairs",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "afr",
