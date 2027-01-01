@@ -6,7 +6,7 @@
  "docs": "https://learn.microsoft.com/en-us/azure/ai-services/translator/language-support",
  "api": "https://api.cognitive.microsofttranslator.com/languages?api-version=3.0",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "af",

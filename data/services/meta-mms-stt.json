@@ -6,7 +6,7 @@
  "docs": "https://github.com/facebookresearch/fairseq/tree/main/examples/mms",
  "source": "https://dl.fbaipublicfiles.com/mms/misc/language_coverage_mms.html",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "abi",

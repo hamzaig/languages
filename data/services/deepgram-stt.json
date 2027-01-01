@@ -5,12 +5,13 @@
  "category": "stt",
  "docs": "https://developers.deepgram.com/docs/models-languages-overview",
  "method": "docs",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "en",
    "models": [
     "flux-general-en",
+    "flux-general-multi-v1.5",
     "flux-general-multi",
     "nova-3",
     "nova-3-medical",
@@ -44,8 +45,414 @@
    "tag": "en"
   },
   {
+   "code": "af",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "af"
+  },
+  {
+   "code": "ar",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "ar"
+  },
+  {
+   "code": "be",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "be"
+  },
+  {
+   "code": "bn",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "bn"
+  },
+  {
+   "code": "bs",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "bs"
+  },
+  {
+   "code": "bg",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "bg"
+  },
+  {
+   "code": "ca",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ca"
+  },
+  {
+   "code": "zh-HK",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "zh-HK"
+  },
+  {
+   "code": "zh-CN",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "zh-CN"
+  },
+  {
+   "code": "hr",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "hr"
+  },
+  {
+   "code": "cs",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "cs"
+  },
+  {
+   "code": "da",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "da"
+  },
+  {
+   "code": "nl",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "nl"
+  },
+  {
+   "code": "et",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "et"
+  },
+  {
+   "code": "fi",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "fi"
+  },
+  {
+   "code": "nl-BE",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "nl-BE"
+  },
+  {
+   "code": "fr",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "fr"
+  },
+  {
+   "code": "gl",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "gl"
+  },
+  {
+   "code": "de",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "de"
+  },
+  {
+   "code": "el",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "el"
+  },
+  {
+   "code": "gu",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "gu"
+  },
+  {
+   "code": "he",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "he"
+  },
+  {
+   "code": "hi",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "hi"
+  },
+  {
+   "code": "hu",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "hu"
+  },
+  {
+   "code": "id",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "id"
+  },
+  {
+   "code": "it",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "it"
+  },
+  {
+   "code": "ja",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "ja"
+  },
+  {
+   "code": "kn",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "kn"
+  },
+  {
+   "code": "ko",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "ko"
+  },
+  {
+   "code": "lv",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "lv"
+  },
+  {
+   "code": "lt",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "lt"
+  },
+  {
+   "code": "mk",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "mk"
+  },
+  {
+   "code": "ms",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ms"
+  },
+  {
+   "code": "mr",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "mr"
+  },
+  {
+   "code": "no",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "no"
+  },
+  {
+   "code": "fa",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "fa"
+  },
+  {
+   "code": "pl",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pl"
+  },
+  {
+   "code": "pt",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "enhanced",
+    "base"
+   ],
+   "tag": "pt"
+  },
+  {
+   "code": "ro",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "ro"
+  },
+  {
+   "code": "ru",
+   "models": [
+    "flux-general-multi-v1.5",
+    "flux-general-multi",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "ru"
+  },
+  {
+   "code": "sr",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "sr"
+  },
+  {
+   "code": "sk",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2"
+   ],
+   "tag": "sk"
+  },
+  {
+   "code": "sl",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "sl"
+  },
+  {
    "code": "es",
    "models": [
+    "flux-general-multi-v1.5",
     "flux-general-multi",
     "nova-3",
     "nova-2",
@@ -56,150 +463,94 @@
    "tag": "es"
   },
   {
-   "code": "fr",
+   "code": "sv",
    "models": [
-    "flux-general-multi",
+    "flux-general-multi-v1.5",
     "nova-3",
     "nova-2",
     "enhanced",
     "base"
    ],
-   "tag": "fr"
+   "tag": "sv"
   },
   {
-   "code": "de",
+   "code": "tl",
    "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "de"
-  },
-  {
-   "code": "hi",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "hi"
-  },
-  {
-   "code": "ru",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "base"
-   ],
-   "tag": "ru"
-  },
-  {
-   "code": "pt",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "pt"
-  },
-  {
-   "code": "ja",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "ja"
-  },
-  {
-   "code": "it",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "it"
-  },
-  {
-   "code": "nl",
-   "models": [
-    "flux-general-multi",
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "nl"
-  },
-  {
-   "code": "af",
-   "models": [
+    "flux-general-multi-v1.5",
     "nova-3"
    ],
-   "tag": "af"
+   "tag": "fil"
   },
   {
-   "code": "ar",
+   "code": "ta",
    "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "enhanced"
+   ],
+   "tag": "ta"
+  },
+  {
+   "code": "te",
+   "models": [
+    "flux-general-multi-v1.5",
     "nova-3"
    ],
-   "tag": "ar"
+   "tag": "te"
   },
   {
-   "code": "be",
+   "code": "th",
    "models": [
-    "nova-3"
-   ],
-   "tag": "be"
-  },
-  {
-   "code": "bn",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "bn"
-  },
-  {
-   "code": "bs",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "bs"
-  },
-  {
-   "code": "bg",
-   "models": [
+    "flux-general-multi-v1.5",
     "nova-3",
     "nova-2"
    ],
-   "tag": "bg"
+   "tag": "th"
   },
   {
-   "code": "ca",
+   "code": "tr",
    "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "tr"
+  },
+  {
+   "code": "uk",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3",
+    "nova-2",
+    "base"
+   ],
+   "tag": "uk"
+  },
+  {
+   "code": "vi",
+   "models": [
+    "flux-general-multi-v1.5",
     "nova-3",
     "nova-2"
    ],
-   "tag": "ca"
+   "tag": "vi"
   },
   {
-   "code": "zh-HK",
+   "code": "xh",
    "models": [
-    "nova-3",
-    "nova-2"
+    "flux-general-multi-v1.5",
+    "nova-3"
    ],
-   "tag": "zh-HK"
+   "tag": "xh"
+  },
+  {
+   "code": "zu",
+   "models": [
+    "flux-general-multi-v1.5",
+    "nova-3"
+   ],
+   "tag": "zu"
   },
   {
    "code": "zh",
@@ -210,46 +561,12 @@
    "tag": "zh"
   },
   {
-   "code": "zh-CN",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "base"
-   ],
-   "tag": "zh-CN"
-  },
-  {
    "code": "zh-Hans",
    "models": [
     "nova-3",
     "nova-2"
    ],
    "tag": "zh-Hans"
-  },
-  {
-   "code": "hr",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "hr"
-  },
-  {
-   "code": "cs",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "cs"
-  },
-  {
-   "code": "da",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "da"
   },
   {
    "code": "en-US",
@@ -337,268 +654,6 @@
     "nova-3-pharma"
    ],
    "tag": "en-CA"
-  },
-  {
-   "code": "et",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "et"
-  },
-  {
-   "code": "fi",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "fi"
-  },
-  {
-   "code": "nl-BE",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "nl-BE"
-  },
-  {
-   "code": "gl",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "gl"
-  },
-  {
-   "code": "el",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "el"
-  },
-  {
-   "code": "gu",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "gu"
-  },
-  {
-   "code": "he",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "he"
-  },
-  {
-   "code": "hu",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "hu"
-  },
-  {
-   "code": "id",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "base"
-   ],
-   "tag": "id"
-  },
-  {
-   "code": "kn",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "kn"
-  },
-  {
-   "code": "ko",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "ko"
-  },
-  {
-   "code": "lv",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "lv"
-  },
-  {
-   "code": "lt",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "lt"
-  },
-  {
-   "code": "mk",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "mk"
-  },
-  {
-   "code": "ms",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "ms"
-  },
-  {
-   "code": "mr",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "mr"
-  },
-  {
-   "code": "no",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "no"
-  },
-  {
-   "code": "fa",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "fa"
-  },
-  {
-   "code": "pl",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "pl"
-  },
-  {
-   "code": "ro",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "ro"
-  },
-  {
-   "code": "sr",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "sr"
-  },
-  {
-   "code": "sk",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "sk"
-  },
-  {
-   "code": "sl",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "sl"
-  },
-  {
-   "code": "sv",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "enhanced",
-    "base"
-   ],
-   "tag": "sv"
-  },
-  {
-   "code": "tl",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "fil"
-  },
-  {
-   "code": "ta",
-   "models": [
-    "nova-3",
-    "enhanced"
-   ],
-   "tag": "ta"
-  },
-  {
-   "code": "te",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "te"
-  },
-  {
-   "code": "th",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "th"
-  },
-  {
-   "code": "tr",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "base"
-   ],
-   "tag": "tr"
-  },
-  {
-   "code": "uk",
-   "models": [
-    "nova-3",
-    "nova-2",
-    "base"
-   ],
-   "tag": "uk"
-  },
-  {
-   "code": "vi",
-   "models": [
-    "nova-3",
-    "nova-2"
-   ],
-   "tag": "vi"
-  },
-  {
-   "code": "xh",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "xh"
-  },
-  {
-   "code": "zu",
-   "models": [
-    "nova-3"
-   ],
-   "tag": "zu"
   },
   {
    "code": "ab",

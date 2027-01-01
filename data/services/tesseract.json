@@ -6,7 +6,7 @@
  "docs": "https://tesseract-ocr.github.io/tessdoc/Data-Files-in-different-versions.html",
  "api": "https://api.github.com/repos/tesseract-ocr/tessdata_fast/contents",
  "method": "api",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2027-01-01",
  "languages": [
   {
    "code": "afr",
